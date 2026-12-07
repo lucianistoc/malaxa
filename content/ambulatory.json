@@ -5,17 +5,99 @@
   "icon": "flask",
   "summary": "Consultații de alergologie și imunologie clinică, testare alergologică.",
   "intro": [
-   "Cabinetul de alergologie și imunologie clinică asigură consultații de specialitate pentru afecțiunile alergice sau cu componentă alergică: rinita și conjunctivita alergică, astmul, alergiile alimentare și medicamentoase, dermatitele de contact și urticaria."
+   "Cabinetul de alergologie și imunologie clinică din ambulatoriul de specialitate asigură consultații și testare alergologică. În clinica universitară, inclusiv în ambulatoriu, își desfășoară activitatea medicală și educațională, sub coordonare, și medici rezidenți în specialitatea alergologie și imunologie clinică."
   ],
   "hours": [
-   "Consultații (parter): Luni – Vineri, 09:00 – 14:00",
-   "Programări consultație: Luni – Vineri, 12:30 – 14:00"
+   "Consultații: Luni – Vineri (zile lucrătoare), 07:00 – 14:00"
   ],
-  "phone": [
-   "Telefon: 021 255 59 44"
-  ],
+  "phone": [],
   "structure": "alergologie",
-  "price_group": "Alergologie și Imunologie"
+  "price_group": "Alergologie și Imunologie",
+  "location": "Parter",
+  "booking": [
+   "Programări online: programari.axamedis.ro/malaxa",
+   "Programări telefonice pentru consultație: 021 255 59 44, luni – vineri (zile lucrătoare), 12:30 – 14:00.",
+   "Triajul telefonic prealabil, în intervalul de programări, ajută la stabilirea condițiilor optime de prezentare și evaluare, în funcție de particularitățile pacientului și de tipul de patologie alergologică.",
+   "Compartimentul nu are linie de gardă de specialitate."
+  ],
+  "equipment": [
+   "Diagnostic alergologic in vivo: truse pentru testare cutanată prick cu extracte alergenice de mediu din panelul european GA²LEN; testare cutanată patch cu haptene de contact din seria de referință europeană; materiale pentru teste la agenți fizici; lanțete pentru testare prick, camere pentru testare patch, seringi și ace pentru testare intradermică; sisteme de recoltare și injectare pentru seruri și vaccinuri, după caz",
+   "Evaluare funcțională respiratorie: spirometru profesional multifuncțional, cu turbine de unică folosință; peak-flowmetre; spacer; piese bucale; mască facială; nebulizator; pulsoximetre portabile",
+   "Evaluare clinică generală: tensiometru, stetoscop, termometru, cântar, taliometru, centimetru",
+   "Trusă pentru farmacoterapia de urgență: adrenalină injectabilă, corticosteroizi cu administrare orală și parenterală, antihistaminic H1 cu instalare rapidă a efectului, antihistaminic H2, salbutamol (administrare inhalatorie); branule, perfuzoare, seringi, soluții perfuzabile, frigider"
+  ],
+  "sections": [
+   {
+    "title": "Urgențele alergice",
+    "text": [
+     "Urgențele de tip anafilaxie, angioedem, urticarie acută severă, bronhospasm sever sau reacții de hipersensibilitate medicamentoasă imediate pot fi atât alergice, cât și nealergice. De aceea, ele trebuie adresate și tratate în cel mai apropiat spital de urgență cu UPU, din cauza caracterului lor evolutiv și pentru că nu trebuie temporizate. Testele alergologice in vivo, care se efectuează cu programare, nu sunt recomandate în aceste situații de urgență, ci la 4–6 săptămâni după reacție, din cauza perioadei refractare și pentru siguranța pacientului."
+    ]
+   },
+   {
+    "title": "Afecțiuni tratate",
+    "text": [
+     "Asistența medicală de specialitate se adresează afecțiunilor alergice, afecțiunilor de hipersensibilitate inițiate prin mecanisme imunologice și afecțiunilor cronice cu componentă alergică, după caz. Acestea includ în principal rinita alergică, conjunctivita alergică, rinoconjunctivita alergică, unele forme de rinosinuzită, astmul și alte afecțiuni respiratorii cu componentă alergică, alergiile alimentare și dermatitele de contact alergice. Asistența medicală se adresează, de asemenea, pacienților cu antecedente personale de reacții de hipersensibilitate medicamentoasă, după caz. Urticaria inductibilă sau spontană, în special recurentă sau cronică, beneficiază, de asemenea, de evaluare imunoalergologică."
+    ]
+   },
+   {
+    "title": "Teste și proceduri",
+    "text": [
+     "Manevrele și procedurile diagnostice și terapeutice specifice sunt: testarea cutanată prick cu un număr limitat de extracte alergenice de mediu din panelul european GA²LEN, după caz; testarea cutanată la agenți fizici, inclusiv dermografometrie și testarea cu cub de gheață; testarea cutanată patch cu un număr limitat de haptene de contact din seria de referință europeană; testarea cutanată prick și intradermică la anestezice locale, după caz. În situații particulare, oricare dintre aceste teste poate necesita supraveghere suplimentară prin internare de zi sau chiar internare continuă.",
+     "Toate testele alergologice in vivo se efectuează numai cu programare, după consultația alergologică de specialitate, cu evaluarea riscurilor și cu consimțământ informat scris.",
+     "N.B. Testele cutanate prick sunt recomandate în cazul suspiciunii unei hipersensibilități mediate IgE. Procedurile in vivo au riscuri diferite, sunt laborioase și pot fi efectuate în etape. În anumite situații pot fi temporizate sau înlocuite cu teste in vitro (din sânge).",
+     "N.B. Testele in vivo nu sunt recomandate în perioadele de control deficitar al afecțiunilor alergice sau în situații de urgență. După o reacție sistemică, testele se efectuează la 4–6 săptămâni, după depășirea perioadei refractare."
+    ]
+   },
+   {
+    "title": "Evaluarea funcțională ventilatorie",
+    "text": [
+     "După anamneza alergologică detaliată, evaluarea funcțională ventilatorie include peak-flowmetria și spirometria, cu sau fără test farmacodinamic bronhomotor (post-bronhodilatator)."
+    ]
+   },
+   {
+    "title": "Tratament și educația pacientului",
+    "text": [
+     "Pacienții sunt evaluați în vederea unui management optim, adaptat individual, care include măsuri profilactice și tratamente antialergice, antiinflamatoare sau imunomodulatoare, sistemice și/sau topice (intranazale, inhalatorii, cutanate), precum și tratamente țintite, de precizie. Pacienții cu unele afecțiuni alergice mediate IgE (rinite și rinoconjunctivite alergice, astm alergic) pot beneficia, în anumite condiții, de inițierea imunoterapiei cu alergen, în special cu forme moderne cu administrare noninjectabilă (sublinguală).",
+     "La pacienții atent selecționați, cu forme severe de boală, se evaluează și se administrează tratamente biologice moderne cu anticorpi monoclonali țintiți pe inflamația de tip 2 (anti-IgE, blocarea căilor IL-4/IL-13 sau IL-5) sau anti-alarmine epiteliale (anti-TSLP), după caz.",
+     "Educația profilactică și terapeutică a pacienților include recomandări scrise detaliate, instruire cu dispozitive demonstrative (trainer pentru inhalatoare și autoinjectoare / spray nazal cu adrenalină), fișe și pliante cu măsuri de evitare sau de reducere a expunerii la surse alergenice și la alți factori declanșatori sau agravanți."
+    ]
+   }
+  ],
+  "casmb": [
+   "Servicii medicale: consultații de specialitate în alergologie și imunologie clinică.",
+   "Servicii diagnostice și terapeutice:",
+   "– teste cutanate alergologice patch (pentru alergia de contact) și prick (pentru alergia mediată IgE), cu seturi de alergeni (maximum 8 teste, inclusiv controlul pozitiv și negativ)",
+   "– teste cutanate cu agenți fizici (maximum 4 teste)",
+   "– testare cutanată prick și intradermică la anestezice locale",
+   "– peak-flowmetrie; spirometrie; spirogramă + test farmacodinamic bronhomotor",
+   "– imunoterapie specifică cu vaccinuri alergenice standardizate, după caz",
+   "N.B. Testele alergologice nu se efectuează la cererea pacientului, fără indicație de specialitate. Ele sunt precedate obligatoriu de consultația alergologică, în care medicul stabilește dacă testarea este utilă, ce teste sunt potrivite, condițiile de realizare și dacă există contraindicații. Conform ghidurilor europene (EAACI) și internaționale, testele au valoare diagnostică doar corelate cu istoricul clinic al pacientului."
+  ],
+  "paid_note": "Prețurile se aplică atunci când pacientul nu este asigurat, nu are bilet de trimitere și nu se încadrează în excepțiile prevăzute de Contractul-cadru, sau nu are programare și solicită, la cerere, serviciile în regim rapid, în funcție de locurile disponibile. Plata se face la casieria spitalului, în numerar sau cu cardul (POS).",
+  "docs_need": [
+   "Bilet de trimitere de la medicul de familie sau de la medicul specialist în contract cu casa de asigurări de sănătate",
+   "Cardul de sănătate",
+   "Dovada calității de asigurat",
+   "Act de identitate (carte de identitate, carte de identitate provizorie, pașaport sau certificat de naștere), original și xerocopie"
+  ],
+  "docs_in_note": [
+   "Excepții – nu este necesar biletul de trimitere, conform Contractului-cadru:",
+   "– afecțiunile care permit prezentarea directă la medicul specialist, prevăzute în Anexa nr. 13 la normele de aplicare a Contractului-cadru (de exemplu, dermatita atopică)",
+   "– a doua, a treia și a patra consultație din același trimestru, efectuate la solicitarea medicului specialist",
+   "– urgențele medicale ale bolii alergice diagnosticate și monitorizate, cu excepția urgențelor severe (anafilaxie, angioedem, bronhospasm sever, reacții de hipersensibilitate medicamentoasă imediate), care se adresează celui mai apropiat spital de urgență cu UPU",
+   "– pacienții titulari ai cardului european de asigurări sociale de sănătate, în perioada de valabilitate a cardului",
+   "În absența biletului de trimitere, dacă pacientul nu se încadrează în excepții, consultația se poate efectua, cu programare, contra cost, conform listei de tarife. În acest caz nu se pot elibera bilete de trimitere pentru investigații, bilete de internare sau prescripții compensate.",
+   "N.B. Documente medicale anterioare utile, de la internări sau consultații anterioare de alergologie sau de orice altă specialitate: bilete de externare, copii ale rezultatelor analizelor și investigațiilor, rețete, scrisori medicale, fișe de prezentare la UPU, fișe de anestezie sau orice alt document medical relevant, preferabil în ordine invers cronologică, de la cele mai recente la cele mai vechi."
+  ],
+  "docs_out_title": "Documente eliberate după consult",
+  "docs_out": [
+   "Scrisoare medicală către medicul de familie, cu diagnosticul, investigațiile efectuate (inclusiv rezultatele testelor alergologice), după caz, și recomandările de tratament și supraveghere; recomandare pentru dispozitive medicale, după caz",
+   "Prescripție medicală, după caz",
+   "Bilet de trimitere pentru investigații paraclinice sau către alte specialități, după caz",
+   "Bilet de internare, după caz",
+   "Certificat de concediu medical, după caz",
+   "La cerere, cu plată: certificat medical – 70 lei (plata la casieria spitalului, în numerar sau cu cardul)"
+  ]
  },
  {
   "slug": "boli-infectioase",
@@ -51,7 +133,11 @@
   "icon": "scalpel",
   "summary": "Consultații chirurgicale și consultații preoperatorii.",
   "intro": [
-   "Se efectuează consulturi preoperatorii pentru intervențiile chirurgicale complexe, cu accent pe chirurgia minim invazivă (laparoscopică), pentru afecțiuni benigne și maligne, chirurgia obezității morbide și chirurgia piciorului diabetic."
+   "În cabinetul de chirurgie generală din ambulatoriul de specialitate se efectuează consultații pentru:",
+   "– diagnosticul, evaluarea și stabilirea tratamentului pentru diverse patologii de interes chirurgical (patologie gastro-intestinală și biliară, hernii, eventrații, piciorul diabetic, patologie senologică și ginecologică, patologie chirurgicală endocrinologică)",
+   "– evaluarea preoperatorie pentru intervențiile chirurgicale",
+   "– urmărirea postoperatorie",
+   "– mici intervenții chirurgicale"
   ],
   "hours": [
    "Program ambulatoriu: Luni – Vineri, 07:00 – 15:00"
@@ -74,7 +160,17 @@
    ]
   ],
   "structure": "chirurgie",
-  "price_group": "Chirurgie generală"
+  "price_group": "Chirurgie generală",
+  "booking": [
+   "Programările pentru internare se pot face și de către medicul curant, după consultul de specialitate în ambulatoriu, în funcție de locurile disponibile."
+  ],
+  "paid_note": "Prețurile se aplică atunci când pacientul nu este asigurat, nu are bilet de trimitere sau nu are programare și solicită serviciile în timpul programului cabinetelor din ambulatoriu.",
+  "docs_need": [
+   "Bilet de trimitere de la medicul de familie / medic specialist în contract cu casa de asigurări",
+   "Cardul de sănătate",
+   "Dovada calității de asigurat",
+   "CI / BI / pașaport, original și copie"
+  ]
  },
  {
   "slug": "colposcopie",
@@ -259,17 +355,20 @@
   "name": "Cabinet Medicină Fizică și de Reabilitare",
   "icon": "run",
   "summary": "Consultații de recuperare și proceduri de fizioterapie.",
-  "intro": [],
+  "intro": [
+   "Ambulatoriul de medicină fizică și de reabilitare dispune de 2 cabinete medicale, 5 săli de tratament balneofizical, o sală de kinetoterapie și o sală de masaj.",
+   "Scopul principal este îmbunătățirea funcționării fizice și mentale și a capacității de participare activă în societate a persoanelor cu dizabilități apărute ca urmare a bolilor sau a traumatismelor, prin folosirea unor mecanisme fiziologice (reflexele, adaptabilitatea funcțională, neuroplasticitatea), inclusiv prin pregătire fizică și mentală."
+  ],
   "hours": [
-   "Luni – Vineri: 13:00 – 20:00"
+   "Consultații: Luni – Vineri, 07:00 – 14:00",
+   "Proceduri / tratamente: Luni – Vineri, 07:00 – 19:00"
   ],
-  "phone": [
-   "Telefon: 021 255 54 05 – interior 3223"
-  ],
+  "phone": [],
   "sections": [
    {
     "title": "Tratamentul de fizioterapie se adresează următoarelor afecțiuni",
     "items": [
+     "Osteoartrită / reumatism degenerativ cronic",
      "Osteofitoză calcaneană / fasciită plantară",
      "Lombosciatică, hernie de disc cervicală / dorsală / lombară, protruzie discală",
      "Tulburări de postură: cifoză, scolioză etc.",
@@ -413,6 +512,7 @@
    }
   ],
   "equipment": [
+   "Combină de joasă și medie frecvență",
    "Aparate magnetodiaflux",
    "Aparate unde scurte",
    "Aparat microunda",
@@ -426,7 +526,17 @@
    "Aparat de drenaj limfatic pentru membrul superior și inferior"
   ],
   "structure": "recuperare",
-  "price_group": "Recuperare, medicină fizică și balneologie"
+  "price_group": "Recuperare, medicină fizică și balneologie",
+  "booking": [
+   "Programări: 021 570 96 72 sau 021 255 54 05 – interior 1031 (Dr. Ismana Aureliana) sau interior 3223 (Dr. Meilă Ana-Magdalena), în intervalul 07:00 – 14:00."
+  ],
+  "staff": [
+   [
+    "Personal",
+    "2 medici, 2 asistenți medicali, 6 asistenți medicali BFT, 3 kinetoterapeuți, 2 maseuri"
+   ]
+  ],
+  "paid_note": "Prețurile procedurilor (pe ședință) se aplică atunci când pacientul nu este asigurat sau nu are bilet de trimitere valabil."
  },
  {
   "slug": "nefrologie",
@@ -733,45 +843,43 @@
   "icon": "xray",
   "summary": "Radiografii, mamografie digitală, computer tomograf, ecografie.",
   "intro": [
-   "În laboratorul nostru se efectuează investigații radioimagistice de înaltă performanță, de către un personal bine instruit și dedicat pacienților, atât pentru pacienții internați, cât și pentru pacienții din ambulatoriu."
+   "În cadrul Laboratorului de Radiologie și Imagistică Medicală, tehnologia de ultimă generație se îmbină cu profesionalismul și dedicarea unei echipe medicale bine pregătite. Oferim o gamă largă de investigații radioimagistice de înaltă performanță, atât pentru pacienții internați, cât și pentru cei care se prezintă în ambulatoriul spitalului."
   ],
   "sections": [
    {
     "title": "Servicii medicale oferite",
     "items": [
-     "Radiografii (craniu, sinusuri – SAF, coloană vertebrală, torace, torace osos, centură scapulară, pelvis, membre, articulații, radiografie abdominală pe gol, radiografie reno-vezicală simplă, tranzit baritat eso-gastro-duodenal)",
-     "Tomografii computerizate (CT) – craniu, sinusuri, mastoidă, gât, torace, abdomen, pelvis – native și cu substanță de contrast intravenoasă",
-     "Mamografii digitale",
-     "Ecografii abdominale, pelvine și abdomino-pelvine"
-    ]
-   },
-   {
-    "title": "Servicii decontate de CASMB",
-    "text": [
-     "Serviciile în regim ambulatoriu sunt decontate integral de CASMB pe baza biletului de trimitere de la medicul specialist în contract cu CASMB. Pacientul trebuie să se prezinte cu:"
-    ],
-    "items": [
-     "Bilet de trimitere de la medicul de familie / medicul specialist (decontat de CASMB)",
-     "Buletin sau carte de identitate",
-     "Dovada calității de asigurat (card de sănătate sau adeverință eliberată de CASMB)"
-    ]
-   },
-   {
-    "title": "Servicii cu plată",
-    "text": [
-     "În lipsa biletului de trimitere decontat de CASMB, serviciile pot fi oferite contra cost. Pacientul trebuie să se prezinte cu recomandare de la medicul de familie / specialist și act de identitate."
+     "Tomografii computerizate (CT): craniu, sinusuri, mastoidă, gât, torace, abdomen, pelvis – native și cu substanță de contrast intravenoasă",
+     "Radiografii: craniu, sinusuri (SAF), coloană vertebrală, torace, torace osos, centură scapulară, pelvis, membre, articulații, abdominală pe gol, reno-vezicală simplă, tranzit baritat eso-gastro-duodenal",
+     "Mamografii digitale 2D: unilaterale și bilaterale",
+     "Ecografii: abdominale, pelvine, abdomino-pelvine"
     ]
    }
   ],
-  "hours": [
-   "Radiografii și mamografii: Luni – Vineri, 09:00 – 11:00 și 14:00 – 16:00",
-   "Tomografii (CT) și ecografii: Luni – Vineri, 12:00 – 14:00"
-  ],
+  "hours": [],
   "phone": [
-   "Telefon: 021 255 54 05 – tasta 4 (Imagistică medicală), urmată de tasta 1 (Radiologie), tasta 2 (CT) sau tasta 3 (Mamograf)"
+   "Telefon: 021 255 54 05 – tasta 4 (Radiologie și imagistică medicală), urmată de tasta 1 (Radiografii), tasta 2 (Computer tomograf – CT) sau tasta 3 (Mamografii)"
   ],
   "structure": "radiologie",
-  "price_group": "Radiologie"
+  "price_group": "Radiologie",
+  "location": "Computer tomograf – parter; radiologie standard, mamograf și ecograf – etajul 1",
+  "booking": [
+   "Programări telefonice:",
+   "– tomografii (CT) și ecografii: luni – vineri, 12:00 – 14:00",
+   "– radiografii și mamografii: luni – vineri, 09:00 – 11:00 și 14:00 – 16:00"
+  ],
+  "casmb": [
+   "Serviciile în regim ambulatoriu sunt decontate integral de CASMB, pe baza biletului de trimitere de la medicul de familie sau de la un medic specialist în contract cu CASMB. Pacientul prezintă:",
+   "– bilet de trimitere de la medicul de familie / specialist, decontat de CASMB (pentru investigațiile CT, doar de la medicul specialist)",
+   "– buletin sau carte de identitate",
+   "– dovada calității de asigurat (cardul de sănătate sau adeverința eliberată de CASMB, în lipsa cardului)"
+  ],
+  "paid_note": "În lipsa biletului de trimitere decontat de CASMB, serviciile pot fi oferite contra cost. Pacientul prezintă recomandarea medicului de familie sau a medicului specialist (pentru investigațiile CT, doar de la medicul specialist) și buletinul sau cartea de identitate.",
+  "docs_need": [
+   "Bilet de trimitere de la medicul de familie / specialist, decontat de CASMB (pentru investigațiile CT, doar de la medicul specialist)",
+   "Buletin sau carte de identitate",
+   "Dovada calității de asigurat (cardul de sănătate sau adeverința eliberată de CASMB, în lipsa cardului)"
+  ]
  },
  {
   "slug": "stomatologie",

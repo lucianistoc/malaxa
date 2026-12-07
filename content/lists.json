@@ -3269,7 +3269,11 @@
      "Excepții",
      [
       "– fără bilet de trimitere, fără calitatea de asigurat sau fără programare, consultațiile se pot efectua contra cost, conform listei de tarife",
-      "[[Categoriile de pacienți care nu au nevoie de bilet de trimitere – vor fi completate în formularul tipizat transmis de spital.]]"
+      "Nu au nevoie de bilet de trimitere, conform Contractului-cadru:",
+      "– afecțiunile care permit prezentarea directă la medicul specialist, prevăzute în Anexa nr. 13 la normele de aplicare a Contractului-cadru",
+      "– a doua, a treia și a patra consultație din același trimestru, efectuate la solicitarea medicului specialist",
+      "– urgențele medicale ale bolilor diagnosticate și monitorizate",
+      "– titularii cardului european de asigurări sociale de sănătate, în perioada de valabilitate a cardului"
      ]
     ]
    ]
