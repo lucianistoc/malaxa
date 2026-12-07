@@ -53,7 +53,7 @@
   "slug": "popescu-florin-dan",
   "name": "Dr. Popescu Florin-Dan",
   "grade": "Conferențiar universitar, medic primar alergologie și imunologie clinică",
-  "role": "Șef secție",
+  "role": "Șef clinică universitară, coordonator compartiment",
   "photo": "",
   "bio": "Medic primar Alergologie și Imunologie Clinică, cadru didactic cu integrare clinică; Șef Clinică universitară și Disciplină Alergologie a U.M.F. „Carol Davila”; coordonator program de rezidențiat pentru specialitatea Alergologie și Imunologie Clinică, Centrul Universitar București; membru al Comisiei de Specialitate a Ministerului Sănătății.",
   "cabinet": null,
@@ -71,12 +71,12 @@
  },
  {
   "slug": "marghidan-ganea-carmen-saviana",
-  "name": "Dr. Marghidan (Ganea) Carmen-Saviana",
+  "name": "Dr. Mărghidan Carmen-Saviana",
   "grade": "Medic primar alergologie și imunologie clinică",
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "alergologie",
   "section": "alergologie"
  },
  {
@@ -86,13 +86,13 @@
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "alergologie",
   "section": "alergologie"
  },
  {
   "slug": "kinn-dragos-alexandru",
   "name": "Dr. Kinn Dragoș Alexandru",
-  "grade": "Medic primar chirurgie generală",
+  "grade": "Medic primar chirurgie generală; competențe: chirurgie laparoscopică nivel II (avansat), senologie, chirurgie oncologică",
   "role": "Șef secție",
   "photo": "",
   "bio": "Competențe: chirurgie laparoscopică nivel II (avansat), senologie, chirurgie oncologică.",
@@ -102,7 +102,7 @@
  {
   "slug": "mavru-mihai",
   "name": "Dr. Mavru Mihai",
-  "grade": "Medic primar chirurgie generală, doctor în științe medicale",
+  "grade": "Medic primar chirurgie generală, doctor în științe medicale; competențe: chirurgie laparoscopică nivel I, ecografie generală, endoscopie digestivă diagnostică",
   "role": "",
   "photo": "",
   "bio": "Competențe: chirurgie laparoscopică nivel I, ecografie generală, endoscopie digestivă diagnostică.",
@@ -112,7 +112,7 @@
  {
   "slug": "anton-ligia",
   "name": "Dr. Anton Ligia",
-  "grade": "Medic primar chirurgie generală",
+  "grade": "Medic primar chirurgie generală; competențe: chirurgie laparoscopică nivel II (avansat), ecografie generală, endoscopie digestivă diagnostică, chirurgie oncologică",
   "role": "",
   "photo": "",
   "bio": "Competențe: chirurgie laparoscopică nivel I, ecografie generală, endoscopie digestivă diagnostică, chirurgie oncologică.",
@@ -122,7 +122,7 @@
  {
   "slug": "vladu-florentina",
   "name": "Dr. Vladu Florentina",
-  "grade": "Medic primar chirurgie generală",
+  "grade": "Medic primar chirurgie generală; competențe: chirurgie laparoscopică nivel II (avansat), ecografie generală, endoscopie digestivă diagnostică, managementul serviciilor de sănătate",
   "role": "",
   "photo": "",
   "bio": "Competențe: chirurgie laparoscopică nivel II (avansat), ecografie generală, endoscopie digestivă diagnostică, managementul serviciilor în sănătate.",
@@ -132,7 +132,7 @@
  {
   "slug": "andrei-septimiu-bogdan",
   "name": "Dr. Andrei Septimiu Bogdan",
-  "grade": "Medic specialist chirurgie generală",
+  "grade": "Medic primar chirurgie generală; competențe: chirurgie laparoscopică nivel II (avansat)",
   "role": "",
   "photo": "",
   "bio": "Competențe: chirurgie laparoscopică nivel II (avansat).",
@@ -251,8 +251,8 @@
  },
  {
   "slug": "preda-mariana",
-  "name": "Biol. Preda Mariana",
-  "grade": "Asistent universitar, biolog principal",
+  "name": "Dr. Preda Mariana",
+  "grade": "Asistent universitar, biolog principal; șef al Laboratorului de Alergologie și Imunologie Clinică",
   "role": "Șef laborator",
   "photo": "",
   "bio": "",
@@ -283,7 +283,7 @@
   "slug": "gavrila-simona",
   "name": "Dr. Gavrilă Simona",
   "grade": "Medic primar radiologie și imagistică medicală",
-  "role": "Coordonator",
+  "role": "Șef laborator",
   "photo": "",
   "bio": "",
   "cabinet": null,
@@ -611,7 +611,7 @@
  },
  {
   "slug": "meila-ana-magdalena",
-  "name": "Dr. Meilă Ana-Magdalena",
+  "name": "Dr. Meilă Ana Magdalena",
   "grade": "Medic primar medicină fizică și de reabilitare",
   "role": "Șef secție",
   "photo": "",
@@ -688,5 +688,15 @@
   "bio": "",
   "cabinet": null,
   "section": "neonatologie"
+ },
+ {
+  "slug": "georgescu-tulcea-cinc-nicolae",
+  "name": "Dr. Georgescu Tulcea Cinc Nicolae",
+  "grade": "Medic primar radiologie și imagistică medicală",
+  "role": "",
+  "photo": "",
+  "bio": "",
+  "cabinet": null,
+  "section": "radiologie"
  }
 ]
