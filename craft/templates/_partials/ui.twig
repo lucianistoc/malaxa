@@ -149,12 +149,14 @@
 {%- endmacro %}
 
 {#- Render a contentBlocks (Matrix) field. With sub, block headings are one level lower (inside unit pages).
-    List and document headings are subheadings (h3) once the page already has a heading (seen), so levels are never skipped. -#}
-{% macro blocks(blocks, sub, seen) -%}
+    List and document headings are subheadings (h3) once the page already has a heading (seen), so levels are never skipped,
+    unless flat is set. -#}
+{% macro blocks(blocks, sub, seen, flat) -%}
   {%- set h2 = sub ?? false ? 'h3' : 'h2' -%}
   {%- set seen = (sub ?? false) or (seen ?? false) -%}
   {%- for b in blocks -%}
-    {%- set h3 = seen ? 'h3' : h2 -%}
+    {#- flat: every block heading is a section heading (structure and cabinet pages) -#}
+    {%- set h3 = (flat ?? false) or not seen ? h2 : 'h3' -%}
     {%- set h = b.heading ?? '' -%}
     {%- set id = b.anchor ? ' id="' ~ b.anchor|e('html_attr') ~ '"' : '' -%}
     {%- if id and not h %}<div{{ id|raw }}></div>{% set id = '' %}{% endif -%}

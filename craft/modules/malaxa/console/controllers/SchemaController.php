@@ -66,9 +66,11 @@ class SchemaController extends Controller
         // Sections that other fields relate to must exist first. The hospital (Spital) and the outpatient
         // clinic (Ambulatoriu) are separate sections that share one template, so both show the same
         // information in the same order.
+        // Tabs follow the hospital's standard form (formularul tipizat).
         $unitTabs = fn(bool $hospital) => [
-            'Conținut' => array_merge(['iconName'], $hospital ? ['unitCategory'] : [], ['summary', 'beds', 'body', 'contentBlocks', 'equipment', 'gallery', 'pending']),
-            'Program și contact' => ['hours', 'schedule', 'phones'],
+            'Conținut' => array_merge(['iconName'], $hospital ? ['unitCategory'] : [], ['summary', 'location', 'beds', 'body', 'staff', 'equipment', 'contentBlocks', 'gallery', 'pending']),
+            'Programări și contact' => ['booking', 'phones', 'hours', 'schedule'],
+            'Documente' => ['casmb', 'docsIn', 'noDocsIn', 'docsInNote', 'docsOutTitle', 'docsOut', 'luggage'],
         ];
         $hospital = $this->section('hospital', 'Spital – secții și servicii', Section::TYPE_STRUCTURE, 'service/{slug}', '_units/entry', [
             $this->entryType('hospitalUnit', 'Structură spital', $unitTabs(true)),
@@ -97,7 +99,7 @@ class SchemaController extends Controller
         ]);
         // Now that the relation fields exist, add the "Legături" and "Tarife" tabs.
         foreach ([['hospitalUnit', 'Structură spital', true], ['cabinet', 'Cabinet ambulatoriu', false]] as [$h, $n, $isHosp]) {
-            $this->entryType($h, $n, $unitTabs($isHosp) + ['Legături' => ['relatedUnit', 'relatedLinks'], 'Tarife' => ['priceGroup']], true, null, true);
+            $this->entryType($h, $n, $unitTabs($isHosp) + ['Legături' => ['relatedUnit', 'relatedLinks'], 'Tarife' => ['priceGroup', 'paidNote']], true, null, true);
         }
         $this->pruneOldModel();
 
@@ -212,6 +214,17 @@ class SchemaController extends Controller
         $table('schedule', 'Program medici', [['doctor', 'Medic'], ['program', 'Program']]);
         $list('phones', 'Programări și contact');
         $list('equipment', 'Dotări');
+        $text('location', 'Localizare', ['instructions' => 'Ex.: Corpul C, etajul 1 sau Parter, corpul C, cabinetul 13.']);
+        $multi('booking', 'Programări', ['instructions' => 'Online, telefonic, fizic, cu intervalul orar. Un rând = un paragraf; rândurile care încep cu „– ” devin listă.']);
+        $table('staff', 'Alt personal', [['role', 'Funcție (ex.: Asistentă-șefă)'], ['name', 'Nume']], ['instructions' => 'Afișat sub medicii echipei.']);
+        $multi('casmb', 'Servicii în contract cu CASMB', ['instructions' => 'Rândurile care încep cu „– ” devin listă.']);
+        $text('paidNote', 'Notă servicii cu plată', ['instructions' => 'Opțional: textul de deasupra tarifelor.']);
+        $list('docsIn', 'Documente necesare', 'Document', ['instructions' => 'La internare (spital) sau la consult (ambulatoriu). Gol = lista generală.']);
+        $switch('noDocsIn', 'Fără documente necesare', ['instructions' => 'Ascunde lista (ex.: Neonatologie).']);
+        $multi('docsInNote', 'Excepții / mențiuni la documente', ['instructions' => 'Rândurile care încep cu „– ” devin listă.']);
+        $text('docsOutTitle', 'Titlu documente eliberate', ['instructions' => 'Gol = „Documente eliberate la externare”.']);
+        $list('docsOut', 'Documente eliberate', 'Document');
+        $multi('luggage', 'Bagajul pacientului', ['instructions' => 'Rândurile care încep cu „– ” devin listă.']);
         $switch('pending', 'Informații în curs de actualizare', ['instructions' => 'Afișează mesajul că programul și medicii sunt în curs de actualizare.']);
         $text('anchor', 'Ancoră', ['instructions' => 'Opțional: ID pentru link direct către acest bloc (ex.: ca → pagina#ca).']);
         $table('presentationRows', 'Rânduri', [['label', 'Titlu (ex.: Condiții)'], ['text', 'Text (un rând = un paragraf; rândurile care încep cu „– ” devin listă)', 'multiline']]);

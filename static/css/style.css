@@ -643,3 +643,6 @@ table, .price, .hero-phone, .stats strong, .cb-list, .info-box, .contact-line, a
 .updated { font-size: 14px; color: var(--muted); margin: 8px 0 16px; }
 .doctor-card .avatar { font-size: 26px; color: var(--primary); font-family: var(--font-head); }
 @media (max-width: 600px) { .doctor-card .avatar { font-size: 20px; } }
+/* location and beds pills at the top of a section / cabinet page */
+.pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 8px; }
+.pills .pill { margin: 0; }

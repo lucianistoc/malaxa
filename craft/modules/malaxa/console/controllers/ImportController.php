@@ -133,6 +133,18 @@ class ImportController extends Controller
                 'phones' => $this->rows(array_map(fn($x) => [$x], $s['phone'] ?? [])),
                 'docLinks' => $this->rows($s['links'] ?? []),
                 'priceGroup' => $priceGroupId ? [$priceGroupId] : [],
+                // Fields of the hospital's standard form (formularul tipizat)
+                'location' => $s['location'] ?? '',
+                'booking' => implode("\n", $s['booking'] ?? []),
+                'staff' => $this->rows($s['staff'] ?? []),
+                'casmb' => implode("\n", $s['casmb'] ?? []),
+                'paidNote' => $s['paid_note'] ?? '',
+                'docsIn' => $this->rows(array_map(fn($x) => [$x], $s['docs_in'] ?? $s['docs_need'] ?? [])),
+                'noDocsIn' => array_key_exists('docs_in', $s) && !$s['docs_in'],
+                'docsInNote' => implode("\n", $s['docs_in_note'] ?? []),
+                'docsOutTitle' => $s['docs_out_title'] ?? '',
+                'docsOut' => $this->rows(array_map(fn($x) => [$x], $s['docs_out'] ?? [])),
+                'luggage' => implode("\n", $s['luggage'] ?? []),
             ];
             if ($section === 'hospital') {
                 $fields['unitCategory'] = $s['category'];

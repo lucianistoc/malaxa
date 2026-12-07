@@ -4,41 +4,56 @@
   "name": "Secția Clinică Medicină Internă",
   "category": "clinic",
   "icon": "stethoscope",
-  "summary": "Secție clinică cu 50 de paturi, laborator de ecografie, endoscopie și explorări funcționale.",
+  "summary": "Secție clinică cu 50 de paturi pentru diagnosticul și tratamentul bolilor interne, cu laborator de ultrasonografie.",
   "beds": "50 paturi",
-  "intro": [],
+  "intro": [
+   "Secția Clinică Medicală (Medicină Internă) este una dintre structurile medicale de tradiție ale Spitalului Clinic „Nicolae Malaxa”. Medicina internă a constituit profilul inițial al spitalului, fiind nucleul în jurul căruia s-a dezvoltat ulterior întreaga structură medicală a unității.",
+   "Odată cu diversificarea specialităților și dezvoltarea activității spitalului, secția și-a continuat activitatea, păstrându-și rolul important în diagnosticarea, tratarea și îngrijirea pacienților cu afecțiuni complexe."
+  ],
   "sections": [
    {
-    "title": "Servicii medicale",
-    "items": [
-     "Diagnosticul și tratamentul principalelor boli interne",
-     "Diagnosticul și tratamentul bolilor cardiovasculare, respiratorii, digestive, hepatobiliare și pancreatice, al afecțiunilor renale, al bolilor hematologice, de colagen și reumatismale",
-     "Consulturi interdisciplinare"
+    "title": "Afecțiuni tratate",
+    "text": [
+     "Secția asigură diagnosticul și tratamentul principalelor boli interne, inclusiv afecțiuni cardiovasculare, ale aparatului respirator, boli digestive, hepatobiliare și pancreatice, afecțiuni renale, boli hematologice și de colagen, precum și boli reumatismale. Sunt evaluați și pacienți cu afecțiuni acute și cronice și cu patologii asociate."
     ]
    },
    {
-    "title": "Laborator de ultrasonografie",
-    "text": [
-     "Secția de medicină internă dispune de 4 ecografe performante și efectuează toate tipurile de ecografii: ecografii generale (abdominale și pelvine), ecografii cardiace, ecografii vasculare și ecografii de părți moi."
+    "title": "Servicii medicale oferite",
+    "items": [
+     "Servicii de urgență:",
+     "constatarea situațiilor de urgență",
+     "urgențe medicale",
+     "intervenții de urgență",
+     "examen clinic",
+     "investigații (explorări radiologice și tomografice, ecografii, EKG, analize de laborator) și tratament medical",
+     "Servicii curative:",
+     "consultație",
+     "examen clinic",
+     "examene paraclinice și de laborator",
+     "tratament medical",
+     "Diagnostic, investigații și monitorizare:",
+     "diagnosticul și tratamentul principalelor boli interne",
+     "diagnosticul și tratamentul bolilor cardiovasculare, al afecțiunilor aparatului respirator, al bolilor digestive, hepatobiliare și pancreatice, al afecțiunilor renale, al bolilor hematologice și de colagen, precum și al bolilor reumatismale",
+     "consulturi interdisciplinare",
+     "ecografii generale – abdominale și pelvine",
+     "electrocardiografie",
+     "monitorizarea funcțiilor vitale"
     ]
    },
    {
-    "title": "Laborator de explorări funcționale",
+    "title": "Activitate educativă și științifică",
     "text": [
-     "Program: Luni – Vineri, tura 1: 06:30 – 14:30, tura 2: 12:00 – 20:00."
-    ],
-    "items": [
-     "Electrocardiografie pentru pacienții din spital și din ambulatoriu",
-     "Monitorizare Holter a tensiunii arteriale pentru pacienții din spital",
-     "Probe funcționale ventilatorii pentru pacienții din spital și din ambulatoriu",
-     "Oscilometrie pentru pacienții din spital și din ambulatoriu"
+     "În cadrul secției se desfășoară activitate didactică pentru studenții Facultății de Medicină a Universității „Titu Maiorescu”, precum și cursuri și activități practice pentru asistenți medicali și medici rezidenți."
     ]
    }
   ],
   "equipment": [
-   "50 de paturi, din care 7 paturi terapie acută",
-   "Laborator de endoscopie digestivă superioară și inferioară cu videoendoscop",
-   "4 ecografe performante"
+   "Laborator de ultrasonografie cu 3 ecografe performante",
+   "Instalație de oxigen, cu prize de administrare, în fiecare salon",
+   "Electrocardiografe (EKG)",
+   "Injectomate",
+   "Monitor pentru monitorizarea funcțiilor vitale",
+   "Defibrilator"
   ],
   "phone": [
    "Telefon: 021 255 54 05 – tasta 5 (Secții spital), urmată de tasta 3 (Medicină internă)"
@@ -51,7 +66,51 @@
    "uploads/images/galerie-foto/medicina/5.jpg"
   ],
   "price_group": "Medicină internă",
-  "cabinet": "medicina-interna"
+  "cabinet": "medicina-interna",
+  "location": "Corpul C, etajul 1",
+  "booking": [
+   "Programări online: nu se fac programări online pentru internarea în secție.",
+   "Programări telefonice și informații: 021 255 54 05 – tasta 5 (Secții spital), urmată de tasta 3 (Medicină internă), în intervalul 12:00 – 13:00."
+  ],
+  "staff": [
+   [
+    "Asistentă-șefă",
+    "As. Arghir Daniela Florentina"
+   ]
+  ],
+  "casmb": [
+   "Toate serviciile medicale oferite pe perioada internării sunt în contract cu CASMB, pentru pacienții asigurați și pentru urgențele medicale."
+  ],
+  "paid_note": "Pacienții neasigurați care nu prezintă o urgență medicală beneficiază de servicii medicale contra cost, în condițiile prevăzute de legislația în vigoare și de tarifele aprobate de spital.",
+  "docs_in": [
+   "Carte de identitate / pașaport",
+   "Cardul național de sănătate sau documentul înlocuitor",
+   "Dovada calității de asigurat",
+   "Bilet de trimitere pentru internare, după caz",
+   "Documente medicale anterioare relevante"
+  ],
+  "docs_in_note": [
+   "Excepții de la obligativitatea biletului de internare:",
+   "– pacienții care necesită internare pentru urgențe medicale",
+   "– pacienții care au recomandare de revenire pentru reinternare, menționată în scrisoarea medicală eliberată la externarea anterioară",
+   "Pentru aceste categorii de pacienți, internarea se face fără bilet de internare, conform prevederilor Contractului-cadru."
+  ],
+  "docs_out": [
+   "Bilet de externare",
+   "Scrisoare medicală",
+   "Rețetă medicală, după caz",
+   "Concediu medical, dacă este cazul",
+   "Recomandări privind tratamentul și conduita ulterioară",
+   "Decontul cheltuielilor de spitalizare"
+  ],
+  "luggage": [
+   "– pijama și halat",
+   "– papuci de casă",
+   "– produse de igienă personală",
+   "– tacâmuri personale",
+   "– prosop",
+   "– medicamentele utilizate în mod curent pentru patologiile asociate și documentele medicale relevante"
+  ]
  },
  {
   "slug": "recuperare",
@@ -523,21 +582,21 @@
   "category": "clinic",
   "icon": "hands",
   "summary": "25 de paturi, inclusiv terapie intensivă neonatală și compartiment prematuri.",
-  "beds": "25 paturi, din care Compartimentul Prematuri și Compartimentul Terapie Intensivă",
+  "beds": "25 paturi: 5 terapie intensivă, 5 prematuri, 15 normoponderali (rooming-in)",
   "intro": [
-   "Secția de neonatologie a Spitalului Clinic „Nicolae Malaxa” are 25 de paturi, din care fac parte Compartimentul de terapie intensivă și Compartimentul de prematuri."
+   "Secția de neonatologie oferă servicii medicale tuturor nou-născuților care se nasc în maternitatea Spitalului Clinic „Nicolae Malaxa”, dar și celor care vin prin transfer din alte unități spitalicești, în Compartimentul de terapie intensivă sau în Compartimentul de prematuri.",
+   "Maternitatea este de gradul II: îngrijește în regim de spitalizare continuă nou-născuții cu vârsta gestațională de peste 32 de săptămâni și, în regim de spitalizare de zi, toți nou-născuții care au nevoie de consult și investigații.",
+   "Secția are 25 de paturi: 5 în Compartimentul de terapie intensivă, 5 în Compartimentul de prematuri și 15 pentru nou-născuții normoponderali, toate în regim rooming-in.",
+   "Salonul de primiri, aflat în vecinătatea sălilor de cezariene și de nașteri, este dotat cu masă de resuscitare, pătuțuri cu sistem hidraulic, monitoare, seringomate, ecograf, rampă de gaze medicale, incubator de transport și ventilator de transport. Sala de cezariene și sala de nașteri au spațiu propriu, cu dotări complete pentru resuscitarea și stabilizarea neonatală: Neopuff, masă de resuscitare, blender aer-oxigen, monitor."
   ],
   "equipment": [
-   "aparatură performantă pentru susținerea respiratorie",
-   "incubatoare",
-   "monitoare",
-   "aparat pentru determinarea transcutanată a bilirubinei",
-   "aparat de testare auditivă",
-   "analizor de gaze sanghine,",
-   "lămpi de fototerapie",
-   "ecograf,",
-   "aparat de radiologie portabil",
-   "biberoneria secției, dotată cu aparatură proprie de sterilizare și pompă electrică de muls"
+   "5 unități de terapie intensivă complet utilate, fiecare cu: ventilator mecanic, monitor, stație centrală de monitorizare, rampă de oxigen, aer comprimat și aspirație, seringomat, blender aer-oxigen, incubator performant, lampă de fototerapie",
+   "În Compartimentul de terapie intensivă: aparat aEEG, hotă cu flux laminar, 2 ecografe, oftalmoscop, lavoar cu apă sterilă",
+   "Aparat pentru determinarea transcutanată a bilirubinei",
+   "Aparat de testare auditivă",
+   "Analizor de gaze sanguine",
+   "Aparat de radiologie portabil",
+   "Biberoneria secției, dotată cu aparatură proprie de sterilizare și pompă electrică de muls"
   ],
   "hours": [
    "Program medici: 08:00 – 14:00",
@@ -553,7 +612,67 @@
    "uploads/images/galerie-foto/neonat/4.jpg"
   ],
   "price_group": "Neonatologie",
-  "cabinet": "neonatologie"
+  "cabinet": "neonatologie",
+  "location": "Etajul III",
+  "booking": [
+   "Programări telefonice: 0799 102 451, luni – vineri, 08:00 – 14:00."
+  ],
+  "staff": [
+   [
+    "Asistentă-șefă",
+    "As. Iovu Lenuș Florentina"
+   ],
+   [
+    "Asistente medicale",
+    "17"
+   ]
+  ],
+  "sections": [
+   {
+    "title": "Afecțiuni tratate",
+    "text": [
+     "Fiind maternitate de gradul II, secția îngrijește orice patologie neonatală la vârsta gestațională de peste 32 de săptămâni:"
+    ],
+    "items": [
+     "detresă respiratorie",
+     "icter și anemie prin izoimunizare",
+     "patologie respiratorie neonatală",
+     "stabilizarea și diagnosticarea patologiei cardiace și malformative",
+     "orice patologie de tip infecțios, în colaborare cu medicul infecționist",
+     "diagnosticarea patologiei oftalmologice (spitalul are Compartiment de oftalmologie)",
+     "inițierea recuperării medicale pentru patologia neurologică și malformativă"
+    ]
+   },
+   {
+    "title": "Cabinetul de vaccinări",
+    "items": [
+     "rechemarea la vaccinul BCG a nou-născuților care nu au fost vaccinați în timpul spitalizării",
+     "retestarea auzului, când testul de auz a fost neconcludent",
+     "spitalizare de zi și urmărirea nou-născutului prematur și a celui care a fost internat în terapie intensivă",
+     "consult prenatal",
+     "consiliere cu asistentul social"
+    ]
+   }
+  ],
+  "casmb": [
+   "Servicii medicale în contract cu CASMB (conform contractării din 2023):",
+   "– spitalizare continuă",
+   "– spitalizare de zi"
+  ],
+  "docs_in": [],
+  "docs_out": [
+   "Bilet de externare",
+   "Scrisoare medicală",
+   "Decontul cheltuielilor de spitalizare",
+   "Carnetul de vaccinări"
+  ],
+  "luggage": [
+   "Spitalul asigură tot ce are nevoie nou-născutul pe durata internării. Nu este necesar să cumpărați niciun medicament sau material sanitar.",
+   "Pentru externarea bebelușului:",
+   "– hăinuțe pentru externare",
+   "– păturică",
+   "– coșuleț sau port-bebe pentru plecarea acasă"
+  ]
  },
  {
   "slug": "spitalizare-de-zi",
@@ -886,19 +1005,60 @@
  },
  {
   "slug": "nucleu-de-cercetare",
-  "name": "Nucleul de Cercetare",
+  "name": "Nucleul de Cercetare Științifică Medicală",
   "category": "other",
   "icon": "microscope",
-  "summary": "Studii clinice și activitate de cercetare științifică.",
+  "summary": "Cercetare clinică și studii clinice naționale și internaționale, în cadrul Secției Clinice Obstetrică-Ginecologie.",
   "intro": [
-   "Nucleul de cercetare funcționează în cadrul spitalului și este alcătuit din cercetători științifici care desfășoară studii clinice, în special în domeniul obstetricii și ginecologiei. Activitatea de cercetare se extinde și în domeniul diabetului, nutriției și bolilor metabolice, precum și al alergologiei moleculare."
+   "Nucleul de Cercetare Științifică Medicală, cu tradiție în domeniu încă din anul 2001, desfășoară activitate de cercetare clinică în cadrul Secției Clinice Obstetrică-Ginecologie a spitalului, participând la studii clinice naționale și internaționale, sub controlul și coordonarea Academiei de Științe Medicale, entitate subordonată Ministerului Sănătății."
   ],
   "links": [
+   [
+    "Spital: Secția Clinică Obstetrică-Ginecologie",
+    "service/obstetrica-ginecologie/"
+   ],
    [
     "Cercetare și proiecte",
     "cercetare-si-inovare/"
    ]
   ],
-  "gallery": []
+  "gallery": [],
+  "location": "Parter",
+  "staff": [
+   [
+    "Coordonator științific",
+    "Conf. Dr. Edu Antoine, medic primar obstetrică-ginecologie"
+   ],
+   [
+    "Cercetător științific",
+    "Dr. Teodorescu Cristina, medic primar obstetrică-ginecologie"
+   ]
+  ],
+  "sections": [
+   {
+    "title": "Activitatea nucleului de cercetare",
+    "text": [
+     "În cadrul nucleului de cercetare clinică, personalul:"
+    ],
+    "items": [
+     "inițiază și/sau participă la activități de cercetare în domeniul medical și al îngrijirilor de sănătate",
+     "asigură și respectă confidențialitatea studiilor, proiectelor și planurilor de cercetare în care este implicat",
+     "participă la redactarea părților care îi revin din rapoartele de fază ale contractelor în care este implicat",
+     "participă la elaborarea strategiei de cercetare-dezvoltare a secției clinice",
+     "participă la competiții interne, în parteneriat",
+     "se implică în atragerea de fonduri pentru proiecte de cercetare, cu respectarea legislației în vigoare",
+     "participă la manifestări științifice naționale și/sau internaționale, cu comunicarea rezultatelor activității proprii de cercetare",
+     "participă la amenajarea spațiului în funcție de scopul cercetării",
+     "se implică în obținerea autorizației de proiect pentru cercetare",
+     "utilizează echipamentele adecvate pentru obținerea rezultatelor",
+     "respectă strict accesul limitat în incintă al personalului desemnat pentru activitatea de cercetare în derulare",
+     "se implică în instruirea tuturor celor implicați cu privire la aplicarea protocoalelor specifice nucleului de cercetare",
+     "pregătește materialele pentru recoltarea probelor biologice necesare cercetării",
+     "obține în mod expres și neechivoc consimțământul informat scris al subiecților care participă la cercetarea medicală și îi informează despre cine organizează și finanțează cercetarea",
+     "informează subiecții despre cine va avea acces total sau parțial la datele studiului, la informațiile cu caracter personal și la rezultatele probelor biologice recoltate, acolo unde este cazul",
+     "informează participanții despre desfășurarea și scopul studiului, procedurile utilizate, riscurile posibile și nivelul acestora, durata implicării, frecvența și durata vizitelor, metoda folosită (studiu dublu-orb, randomizat, cu placebo etc.), medicamentele testate, beneficiile și dezavantajele participării, confidențialitatea datelor cu caracter personal și datele de contact"
+    ]
+   }
+  ]
  }
 ]
