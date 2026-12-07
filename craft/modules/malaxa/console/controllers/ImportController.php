@@ -255,10 +255,10 @@ class ImportController extends Controller
         // [slug, title, type, parent slug, heading, intro html, blocks, hideFromNav, navGroup, extra fields]
         $pages = [
             ['despre-noi', 'Despre noi', 'page', null, 'Scurt istoric', '', [
-                $this->bMedia('Scurt istoric', $this->html([$L['history'][0]]), 'uploads/images/nicolae-malaxa.jpg'),
-                $this->bMedia('', $this->html([$L['history'][1]]), 'uploads/images/locomotiva.jpg'),
-                $this->anchor($this->bCards('', [['Misiune', $L['mission'], 'hands', ''], ['Viziune', $L['vision'], 'star', '']]), 'misiune'),
-                $this->bCards('Valori', array_map(fn($v, $i) => [$v['title'], $v['text'], $i, ''], $L['values'], ['hands', 'award', 'cpu', 'check'])),
+                $this->bMedia('Istoric și prezentare generală', $this->html(array_slice((array)$L['history'], 0, 2)), 'uploads/images/istoric-malaxa.jpg'),
+                $this->bMedia('', $this->html(array_slice((array)$L['history'], 2)), 'uploads/images/istoric-spital.jpg'),
+                $this->anchor($this->bCards('', [['Misiune', implode("\n\n", (array)$L['mission']), 'hands', ''], ['Viziune', implode("\n\n", (array)$L['vision']), 'star', '']]), 'misiune'),
+                $this->bCards('Valori instituționale', array_map(fn($v, $i) => [$v['title'], $v['text'], $i, ''], $L['values'], ['hands', 'award', 'people', 'cpu', 'microscope', 'check'])),
             ]],
             ['misiune-viziune-valori', 'Misiune, viziune, valori', 'page', 'despre-noi', '', '', [], false, '', ['linkUrl' => 'despre-noi/#misiune']],
             ['conducere', 'Conducere', 'page', 'despre-noi', '', '', [

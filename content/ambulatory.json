@@ -116,15 +116,74 @@
   "slug": "cardiologie",
   "name": "Cabinet Cardiologie",
   "icon": "heart",
-  "summary": "Consultații de cardiologie, electrocardiogramă, ecografie cardiacă.",
+  "summary": "Prevenirea, diagnosticarea, tratamentul și monitorizarea bolilor cardiovasculare.",
   "intro": [
-   "Cabinetul de cardiologie asigură consultații de specialitate, electrocardiogramă și ecografie cardiacă.",
-   "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
+   "Cardiologia este o specialitate medicală clinică independentă, responsabilă de prevenirea, diagnosticarea, tratamentul și managementul bolilor cardiovasculare la toate vârstele. Bolile cardiovasculare sunt principala cauză de internare și de deces în România și la nivel global. Din 2021, conform OMS, România se află pe harta țărilor cu risc cardiovascular foarte înalt, în lipsa unei strategii naționale de prevenție primară cu suport legislativ.",
+   "Obiectivul principal al cardiologiei este diagnosticarea și tratarea patologiei cardiovasculare, dar și prevenirea deceselor de cauză cardiovasculară."
   ],
-  "pending": true,
-  "price_group": "Cardiologie",
-  "phone": [
-   "Telefon: 021 255 54 05"
+  "phone": [],
+  "location": "Parter, corpul C, cabinetul 13",
+  "booking": [
+   "– fizic, la cabinetul de cardiologie (o parte însemnată dintre pacienți sunt comuni cu serviciul de Diabet și boli de nutriție, pentru un tratament complex, într-un centru integrat)",
+   "– online, pe site: joi, 08:00 – 10:00",
+   "– telefonic: 021 255 54 05, tasta 3/8, în intervalul 14:00 – 14:30",
+   "Având în vedere numărul mare de pacienți și ocuparea rapidă a programului, în acest cabinet nu se efectuează consultații sau investigații cu plată. În cadrul programului se efectuează și consulturile interclinice din spital, în funcție de urgența cardiologică a fiecărui caz."
+  ],
+  "staff": [
+   [
+    "Asistentă medicală",
+    "As. Dinache Cristina"
+   ]
+  ],
+  "sections": [
+   {
+    "title": "Afecțiuni tratate",
+    "text": [
+     "La cabinetul de cardiologie din ambulatoriul de specialitate se pot adresa pacienți cu următoarele diagnostice:"
+    ],
+    "items": [
+     "sindrom coronarian cronic",
+     "sindrom coronarian acut",
+     "hipertensiune arterială esențială și secundară",
+     "valvulopatii degenerative și congenitale",
+     "cord pulmonar acut și cronic",
+     "tromboză venoasă profundă",
+     "tulburări de ritm supraventriculare și ventriculare",
+     "insuficiență cardiacă acută și cronică",
+     "boală aterosclerotică revascularizată intervențional / chirurgical – monitorizare pe termen lung",
+     "tulburări de conducere – monitorizare și trimitere către centre terțiare, când este necesară stimularea cardiacă permanentă / temporară",
+     "valvulopatii corectate chirurgical / intervențional – monitorizarea terapiei de specialitate și ecocardiografică"
+    ]
+   },
+   {
+    "title": "Cum se desfășoară consultul",
+    "items": [
+     "pacientul vine cu bilet de trimitere de la medicul de familie, de la un medic specialist sau după externarea dintr-un centru terțiar de cardiologie / chirurgie cardiovasculară; programarea se face în funcție de disponibilitate și de tipul diagnosticului",
+     "primul pas este EKG-ul de repaus (derivații precordiale, ale membrelor, drepte și posterioare); EKG-ul se poate efectua și sub manevre de masaj de sinus carotidian, după administrarea terapiei antiaritmice specifice, în timpul și după manevra Valsalva; se determină indicele gleznă-braț",
+     "se monitorizează funcțiile vitale: tensiunea arterială în clinostatism și ortostatism, testul de hipotensiune ortostatică, saturația de oxigen în clinostatism și ortostatism, alura ventriculară",
+     "medicul de specialitate face anamneza și examinarea clinică, apoi întocmește planul pentru stabilirea diagnosticului și completarea investigațiilor",
+     "pacientul primește un plan de tratament și de reevaluare periodică, în funcție de diagnostic și de gravitatea afecțiunii, inclusiv rețete compensate (în regim normal sau cost-volum) și concedii medicale, după caz"
+    ]
+   },
+   {
+    "title": "Investigații",
+    "items": [
+     "consult cardiologic, EKG de repaus și indice gleznă-braț",
+     "ecografie cardiacă transtoracică – urmează să fie contractată prin CASMB (protocol în lucru)",
+     "ecografie transesofagiană – momentan indisponibilă (necesită sondă, cameră dedicată pentru dezinfectarea și întreținerea ei și o cameră de supraveghere a pacientului după investigație, care presupune un grad de sedare)",
+     "ecografie Doppler venoasă, arterială, carotidiană – urmează să fie contractată prin CASMB; momentan indisponibilă",
+     "test EKG de efort – indisponibil",
+     "Holter EKG și Holter TA",
+     "recoltarea de analize specifice",
+     "recomandarea de investigații suplimentare într-un centru terțiar, programat sau în urgență, în funcție de diagnosticul suspicionat: coronarografie, angio-CT coronarian, scintigrafie miocardică, CT / RMN etc."
+    ]
+   }
+  ],
+  "docs_out_title": "Documente eliberate după consult",
+  "docs_out": [
+   "Scrisoare medicală către medicul de familie, pentru continuarea rețetei compensate, cu perioada de valabilitate, data următoarei evaluări și consulturile conexe necesare (de exemplu, endocrinologic, diabetologic)",
+   "Rețete compensate, după caz",
+   "Concediu medical, după caz"
   ]
  },
  {
@@ -307,48 +366,116 @@
   "slug": "medicina-interna",
   "name": "Cabinet Medicină Internă",
   "icon": "stethoscope",
-  "summary": "Consultații pentru afecțiuni acute și cronice.",
+  "summary": "Consultații pentru afecțiuni acute și cronice: hipertensiune, insuficiență cardiacă, boli pulmonare, digestive și metabolice.",
   "sections": [
    {
-    "title": "Servicii medicale",
+    "title": "",
+    "text": [
+     "În funcție de indicația medicului, pacienții pot beneficia de investigații paraclinice efectuate în spital, precum EKG, radiologie, tomografie computerizată (CT) și analize medicale."
+    ]
+   },
+   {
+    "title": "Afecțiuni tratate",
+    "text": [
+     "Pacienții se pot adresa cabinetului pentru evaluarea și monitorizarea următoarelor afecțiuni și simptome:"
+    ],
     "items": [
-     "Situații de urgență medicală: consultații, anamneză, examen clinic și tratament, în limita competenței și a dotării",
-     "Consultații pentru afecțiuni acute și cronice",
-     "Anamneză, examen clinic, analize, explorări și/sau interpretarea celor efectuate de medicul de familie sau de alți medici specialiști, pentru stabilirea diagnosticului",
-     "Prescrierea tratamentului igieno-dietetic și medicamentos, stabilirea conduitei terapeutice și profilactice",
-     "Urmărirea evoluției sub tratamentul stabilit la externarea din spital, dispensarizare",
-     "Recomandări pentru îngrijiri la domiciliu, după caz",
-     "Recomandări pentru dispozitive medicale, după caz",
-     "Bilet de internare",
-     "Bilet de trimitere pentru alte specialități",
-     "Bilet de trimitere pentru investigații paraclinice, după caz",
-     "Eliberare concediu medical"
+     "hipertensiune arterială",
+     "insuficiență cardiacă",
+     "boli pulmonare cronice",
+     "tulburări digestive și gastrite",
+     "steatoză hepatică",
+     "boli metabolice",
+     "anemie",
+     "alte afecțiuni cronice care necesită evaluare medicală sau ajustarea tratamentului"
+    ]
+   },
+   {
+    "title": "Servicii medicale oferite",
+    "items": [
+     "consultații pentru afecțiuni acute și cronice",
+     "evaluarea situațiilor de urgență medicală prin consultație, anamneză, examen clinic și tratament, în limita competenței și a dotării cabinetului",
+     "anamneză și examen clinic",
+     "recomandarea și interpretarea analizelor și explorărilor paraclinice, pentru stabilirea diagnosticului",
+     "prescrierea tratamentului igieno-dietetic și medicamentos",
+     "stabilirea conduitei terapeutice și profilactice",
+     "urmărirea evoluției pacienților aflați sub tratament și dispensarizarea acestora",
+     "recomandări pentru îngrijiri medicale la domiciliu, după caz",
+     "recomandări pentru dispozitive medicale, după caz",
+     "eliberarea biletelor de internare",
+     "eliberarea biletelor de trimitere către alte specialități",
+     "eliberarea biletelor de trimitere pentru investigații paraclinice, după caz",
+     "eliberarea certificatelor de concediu medical, în condițiile legii"
+    ]
+   },
+   {
+    "title": "",
+    "text": [
+     "Pentru stabilirea diagnosticului și evaluarea completă, medicul poate recomanda internarea în spital, unde pacienții pot beneficia de investigații și evaluare medicală completă, precum și de inițierea sau ajustarea tratamentului."
     ]
    }
   ],
-  "hours": [
-   "Ambulatoriu: Luni – Vineri, 07:00 – 13:00"
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ],
+  "hours": [],
+  "phone": [],
   "schedule": [
    [
-    "Dr. Runcanu Nicolae",
-    "Marți: 09:00 – 10:30 · Joi, Vineri: 09:00 – 11:00"
+    "Dr. Haj-Abdo Husein",
+    "Luni, Marți, Vineri: 08:30 – 10:30"
+   ],
+   [
+    "Dr. Dumitru Ana-Maria",
+    "Luni: 10:30 – 11:30 · Miercuri: 08:30 – 11:30 și 12:30 – 13:30"
    ],
    [
     "Dr. Drăghici Saghean Oana Monica",
-    "Miercuri: 12:00 – 13:00 · Joi, Vineri: 11:00 – 13:00"
+    "Luni: 11:30 – 12:30 · Joi: 09:30 – 13:30"
    ],
    [
-    "Dr. Haj-Abdo Husein",
-    "Luni: 07:00 – 13:00 · Marți – Vineri: 07:00 – 09:00"
+    "Dr. Olan Bogdan Viorel",
+    "Marți: 10:30 – 12:30 · Miercuri: 11:30 – 12:30 · Joi: 08:30 – 09:30 · Vineri: 10:30 – 12:30"
    ]
   ],
   "structure": "medicina-interna",
   "price_group": "Medicină internă",
-  "intro": []
+  "intro": [
+   "Cabinetul de Medicină Internă face parte din ambulatoriul integrat al Spitalului Clinic „Nicolae Malaxa”. Activitatea medicală este asigurată de 4 medici."
+  ],
+  "location": "Corpul C, parter, cabinetul 5",
+  "booking": [
+   "Programări online: prin platforma HIPOCRATE – Programări Online.",
+   "Cabinetul nu are un număr de telefon dedicat programărilor. Programările se fac direct la cabinet sau online, prin platforma de programări a spitalului."
+  ],
+  "equipment": [
+   "Tensiometru pentru măsurarea tensiunii arteriale",
+   "Aparatură pentru măsurarea pulsului",
+   "Termometru pentru măsurarea temperaturii corporale"
+  ],
+  "casmb": [
+   "Consultații și servicii medicale acordate conform contractului încheiat cu Casa de Asigurări de Sănătate a Municipiului București (CASMB)."
+  ],
+  "paid_note": "Serviciile medicale cu plată se acordă conform listei de tarife aprobate de spital.",
+  "docs_need": [
+   "Bilet de trimitere de la medicul de familie sau de la medicul specialist aflat în contract cu casa de asigurări de sănătate",
+   "Cardul național de sănătate",
+   "Dovada calității de asigurat, după caz",
+   "Act de identitate (CI / BI / pașaport), în original și copie"
+  ],
+  "docs_in_note": [
+   "Excepții de la obligativitatea biletului de trimitere:",
+   "– pacienții care se prezintă pentru urgențe sau pentru afecțiuni pentru care legislația permite prezentarea directă la medicul specialist",
+   "– pacienții programați de medicul specialist pentru consultațiile ulterioare de control, în condițiile prevăzute de Contractul-cadru",
+   "Documentele medicale solicitate la cerere se eliberează contra cost, conform tarifelor aprobate de spital și prevederilor legale în vigoare."
+  ],
+  "docs_out_title": "Documente eliberate după consult",
+  "docs_out": [
+   "Scrisoare medicală",
+   "Rețetă medicală",
+   "Bilet de trimitere pentru investigații paraclinice",
+   "Bilet de trimitere către alte specialități",
+   "Bilet de internare",
+   "Certificat de concediu medical, în condițiile legii",
+   "Recomandări medicale pentru îngrijiri la domiciliu sau dispozitive medicale, după caz"
+  ]
  },
  {
   "slug": "recuperare",
@@ -582,9 +709,9 @@
   "slug": "obstetrica-ginecologie",
   "name": "Cabinet Obstetrică-Ginecologie",
   "icon": "female",
-  "summary": "Consultații ginecologice și monitorizarea sarcinii.",
+  "summary": "Consultații de ginecologie și monitorizarea sarcinii.",
   "intro": [
-   "Ambulatoriul este dotat cu masă ginecologică, pat de consultații, ecograf, tensiometru, termometru etc. Personalul medical și auxiliar asigură servicii medicale de specialitate în condiții de siguranță, inclusiv recoltarea analizelor medicale."
+   "Cabinetul de obstetrică-ginecologie din ambulatoriul spitalului asigură consultații pentru patologia ginecologică și monitorizarea sarcinii. Activitatea este asigurată de 13 medici ai Secției Clinice de Obstetrică-Ginecologie."
   ],
   "hours": [
    "Program ambulatoriu: Luni – Vineri, 07:00 – 15:00"
@@ -598,11 +725,7 @@
     "Marți: 11:30 – 15:00"
    ],
    [
-    "Dr. Popescu Maria",
-    "Miercuri: 08:00 – 11:30"
-   ],
-   [
-    "Dr. Alexandru Ispas Constantin",
+    "Dr. Ispas Alexandru Constantin",
     "Miercuri: 11:30 – 15:00"
    ],
    [
@@ -623,7 +746,38 @@
    ]
   ],
   "structure": "obstetrica-ginecologie",
-  "price_group": "Obstetrică-Ginecologie"
+  "price_group": "Obstetrică-Ginecologie",
+  "location": "Cabinetul 11",
+  "booking": [
+   "Programări online: www.spitalmalaxa.ro"
+  ],
+  "equipment": [
+   "1 cabinet de consultații",
+   "3 aparate de ultrasonografie",
+   "Colposcop",
+   "Masă ginecologică pentru consultații"
+  ],
+  "sections": [
+   {
+    "title": "Afecțiuni tratate",
+    "items": [
+     "patologie ginecologică benignă și malignă",
+     "monitorizarea sarcinii"
+    ]
+   }
+  ],
+  "docs_need": [
+   "Buletin / carte de identitate",
+   "Cardul național de sănătate / cardul european",
+   "Bilet de trimitere de la medicul de familie"
+  ],
+  "docs_out_title": "Documente eliberate după consult",
+  "docs_out": [
+   "Scrisoare medicală",
+   "Certificat de concediu medical, unde este cazul",
+   "Rețetă electronică (compensată, unde este cazul)",
+   "Bilete de trimitere pentru investigații"
+  ]
  },
  {
   "slug": "oftalmologie",
@@ -904,15 +1058,15 @@
     ]
    }
   ],
-  "hours": [
-   "Luni, Miercuri: 12:00 – 19:00",
-   "Marți, Joi, Vineri: 07:00 – 14:00"
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ],
+  "hours": [],
+  "phone": [],
   "price_group": "Stomatologie",
-  "intro": []
+  "intro": [],
+  "booking": [
+   "Programări telefonice: 021 255 54 05, în intervalul:",
+   "– luni și miercuri: 12:00 – 19:00",
+   "– marți, joi și vineri: 07:00 – 14:00"
+  ]
  },
  {
   "slug": "urologie",

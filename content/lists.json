@@ -2309,19 +2309,27 @@
  "values": [
   {
    "title": "Empatie, umanitate și respect",
-   "text": "Tratăm fiecare pacient cu demnitate, ascultăm și explicăm."
+   "text": "Respectăm demnitatea, drepturile și particularitățile fiecărui pacient, promovând comunicarea deschisă, încrederea și participarea informată la deciziile privind îngrijirea medicală."
   },
   {
-   "title": "Excelență profesională",
-   "text": "Investim continuu în formarea echipei și în standarde clinice înalte."
+   "title": "Competență profesională și siguranța pacientului",
+   "text": "Susținem competența, integritatea și formarea profesională continuă, prin practici medicale fundamentate pe dovezi științifice și respectarea standardelor de calitate și siguranță."
+  },
+  {
+   "title": "Colaborare și multidisciplinaritate",
+   "text": "Promovăm cooperarea între specialitățile medicale și chirurgicale, serviciile paraclinice și ambulatorii, pentru asigurarea unor îngrijiri integrate, coordonate și adaptate complexității fiecărui caz."
   },
   {
    "title": "Inovație și progres",
-   "text": "Adoptăm tehnologii și metode noi atunci când aduc beneficii reale pacienților."
+   "text": "Încurajăm adoptarea responsabilă a tehnologiilor medicale, digitalizarea și interoperabilitatea sistemelor informatice, pentru îmbunătățirea proceselor clinice și administrative."
   },
   {
-   "title": "Transparență",
-   "text": "Comunicăm deschis despre activitatea, rezultatele și resursele spitalului."
+   "title": "Educație și cercetare",
+   "text": "Valorificăm parteneriatele academice cu Universitatea de Medicină și Farmacie „Carol Davila” și Universitatea „Titu Maiorescu”, susținând educația medicală, cercetarea științifică și dezvoltarea profesională."
+  },
+  {
+   "title": "Transparență și responsabilitate",
+   "text": "Promovăm etica, transparența decizională, evaluarea performanței și utilizarea eficientă a resurselor, printr-un management orientat către calitate, sustenabilitate și interesul public."
   }
  ],
  "contests": [
@@ -3039,11 +3047,26 @@
   "posts_total": "540 de posturi, din care 25 de conducere și 515 de execuție"
  },
  "history": [
-  "Spitalul poartă numele lui Nicolae Malaxa, industriaș vizionar născut la Huși și inginer format la Politehnica din Karlsruhe, în Germania. În 1921 a înființat un atelier pentru fabricarea materialului rulant și repararea locomotivelor și a vagoanelor, iar în perioada 1923–1927 a construit o uzină lângă Halta Titan. Patru ani mai târziu a încheiat cu Căile Ferate Române un contract pentru fabricarea unor locomotive de concepție proprie românească.",
-  "Înființată în anul 1963, Policlinica „23 August” deservea întreaga platformă industrială „23 August”. În anul 1991, Spitalul de Întreprindere „23 August” a primit actuala denumire, Spitalul Clinic „Nicolae Malaxa”. În perioada 2007–2008 spitalul a intrat într-un amplu proces de consolidare, reamenajare și dotare, finalizat în anul 2010, iar din 2011 a preluat o parte din activitatea Spitalului Clinic Caritas – Acad. Prof. Dr. „Nicolae Cajal” (obstetrică-ginecologie, neonatologie, chirurgie, ATI și anatomie patologică), ca urmare a desființării acestuia."
+  "Istoria Spitalului Clinic „Nicolae Malaxa” este strâns legată de dezvoltarea industrială și urbană a Bucureștiului, reflectând, de-a lungul a peste șase decenii, evoluția și transformările sistemului sanitar românesc.",
+  "Înființată în anul 1963, Policlinica „23 August” avea inițial rolul de a asigura asistență medicală angajaților platformei industriale cu același nume, unul dintre cele mai importante centre industriale ale Capitalei. În timp, activitatea unității s-a extins și diversificat, evoluând către o structură spitalicească multidisciplinară.",
+  "În anul 1991, Spitalul de Întreprindere „23 August” a primit denumirea de Spitalul Clinic „Nicolae Malaxa”, în memoria inginerului și industriașului român Nicolae Malaxa, personalitate reprezentativă pentru dezvoltarea economică și industrială a României interbelice, al cărui nume rămâne asociat cu modernizarea și progresul tehnologic.",
+  "În anul 2011, odată cu desființarea Spitalului Clinic Caritas – Acad. Prof. Dr. „Nicolae Cajal”, unitatea a preluat activitatea unor specialități precum obstetrică-ginecologie, neonatologie, chirurgie generală, anestezie și terapie intensivă și anatomie patologică. Această etapă a contribuit semnificativ la extinderea și diversificarea serviciilor medicale oferite.",
+  "În prezent, Spitalul Clinic „Nicolae Malaxa” este o unitate sanitară publică aflată în subordinea Administrației Spitalelor și Serviciilor Medicale București (ASSMB), cu o structură de 263 de paturi pentru spitalizare continuă și 10 paturi pentru spitalizare de zi.",
+  "Spitalul oferă servicii medicale în regim de spitalizare continuă, spitalizare de zi și ambulatoriu integrat, acoperind specialitățile medicină internă, diabet zaharat, nutriție și boli metabolice, alergologie și imunologie clinică, chirurgie generală, oftalmologie, obstetrică-ginecologie, neonatologie, anestezie și terapie intensivă, precum și medicină fizică și de reabilitare. Activitatea medicală este completată de consultații de specialitate în ambulatoriu, servicii de planificare familială, psihologie și asistență stomatologică de urgență.",
+  "Serviciile de recuperare medicală, medicină fizică și balneologie, accesibile atât pacienților internați, cât și celor din ambulatoriu, împreună cu serviciile de laborator, radiologie și imagistică medicală, explorări funcționale și anatomie patologică, contribuie la asigurarea unui parcurs medical integrat, de la diagnostic și tratament până la recuperare.",
+  "În calitatea sa de spital clinic, unitatea desfășoară activități de învățământ medical și formare profesională, contribuind la pregătirea viitorilor specialiști și la dezvoltarea continuă a competențelor personalului medical.",
+  "Astăzi, la peste șase decenii de la înființare, Spitalul Clinic „Nicolae Malaxa” își continuă dezvoltarea ca unitate medicală multidisciplinară, orientată către calitatea actului medical, siguranța pacientului și asigurarea accesului la servicii de sănătate adaptate nevoilor comunității."
  ],
- "mission": "[[Text provizoriu – formularea finală va fi transmisă de conducerea spitalului.]] Spitalul Clinic „Nicolae Malaxa” oferă servicii medicale de spitalizare continuă, spitalizare de zi și ambulatoriu, sigure și de calitate, accesibile tuturor pacienților, cu respect pentru demnitatea și drepturile fiecăruia, și contribuie la formarea profesională a viitorilor medici, în colaborare cu UMF „Carol Davila”.",
- "vision": "[[Text provizoriu – formularea finală va fi transmisă de conducerea spitalului.]] Să fie un spital clinic de referință pentru comunitatea din estul Bucureștiului, recunoscut pentru calitatea actului medical, pentru siguranța pacienților și pentru activitatea didactică și de cercetare.",
+ "mission": [
+  "Misiunea Spitalului Clinic „Nicolae Malaxa” este de a asigura servicii medicale accesibile, sigure și de calitate, printr-o abordare multidisciplinară, centrată pe pacient, fundamentată pe competență profesională, responsabilitate și respectarea demnității umane.",
+  "Prin serviciile de spitalizare continuă, spitalizare de zi și ambulatoriu de specialitate, oferim îngrijiri medicale în domenii precum medicina internă, diabetul zaharat, nutriția și bolile metabolice, alergologia și imunologia clinică, obstetrica-ginecologia, chirurgia generală, oftalmologia, neonatologia, medicina fizică și de reabilitare, anestezia și terapia intensivă. Activitatea clinică este susținută de serviciile de laborator, radiologie și imagistică medicală, inclusiv investigații ecografice, tomografie computerizată și mamografie, în concordanță cu dezvoltarea infrastructurii de diagnostic.",
+  "În calitate de spital clinic, contribuim la educația medicală universitară și postuniversitară, formarea profesională și cercetarea științifică, în colaborare cu Universitatea de Medicină și Farmacie „Carol Davila” și Universitatea „Titu Maiorescu”, valorificând experiența și competențele profesionale ale personalului medical."
+ ],
+ "vision": [
+  "Viziunea noastră este dezvoltarea Spitalului Clinic „Nicolae Malaxa” ca instituție medicală modernă, adaptată nevoilor de sănătate ale comunității și evoluției practicii medicale, prin îmbunătățirea continuă a calității serviciilor și a siguranței pacientului.",
+  "Direcțiile strategice urmăresc modernizarea infrastructurii, dezvoltarea ambulatoriului integrat, extinderea capacităților de diagnostic și consolidarea colaborării multidisciplinare, pentru asigurarea unui parcurs medical coerent, de la prevenție și diagnostic până la tratament, recuperare și monitorizare.",
+  "Digitalizarea proceselor clinice și administrative, interoperabilitatea sistemelor informatice și integrarea tehnologiilor medicale moderne reprezintă instrumente pentru eficientizarea activității, îmbunătățirea comunicării între specialități și utilizarea responsabilă a resurselor."
+ ],
  "presentation": [
   {
    "id": "camera-de-garda",

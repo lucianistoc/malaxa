@@ -37,4 +37,10 @@ return [
     'service/psihologie' => 'ambulatoriu/psihologie',
     'service/stomatologie' => 'ambulatoriu/stomatologie',
     'service/orl' => 'ambulatoriu/orl',
+    // Doctors no longer on the sections' lists (hospital forms, Dec 2026)
+    'team/lungana-mihai-florin' => 'team',
+    'team/runcanu-nicolae' => 'team',
+    'team/popescu-cristian' => 'team',
+    'team/popescu-maria' => 'team',
+    'team/munteanu-andreea' => 'team',
 ];

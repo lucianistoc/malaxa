@@ -723,6 +723,8 @@ def sort_key(name):
 
 
 DOCS.sort(key=lambda d: sort_key(d["name"]))
+# Doctors no longer on the sections' lists (hospital forms, Dec 2026): their old profile pages forward to the doctors list.
+REMOVED_DOCTORS = ["lungana-mihai-florin", "runcanu-nicolae", "popescu-cristian", "popescu-maria", "munteanu-andreea"]
 
 
 # ==== helpers =================================================================
@@ -1018,23 +1020,25 @@ def home():
 
 def about():
     values = "".join(f'<div class="card"><div class="card-icon">{icon(i)}</div><h3>{E(v["title"])}</h3><p>{rich(v["text"])}</p></div>'
-                     for v, i in zip(L["values"], ["hands", "award", "cpu", "check"]))
-    h1, h2 = L["history"]
+                     for v, i in zip(L["values"], ["hands", "award", "people", "cpu", "microscope", "check"]))
+    hist = L["history"]
+    def block(paras_):
+        return "".join(f"<p>{rich(p)}</p>" for p in ([paras_] if isinstance(paras_, str) else paras_))
     body = page_hero("Scurt istoric", [("Despre noi", None)]) + f"""
 <section class="section"><div class="container split">
-  <div class="media"><img src="{R}uploads/images/nicolae-malaxa.jpg" alt="Nicolae Malaxa" style="object-fit:contain;background:#fff"></div>
-  <div class="prose"><span class="eyebrow">Istoric</span><h2>Scurt istoric</h2><p>{E(h1)}</p></div>
+  <div class="media"><img src="{R}uploads/images/istoric-malaxa.jpg" alt="Nicolae Malaxa, trenul Malaxa și clădirea spitalului" style="object-fit:contain;background:#fff"></div>
+  <div class="prose"><span class="eyebrow">Istoric</span><h2>Istoric și prezentare generală</h2>{block(hist[:2])}</div>
 </div></section>
 <section class="section bg-soft"><div class="container split">
-  <div class="prose"><p>{E(h2)}</p><a class="btn btn-primary" href="{R}structura-organizatorica/">Structura organizatorică</a></div>
-  <div class="media"><img src="{R}uploads/images/locomotiva.jpg" alt="Locomotivă Malaxa"></div>
+  <div class="prose">{block(hist[2:])}<a class="btn btn-primary" href="{R}structura-organizatorica/">Structura organizatorică</a></div>
+  <div class="media"><img src="{R}uploads/images/istoric-spital.jpg" alt="Nicolae Malaxa, uzina, medici și clădirea Spitalului Clinic „Nicolae Malaxa”" style="object-fit:contain;background:#fff"></div>
 </div></section>
 <section class="section" id="misiune"><div class="container">
   <div class="grid g2">
-    <div class="card"><div class="card-icon">{icon('hands')}</div><h3>Misiune</h3><p>{rich(L['mission'])}</p></div>
-    <div class="card"><div class="card-icon">{icon('star')}</div><h3>Viziune</h3><p>{rich(L['vision'])}</p></div>
+    <div class="card"><div class="card-icon">{icon('hands')}</div><h3>Misiune</h3>{block(L['mission'])}</div>
+    <div class="card"><div class="card-icon">{icon('star')}</div><h3>Viziune</h3>{block(L['vision'])}</div>
   </div>
-  <div class="section-head" style="margin-top:60px"><h2>Valori</h2></div><div class="grid g4">{values}</div>
+  <div class="section-head" style="margin-top:60px"><h2>Valori instituționale</h2></div><div class="grid g3">{values}</div>
 </div></section>"""
     layout("despre-noi/", "Scurt istoric", body, current="despre-noi/")
 
@@ -1344,8 +1348,9 @@ def build():
     visit_rules(); feedback_page(); health_education(); faq_page(); public_interest(); contact(); accessibility(); privacy()
     search_page(); not_found()
     # Old addresses keep working
-    for old, new in [("specialitati-medicale/", "spital/"), ("internare-si-externare/", "tipuri-de-prezentare/"), ("echipa-de-management/", "conducere/"),
-                     ("service/psihologie/", "ambulatoriu/psihologie/"), ("service/stomatologie/", "ambulatoriu/stomatologie/"), ("service/orl/", "ambulatoriu/orl/")]:
+    for old, new in ([("specialitati-medicale/", "spital/"), ("internare-si-externare/", "tipuri-de-prezentare/"), ("echipa-de-management/", "conducere/"),
+                     ("service/psihologie/", "ambulatoriu/psihologie/"), ("service/stomatologie/", "ambulatoriu/stomatologie/"), ("service/orl/", "ambulatoriu/orl/")]
+                     + [(f"team/{slug}/", "team/") for slug in REMOVED_DOCTORS]):
         redirect(old, new)
 
     (OUT / "search-index.json").write_text(json.dumps(SEARCH_INDEX, ensure_ascii=False), encoding="utf-8")
