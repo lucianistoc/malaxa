@@ -255,7 +255,7 @@
       {%- set media = media + 1 -%}
       <section class="section{{ media is even ? ' bg-soft' }}"{{ id|raw }}><div class="container split">
         {%- set text -%}<div class="prose">{% if h %}<h2>{{ h }}</h2>{% endif %}{{ b.body|replace('{siteUrl}', siteUrl)|drafts }}</div>{%- endset -%}
-        {%- set pic -%}{% if img %}<div class="media"><img src="{{ img.url }}" alt="{{ img.alt ?? h }}"></div>{% endif %}{%- endset -%}
+        {%- set pic -%}{% if img %}<div class="media"><img src="{{ img.url }}" alt="{{ img.alt ?? h }}" style="object-fit:contain;background:#fff"></div>{% endif %}{%- endset -%}
         {{ (media is odd ? pic ~ text : text ~ pic)|raw }}
       </div></section>
     {%- elseif b.type.handle == 'blockCards' -%}

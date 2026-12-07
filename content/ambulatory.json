@@ -1058,15 +1058,15 @@
     ]
    }
   ],
-  "hours": [
-   "Luni, Miercuri: 12:00 – 19:00",
-   "Marți, Joi, Vineri: 07:00 – 14:00"
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ],
+  "hours": [],
+  "phone": [],
   "price_group": "Stomatologie",
-  "intro": []
+  "intro": [],
+  "booking": [
+   "Programări telefonice: 021 255 54 05, în intervalul:",
+   "– luni și miercuri: 12:00 – 19:00",
+   "– marți, joi și vineri: 07:00 – 14:00"
+  ]
  },
  {
   "slug": "urologie",
