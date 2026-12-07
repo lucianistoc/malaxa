@@ -723,6 +723,8 @@ def sort_key(name):
 
 
 DOCS.sort(key=lambda d: sort_key(d["name"]))
+# Doctors no longer on the sections' lists (hospital forms, Dec 2026): their old profile pages forward to the doctors list.
+REMOVED_DOCTORS = ["lungana-mihai-florin", "runcanu-nicolae", "popescu-cristian", "popescu-maria", "munteanu-andreea"]
 
 
 # ==== helpers =================================================================
@@ -1344,8 +1346,9 @@ def build():
     visit_rules(); feedback_page(); health_education(); faq_page(); public_interest(); contact(); accessibility(); privacy()
     search_page(); not_found()
     # Old addresses keep working
-    for old, new in [("specialitati-medicale/", "spital/"), ("internare-si-externare/", "tipuri-de-prezentare/"), ("echipa-de-management/", "conducere/"),
-                     ("service/psihologie/", "ambulatoriu/psihologie/"), ("service/stomatologie/", "ambulatoriu/stomatologie/"), ("service/orl/", "ambulatoriu/orl/")]:
+    for old, new in ([("specialitati-medicale/", "spital/"), ("internare-si-externare/", "tipuri-de-prezentare/"), ("echipa-de-management/", "conducere/"),
+                     ("service/psihologie/", "ambulatoriu/psihologie/"), ("service/stomatologie/", "ambulatoriu/stomatologie/"), ("service/orl/", "ambulatoriu/orl/")]
+                     + [(f"team/{slug}/", "team/") for slug in REMOVED_DOCTORS]):
         redirect(old, new)
 
     (OUT / "search-index.json").write_text(json.dumps(SEARCH_INDEX, ensure_ascii=False), encoding="utf-8")

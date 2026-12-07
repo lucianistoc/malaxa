@@ -23,17 +23,7 @@
   "slug": "birnoiu-carmen",
   "name": "Dr. Bîrnoiu Carmen",
   "grade": "Medic specialist ATI",
-  "role": "",
-  "photo": "",
-  "bio": "",
-  "cabinet": null,
-  "section": "ati"
- },
- {
-  "slug": "munteanu-andreea",
-  "name": "Dr. Munteanu Andreea",
-  "grade": "Medic specialist ATI",
-  "role": "",
+  "role": "Coordonator UTS",
   "photo": "",
   "bio": "",
   "cabinet": null,
@@ -300,16 +290,6 @@
   "section": "radiologie"
  },
  {
-  "slug": "runcanu-nicolae",
-  "name": "Dr. Runcanu Nicolae",
-  "grade": "Medic primar medicină internă, doctor în medicină, șef de lucrări",
-  "role": "",
-  "photo": "",
-  "bio": "Competență în ecografie generală, endoscopie digestivă, managementul serviciilor de sănătate.",
-  "cabinet": "medicina-interna",
-  "section": null
- },
- {
   "slug": "obilisteanu-gabriela-carmen",
   "name": "Dr. Obilișteanu Gabriela Carmen",
   "grade": "Medic primar medicină internă, doctor în medicină, șef de lucrări, competență în managementul serviciilor de sănătate",
@@ -336,7 +316,7 @@
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "medicina-interna",
   "section": "medicina-interna"
  },
  {
@@ -396,7 +376,7 @@
   "role": "Șef secție",
   "photo": "",
   "bio": "Coordonator program de rezidențiat pentru specialitatea obstetrică-ginecologie.",
-  "cabinet": "obstetrica-ginecologie",
+  "cabinet": null,
   "section": "obstetrica-ginecologie"
  },
  {
@@ -422,17 +402,7 @@
  {
   "slug": "isopescu-florin",
   "name": "Dr. Isopescu Florin",
-  "grade": "Asistent universitar, medic primar obstetrică-ginecologie",
-  "role": "",
-  "photo": "",
-  "bio": "",
-  "cabinet": null,
-  "section": "obstetrica-ginecologie"
- },
- {
-  "slug": "alexandru-ispas-constantin",
-  "name": "Dr. Alexandru Ispas Constantin",
-  "grade": "Asistent universitar, medic primar obstetrică-ginecologie",
+  "grade": "Șef de lucrări UMF „Carol Davila”, medic primar obstetrică-ginecologie",
   "role": "",
   "photo": "",
   "bio": "",
@@ -440,13 +410,13 @@
   "section": "obstetrica-ginecologie"
  },
  {
-  "slug": "popescu-cristian",
-  "name": "Dr. Popescu Cristian",
-  "grade": "Medic primar obstetrică-ginecologie",
+  "slug": "alexandru-ispas-constantin",
+  "name": "Dr. Ispas Alexandru Constantin",
+  "grade": "Asistent universitar, medic primar obstetrică-ginecologie",
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "obstetrica-ginecologie",
   "section": "obstetrica-ginecologie"
  },
  {
@@ -466,7 +436,7 @@
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "obstetrica-ginecologie",
   "section": "obstetrica-ginecologie"
  },
  {
@@ -480,60 +450,50 @@
   "section": "obstetrica-ginecologie"
  },
  {
-  "slug": "popescu-maria",
-  "name": "Dr. Popescu Maria",
+  "slug": "radulescu-corina",
+  "name": "Dr. Rădulescu Corina",
   "grade": "Medic primar obstetrică-ginecologie",
   "role": "",
   "photo": "",
   "bio": "",
   "cabinet": "obstetrica-ginecologie",
-  "section": null
- },
- {
-  "slug": "radulescu-corina",
-  "name": "Dr. Rădulescu Corina",
-  "grade": "Medic specialist obstetrică-ginecologie",
-  "role": "",
-  "photo": "",
-  "bio": "",
-  "cabinet": null,
   "section": "obstetrica-ginecologie"
  },
  {
   "slug": "mateescu-radu",
-  "name": "Dr. Mateescu Radu",
-  "grade": "Medic specialist obstetrică-ginecologie",
+  "name": "Dr. Mateescu Radu Nicolae",
+  "grade": "Asistent universitar, medic primar obstetrică-ginecologie",
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "obstetrica-ginecologie",
   "section": "obstetrica-ginecologie"
  },
  {
   "slug": "rotaru-ana-maria",
   "name": "Dr. Rotaru Ana-Maria",
-  "grade": "Medic specialist obstetrică-ginecologie",
+  "grade": "Medic primar obstetrică-ginecologie",
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "obstetrica-ginecologie",
   "section": "obstetrica-ginecologie"
  },
  {
   "slug": "antonovici-marina",
   "name": "Dr. Antonovici Marina",
-  "grade": "Medic specialist obstetrică-ginecologie",
+  "grade": "Asistent universitar, medic primar obstetrică-ginecologie",
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "obstetrica-ginecologie",
   "section": "obstetrica-ginecologie"
  },
  {
   "slug": "teodorescu-cristina",
   "name": "Dr. Teodorescu Cristina",
   "grade": "Medic primar obstetrică-ginecologie",
-  "role": "Nucleu cercetare studii clinice",
+  "role": "Nucleu de cercetare – studii clinice",
   "photo": "",
   "bio": "",
   "cabinet": null,
@@ -543,20 +503,20 @@
   "slug": "gardescu-marie-jeanne",
   "name": "Dr. Gârdescu Marie Jeanne",
   "grade": "Medic primar obstetrică-ginecologie",
-  "role": "Nucleu cercetare studii clinice",
+  "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "obstetrica-ginecologie",
   "section": "obstetrica-ginecologie"
  },
  {
   "slug": "andrei-plotogea-mihaela-nicoleta",
   "name": "Dr. Andrei (Plotogea) Mihaela Nicoleta",
   "grade": "Șef de lucrări UMF „Carol Davila”, medic primar obstetrică-ginecologie",
-  "role": "Nucleu cercetare studii clinice",
+  "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "obstetrica-ginecologie",
   "section": "obstetrica-ginecologie"
  },
  {
@@ -676,7 +636,7 @@
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "medicina-interna",
   "section": "medicina-interna"
  },
  {
@@ -698,5 +658,35 @@
   "bio": "",
   "cabinet": null,
   "section": "radiologie"
+ },
+ {
+  "slug": "lungeanu-juravle-laura",
+  "name": "Dr. Lungeanu-Juravle Laura",
+  "grade": "Medic primar cardiologie",
+  "role": "",
+  "photo": "",
+  "bio": "",
+  "cabinet": "cardiologie",
+  "section": null
+ },
+ {
+  "slug": "lefter-viorica",
+  "name": "Dr. Lefter Viorica",
+  "grade": "Medic primar ATI",
+  "role": "",
+  "photo": "",
+  "bio": "",
+  "cabinet": null,
+  "section": "ati"
+ },
+ {
+  "slug": "teighiu-andreea",
+  "name": "Dr. Teighiu Andreea",
+  "grade": "Medic specialist ATI",
+  "role": "",
+  "photo": "",
+  "bio": "",
+  "cabinet": null,
+  "section": "ati"
  }
 ]

@@ -602,25 +602,23 @@
   "name": "Secția Clinică Obstetrică-Ginecologie",
   "category": "clinic",
   "icon": "female",
-  "summary": "Secție clinică cu 50 de paturi, 2 săli de naștere și gardă non-stop cu 3 linii.",
-  "beds": "50 paturi",
+  "summary": "Secție clinică universitară cu 50 de paturi: obstetrică, sală de naștere, lăuzie și ginecologie.",
+  "beds": "50 paturi; 15 medici",
   "intro": [
-   "Departamentul de obstetrică și ginecologie al Spitalului Clinic „Nicolae Malaxa” cuprinde medici bine pregătiți și cu experiență în acordarea de servicii medicale de excelență, care pun mereu femeia în centrul atenției, oferindu-le pacientelor acces la cele mai moderne metode de diagnostic și tratament și, nu în ultimul rând, confort fizic și psihic.",
-   "Colectivul, bazat pe înțelegere și comunicare, atât între membrii echipei, cât și în relația medic-pacient, permite abordarea și tratarea unor cazuri complexe, atât din sfera ginecologică, cât și din cea obstetricală; femeia gravidă are nevoie de empatie și înțelegere, dar și de tratament și monitorizare permanentă. Este asigurată o varietate de servicii care acoperă majoritatea afecțiunilor feminine, indiferent de vârstă: de la infertilitate, asistență la naștere, afecțiuni ginecologice sau oncologice, până la menopauză.",
-   "Secția de obstetrică (sala de nașteri, obstetrică patologică) asigură dispensarizarea și monitorizarea gravidelor pe toată perioada sarcinii, cu evaluare clinică, biologică și ecografică și cu tratarea complicațiilor specifice fiecărui trimestru de sarcină. Sala de nașteri asigură asistența la naștere atât pentru nașterile normale, cât și pentru cele complicate sau cu risc crescut cunoscut, susținând fiecare pacientă fiziologic și psihologic în procesul nașterii. Secția de neonatologie asigură îngrijirea nou-născuților cu vârsta gestațională mai mare de 32 de săptămâni. Îngrijirea postpartum a mamei și a nou-născutului se face în regim de rooming-in, cu posibilitatea cazării în rezerve cu confort sporit.",
-   "Secția de ginecologie efectuează intervenții ginecologice prin abord abdominal deschis sau laparoscopic, chirurgie ginecologică oncologică, chirurgie vaginală și intervenții în regim de spitalizare de zi (chiuretaje uterine hemostatice și biopsice, histeroscopii, histerosalpingografii, colposcopii și video-colposcopii, întreruperea cursului normal al sarcinii). Secția clinică are 6 cadre universitare, care asigură instruirea și formarea studenților și a medicilor rezidenți, susținând astfel dezvoltarea cunoștințelor, aptitudinilor și tehnicilor necesare viitorilor medici.",
-   "Departamentul cuprinde un nucleu de cercetare, alcătuit din 3 cercetători științifici, în cadrul căruia se desfășoară în permanență studii clinice.",
-   "Ambulatoriul de specialitate este asigurat de medicii secției.",
-   "Serviciul de gardă asigură asistență non-stop, cu 3 linii de gardă."
+   "Departamentul de obstetrică și ginecologie al Spitalului Clinic „Nicolae Malaxa” are o experiență bogată în asistența medicală pentru sănătatea femeii. Colectivul este format din medici bine pregătiți și cu experiență în acordarea de servicii medicale de excelență. Secția clinică are 8 cadre universitare și medici primari cu competențe în laparoscopie, histeroscopie, colposcopie și medicină materno-fetală. Departamentul cuprinde un nucleu de cercetare, în cadrul căruia se desfășoară continuu studii clinice.",
+   "Secția de obstetrică (sala de nașteri, obstetrică patologică) asigură dispensarizarea și monitorizarea pe toată perioada sarcinii, cu evaluare clinică, biologică și ecografică și cu tratarea complicațiilor specifice fiecărui trimestru. Sala de nașteri asigură asistența la naștere atât pentru nașterile necomplicate, cât și pentru cele complicate sau cu risc crescut cunoscut, susținând fiecare pacientă fiziologic și psihologic în procesul nașterii.",
+   "Compartimentul de lăuzie asigură îngrijirea postpartum a mamei și a nou-născutului în regim de rooming-in, cu posibilitatea cazării în rezerve cu confort sporit, promovând alimentația naturală și confortul emoțional al proaspetelor mame.",
+   "Secția Clinică de Obstetrică-Ginecologie a fost formată în 2011: în urma reorganizării rețelei sanitare din București și a desființării Spitalului Clinic Caritas, Spitalul Malaxa a preluat integral atribuțiile, personalul și structura secțiilor de obstetrică-ginecologie, neonatologie, chirurgie și ATI ale acestuia. Secția are statut clinic universitar și este o bază importantă de învățământ pentru studenții și rezidenții Disciplinei de Obstetrică-Ginecologie a UMF „Carol Davila” București."
   ],
   "equipment": [
-   "50 de paturi",
-   "2 săli de operație dotate ultramodern, cu linie de laparoscopie STORZ și aparatură de electrochirurgie",
+   "2 săli de operație",
    "2 săli de naștere",
    "4 aparate de ultrasonografie",
-   "8 cardiotocografe pentru monitorizarea uterofetală externă",
-   "Colposcop cu electrocauter.",
-   "Laparoscop cu histeroscop."
+   "6 cardiotocografe pentru monitorizarea utero-fetală externă, cu stație centrală de monitorizare",
+   "Colposcop",
+   "Linie de laparoscopie STORZ",
+   "Linie de histeroscopie STORZ",
+   "3 unități de electrochirurgie"
   ],
   "phone": [
    "Telefon: 021 255 54 05 – tasta 5 (Secții spital), urmată de tasta 1 (Obstetrică-Ginecologie)"
@@ -631,7 +629,56 @@
    "uploads/images/galerie-foto/ginecologie/3.jpg"
   ],
   "price_group": "Obstetrică-Ginecologie",
-  "cabinet": "obstetrica-ginecologie"
+  "cabinet": "obstetrica-ginecologie",
+  "location": "Etajele 2 și 3",
+  "booking": [
+   "Programări online: www.spitalmalaxa.ro"
+  ],
+  "sections": [
+   {
+    "title": "Afecțiuni tratate",
+    "items": [
+     "patologie ginecologică benignă și malignă",
+     "monitorizarea sarcinii și nașterea"
+    ]
+   }
+  ],
+  "docs_in": [
+   "Persoane asigurate:",
+   "buletin / carte de identitate",
+   "bilet de trimitere de la medicul de familie, cu recomandare de internare",
+   "bilet de internare de la medicul specialist, cu recomandare de internare / scrisoare medicală la externare, cu indicație de revenire pentru internare / scrisoare medicală de la medicii din ambulatoriul spitalului",
+   "adeverință de salariat – pentru angajați, când este necesară eliberarea certificatului de concediu medical",
+   "decizia de acordare a indemnizației de șomaj (pentru șomerii indemnizați) sau adeverința de înregistrare ca șomer / persoană în căutarea unui loc de muncă (pentru șomerii neindemnizați)",
+   "cupon de pensie – pentru pensionari",
+   "adeverință de elev / student",
+   "adeverință de la primărie – pentru persoanele cu ajutor social",
+   "cardul național de sănătate / cardul european",
+   "Persoane neasigurate:",
+   "buletin / carte de identitate",
+   "certificat de atestare fiscală"
+  ],
+  "docs_out": [
+   "Bilet de externare",
+   "Scrisoare medicală",
+   "Decontul cheltuielilor de spitalizare",
+   "Certificat de concediu medical, unde este cazul",
+   "Rețetă electronică (compensată, unde este cazul)"
+  ],
+  "luggage": [
+   "Spitalul asigură cămașa pentru mamă și tot ce are nevoie nou-născutul pe durata internării. Nu este necesar să cumpărați niciun medicament sau material sanitar pe durata internării.",
+   "Bagajul pentru maternitate:",
+   "– igienă personală: pastă și periuță de dinți, deodorant, perie de păr, absorbante pentru sâni (dischete din bumbac), absorbante externe postpartum, șervețele",
+   "– hidratare și obiecte utile: apă plată, ceai neîndulcit, o cană, o linguriță",
+   "– lenjerie: lenjerie intimă din bumbac (talie înaltă) sau lenjerie pentru lăuze",
+   "– documente: carte de identitate, certificat de căsătorie, card de sănătate, dosarul cu analizele din sarcină",
+   "– pentru externarea bebelușului: hăinuțe, păturică, coșuleț sau port-bebe pentru plecarea acasă",
+   "Bagajul pentru ginecologie:",
+   "– igienă personală: pastă și periuță de dinți, deodorant, perie de păr, absorbante externe, șervețele",
+   "– hidratare și obiecte utile: apă plată, ceai neîndulcit, o cană, o linguriță",
+   "– lenjerie: lenjerie intimă din bumbac",
+   "– documente: carte de identitate, card de sănătate, dosarul cu investigațiile efectuate"
+  ]
  },
  {
   "slug": "ati",
@@ -639,39 +686,85 @@
   "category": "clinic",
   "icon": "heartbeat",
   "summary": "Compartiment cu 13 paturi: anestezie, terapie intensivă și transfuzii.",
-  "beds": "13 paturi",
+  "beds": "13 paturi: 10 TIP și 1 TI la etajul 1, 2 SPA la etajul 2",
   "intro": [
-   "Compartimentul ATI are 13 paturi și asigură serviciile de anestezie, terapie intensivă și transfuzii. Compartimentul nu face internări proprii: pacienții sunt transferați din celelalte secții ale spitalului, cu acordul medicului șef ATI.",
-   "Punctul de transfuzii este în subordinea Compartimentului ATI și determină grupa sanguină, Rh-ul și compatibilitățile. Compartimentul ATI deservește toate secțiile spitalului pentru consulturi interdisciplinare, transfuzii, montarea cateterelor venoase centrale (CVC) și a cateterelor arteriale pentru determinarea gazelor sanguine (ASTRUP)."
+   "Compartimentul ATI are 13 paturi: 10 paturi de terapie intensivă (TIP) și 1 pat TI, la etajul 1, și 2 paturi SPA, la etajul 2, în blocul operator, pentru supravegherea anestezică de scurtă durată.",
+   "Compartimentul nu face internări proprii: spitalizarea este continuă, prin transferul pacienților internați în celelalte secții. Internarea în ATI se face cu acordul medicului șef ATI între orele 08:00 și 14:00 sau al medicului de gardă ATI după ora 14:00."
   ],
   "sections": [
    {
     "title": "Servicii medicale efectuate",
     "items": [
-     "Consult preanestezic",
-     "Consulturi interdisciplinare",
-     "Puncții arteriale și venoase",
-     "Montare de catetere venoase centrale (CVC)",
-     "Anestezii de toate tipurile: anestezii de conducere, rahianestezii, anestezie peridurală, anestezie analgetică, anestezii intravenoase, anestezii pe pivot volatil",
-     "Anestezii inhalatorii"
+     "anestezie generală cu intubație oro-traheală pentru intervenții ginecologice și chirurgicale",
+     "anestezie generală intravenoasă pentru intervenții ginecologice, chirurgicale și obstetricale scurte",
+     "anestezie generală la cerere pentru întreruperi de sarcină",
+     "anestezie de conducere – rahianestezie, anestezie epidurală, anestezie combinată rahidiană și epidurală",
+     "analgezie epidurală pentru nașterea pe cale vaginală",
+     "examen preanestezic complex pentru stabilirea riscului anestezico-chirurgical",
+     "basic life support și advanced life support pentru orice urgență medicală, obstetricală sau chirurgicală",
+     "anestezie și terapie intensivă a suferințelor medicale și chirurgicale acute",
+     "terapie intensivă postoperatorie",
+     "terapia intensivă a pacientului critic, pentru tratamentul disfuncțiilor / insuficiențelor de organ",
+     "asigurarea cu sânge și derivate de sânge a întregului spital (punct de transfuzie)",
+     "suport hemodinamic",
+     "suport ventilator",
+     "terapia multimodală a durerii postoperatorii",
+     "supraveghere medicală continuă în perioada postoperatorie, asigurată de un medic anestezist de gardă și de asistente cu experiență în anestezie-reanimare"
+    ]
+   },
+   {
+    "title": "Unitatea de transfuzie sanguină",
+    "text": [
+     "În cadrul Compartimentului ATI funcționează Unitatea de Transfuzie Sanguină (UTS), organizată conform Ordinului MSP nr. 1224/2006 privind activitatea unităților de transfuzie sanguină din spitale. Coordonator: Dr. Bîrnoiu Carmen.",
+     "Unitatea are o dotare modernă, conformă cu legislația în vigoare, care asigură siguranța maximă a transfuziilor:"
+    ],
+    "items": [
+     "centrifugă de laborator cu 8 locuri",
+     "frigider omologat pentru stocarea timp de 72 de ore a pungilor de sânge și derivate de sânge folosite",
+     "geantă de transport omologată pentru sânge și derivate de sânge",
+     "frigider omologat pentru stocarea sângelui și a derivatelor de sânge",
+     "congelator omologat pentru stocarea pungilor cu plasmă proaspăt congelată",
+     "congelator pentru păstrarea probelor de sânge",
+     "sistem semiautomat compact pentru determinări imunohematologice și de compatibilitate",
+     "dispozitiv pentru dezghețarea și încălzirea plasmei și încălzirea produselor sanguine",
+     "agitator de trombocite cu termostat"
+    ]
+   },
+   {
+    "title": "",
+    "text": [
+     "Toate echipamentele de stocare a probelor, a reactivilor și a produselor sanguine, precum și spațiile în care sunt amplasate, sunt monitorizate din punctul de vedere al temperaturii. Deșeurile medicale infecțioase și înțepătoare-tăietoare sunt colectate în recipiente adecvate, conform Ordinului MS nr. 1226/2012."
     ]
    }
   ],
   "equipment": [
-   "monitoare",
-   "injectomate",
+   "În compartimentul cu paturi:",
+   "stație centrală de monitorizare cu 10 monitoare (EKG, SpO2, AV, presiune arterială invazivă și non-invazivă, temperatură, respirație)",
+   "monitoare EKG, SpO2, TA",
+   "aparat de ventilație mecanică",
+   "trusă de intubație",
+   "trusă de urgență",
+   "defibrilator cu pacemaker extern încorporat",
+   "EKG portabil cu 12 derivații",
+   "aparat de măsurare a gazelor sanguine",
+   "seringi electrice automate",
+   "aparate de aspirație",
+   "sistem de încălzire externă a pacientului",
+   "platformă clinică avansată de monitorizare hemodinamică",
+   "sistem de oxigenare cu debit crescut AIRVO 2",
+   "pulsoximetre portabile",
+   "glucometru",
+   "aparat de coagulogramă în regim de urgență",
+   "sistem de compresie mecanică antitromboză",
+   "În sălile de operație:",
+   "aparate de anestezie noi și performante",
    "defibrilatoare",
-   "aspiratoare de secreții",
-   "ventilatoare mecanice",
-   "aparat de anestezie",
-   "pulsoximetre",
-   "sistem de compresie mecanică pentru prevenirea trombozei venoase profunde (TVP)",
-   "pompe de alimentație",
-   "nebulizatoare",
-   "bronhoscop",
-   "sistem de oximetrie",
-   "aparate de incalzire",
-   "aparat de gazometrie"
+   "truse de urgență",
+   "pulsoximetre portabile",
+   "seringi electrice automate",
+   "monitoare fixe (EKG, SpO2, AV, presiune arterială invazivă și non-invazivă, temperatură, respirație, capnografie, gaze anestezice)",
+   "sistem de încălzire externă a pacientului",
+   "sistem de compresie mecanică antitromboză"
   ],
   "phone": [
    "Telefon: 021 255 54 05 – tasta 5 (Secții spital), urmată de tasta 9 (Compartiment ATI)"
@@ -681,7 +774,12 @@
    "uploads/images/galerie-foto/ati/2.jpg",
    "uploads/images/galerie-foto/ati/3.jpg",
    "uploads/images/galerie-foto/ati/4.jpg"
-  ]
+  ],
+  "location": "Etajul 1 (terapie intensivă); etajul 2, blocul operator (supraveghere postanestezică)",
+  "hours": [
+   "Program de vizită: luni – duminică, 15:00 – 16:00 și 19:00 – 20:00"
+  ],
+  "docs_in": []
  },
  {
   "slug": "neonatologie",
