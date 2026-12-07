@@ -1,4 +1,4 @@
-dateModified: 1793868313
+dateModified: 1796632690
 email:
   fromEmail: lucian.istoc1@gmail.com
   fromName: 'Spitalul Clinic „Nicolae Malaxa”'
@@ -28,12 +28,14 @@ meta:
     5dc6551d-4528-425f-8227-fc87294cad8b: Tarife # Tarife
     5e6f5a5f-3ed7-48c2-bfb6-7a234e4ddd72: Carduri # Carduri
     5fc8bd03-bbca-4139-ba3c-29981d96580c: 'Program de vizită' # Program de vizită
+    6a2eb55a-9b1a-4b80-a3d2-e698196f9f4d: Localizare # Localizare
     6bcca932-4564-4981-b61a-4fe0aaf6496e: 'Denumire oficială' # Denumire oficială
     06e3631b-f214-4cf0-8de1-2e6e597ec603: 'Logo – subtext' # Logo – subtext
     6fe6e769-8c92-46f1-a223-1f60304199be: 'Culoare evidențiere' # Culoare evidențiere
     7aa9db58-f2ad-4f14-ac24-fa3b08bd4208: 'Culoare fundal deschis' # Culoare fundal deschis
     7bbb534c-5c76-440b-af92-3a88cf264c6e: 'Pagină interes public' # Pagină interes public
     8a8522c9-f51e-4886-96ad-a93afb3da725: 'Ascunde din meniu' # Ascunde din meniu
+    8baac500-802e-4a77-b94d-ab10c698b491: 'Excepții / mențiuni la documente' # Excepții / mențiuni la documente
     8ff9eaed-07c8-4d31-a76f-2cb9ebb52190: Telefoane # Telefoane
     9a5f430e-d4ef-493b-b42a-8a9a1b616757: 'Hero – subtitlu' # Hero – subtitlu
     9bb3ef6e-f389-49a4-848e-ae17e6d19dfe: 'Siglă acreditare' # Siglă acreditare
@@ -41,6 +43,7 @@ meta:
     9e2ed1e7-f21f-4c5f-8f7d-989a80c58cf2: Acordeon # Acordeon
     16a42cfe-3048-43b6-88a2-3af121487dd0: Rânduri # Rânduri
     17d97f6f-1eac-44dd-a099-fcd0d511c400: Imagine # Imagine
+    34c2c148-dfd2-4a4d-893d-0ecc7f180ffc: 'Documente eliberate' # Documente eliberate
     34fceb71-85b1-49e6-be8d-b6ef6b4b3ab4: 'Elemente listă' # Elemente listă
     37fe1922-91ce-4c92-bc92-9816ae841ea9: Medic # Medic
     40cd682d-e1af-4612-816f-d2acf0fe1d0a: 'Tip de prezentare' # Tip de prezentare
@@ -49,11 +52,13 @@ meta:
     49ef516e-9cef-4cfb-b318-d0aa81777a98: 'Pagină tipuri de prezentare' # Pagină tipuri de prezentare
     55e52c05-0523-4d9b-92f6-6eb29699ac11: 'Culoare principală' # Culoare principală
     72edebcb-e87e-4f1e-b278-6cb7de8f91fd: Transport # Transport
+    74b3e757-8c74-4e71-b9b1-553053f4d11a: Programări # Programări
     77fcb3fd-a89e-473d-a994-989ce29b5c45: 'Logo – emblemă' # Logo – emblemă
     83f5b4e3-5466-4fb0-b216-bf2c4c017535: Cifre # Cifre
     157a091f-257e-4557-a610-0c3ee975c7de: 'Logo – text' # Logo – text
     352ec77e-c8d1-44ad-a7cf-e5a64fbc5170: 'Grupă de tarife' # Grupă de tarife
     0570df68-2350-4a0f-9a86-24e3d2d6d956: 'Program audiențe' # Program audiențe
+    604d7997-ce71-4a39-8a26-add8e8886f10: 'Fără documente necesare' # Fără documente necesare
     635fb02c-d1a9-4193-9304-bf190ed34278: Carduri # Carduri
     880b3ec3-ac02-41da-9ab7-9cea78e93dc0: 'Telefon resurse umane' # Telefon resurse umane
     2501a265-dccf-4d58-afe5-9ab8f4fedb2b: 'Spitalul Clinic „Nicolae Malaxa”' # Spitalul Clinic „Nicolae Malaxa”
@@ -62,6 +67,7 @@ meta:
     5674c780-88ae-4c3f-b5e5-c5979740ab6d: Cuprins # Cuprins
     6116d319-60fe-4904-a4bb-e059ca92cf68: 'Culoare principală (închisă)' # Culoare principală (închisă)
     6747fcb3-84b2-42f0-af7b-0bac58aeed5c: 'Link extern' # Link extern
+    7089fec8-6576-4293-a6d0-d793bb5f85c4: 'Documente necesare' # Documente necesare
     7614de45-c8f5-40ff-81ac-053174b747ef: Paturi # Paturi
     8726b676-dcaa-41d7-9cbd-a955cdb32df7: 'Programări online – URL' # Programări online – URL
     15278a89-22db-44dc-92ae-56849962082a: 'Ambulatoriu – cabinete' # Ambulatoriu – cabinete
@@ -102,12 +108,16 @@ meta:
     be633c25-04fb-4f52-9c63-a4551021e2b9: 'Structură spital' # Structură spital
     bedee14f-99b4-47d5-b3c9-b9404ed405f0: 'Ultima actualizare' # Ultima actualizare
     c2f280e1-fc7d-4710-9c0e-9e3e9c6b603f: Rezumat # Rezumat
+    c68f638b-7e29-4f0b-85f9-c2f8670b0a2e: 'Servicii în contract cu CASMB' # Servicii în contract cu CASMB
     c407ffde-0b2d-4960-ac5c-65a2fe2db322: 'Telefon programări' # Telefon programări
     c619c88b-4061-48ba-8862-3ecc18f43e57: 'Program vizită (PDF)' # Program vizită (PDF)
     c5809284-f4fd-45f9-8806-463d0050bdf9: 'Servicii și tarife' # Servicii și tarife
+    cb753ae8-6433-4364-9dd4-69c55aef5097: 'Titlu documente eliberate' # Titlu documente eliberate
     ce2df70c-d69e-48d0-a892-9e58cf1e5902: 'Rânduri tabel' # Rânduri tabel
     d7b7c3ae-98c5-4083-9b76-3e13786c250f: 'Telefon centrală' # Telefon centrală
+    d8dd6967-3a44-4cf2-a2eb-61ab39263c46: 'Bagajul pacientului' # Bagajul pacientului
     d31befcf-7e4e-4a49-a711-1844ca31ea29: Categorie # Categorie
+    d80bdc75-2b03-4234-b415-9ebcef0c3329: 'Notă servicii cu plată' # Notă servicii cu plată
     d357be62-5f79-4691-acd2-751d09445d0c: Text # Text
     d32541ac-a16b-456d-b7db-87071ee96f9e: Documente # Documente
     dde62fcc-2c1f-445d-9a98-3ecf17359701: 'Pagină asociată' # Pagină asociată
@@ -125,6 +135,7 @@ meta:
     f1a7547d-48cb-4421-b19e-268c4bf46fde: 'Capete de tabel' # Capete de tabel
     f1ba0221-a386-4433-b06e-1c64483e90da: Program # Program
     f3fa70ff-c02c-43f6-aa42-8a9ee5b16aa2: 'Culoare accent' # Culoare accent
+    f9cd144f-e804-47fc-a345-3274705d4026: 'Alt personal' # Alt personal
     f16ce570-d8e2-44d1-8407-a56a5e5d7485: 'Documente de interes public' # Documente de interes public
     f11970e4-0c7f-4998-b64f-2e95ed5d1608: 'Culoare accent (închisă)' # Culoare accent (închisă)
     f7333526-80cc-445a-9cb3-058773718ea9: 'Galerie foto' # Galerie foto

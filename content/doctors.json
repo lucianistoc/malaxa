@@ -303,17 +303,17 @@
   "slug": "runcanu-nicolae",
   "name": "Dr. Runcanu Nicolae",
   "grade": "Medic primar medicină internă, doctor în medicină, șef de lucrări",
-  "role": "Șef secție",
+  "role": "",
   "photo": "",
   "bio": "Competență în ecografie generală, endoscopie digestivă, managementul serviciilor de sănătate.",
   "cabinet": "medicina-interna",
-  "section": "medicina-interna"
+  "section": null
  },
  {
   "slug": "obilisteanu-gabriela-carmen",
   "name": "Dr. Obilișteanu Gabriela Carmen",
-  "grade": "Medic primar medicină internă",
-  "role": "",
+  "grade": "Medic primar medicină internă, doctor în medicină, șef de lucrări, competență în managementul serviciilor de sănătate",
+  "role": "Director medical",
   "photo": "",
   "bio": "",
   "cabinet": null,
@@ -321,9 +321,9 @@
  },
  {
   "slug": "draghici-oana-monica",
-  "name": "Dr. Drăghici Oana Monica",
-  "grade": "Medic primar medicină internă",
-  "role": "",
+  "name": "Dr. Drăghici Saghean Oana Monica",
+  "grade": "Medic primar medicină internă, competență în ecografie generală",
+  "role": "Șef secție",
   "photo": "",
   "bio": "",
   "cabinet": "medicina-interna",
@@ -332,7 +332,7 @@
  {
   "slug": "dumitru-ana-maria",
   "name": "Dr. Dumitru Ana-Maria",
-  "grade": "Medic primar medicină internă",
+  "grade": "Medic primar medicină internă, competență în ecografie generală",
   "role": "",
   "photo": "",
   "bio": "",
@@ -350,19 +350,9 @@
   "section": "medicina-interna"
  },
  {
-  "slug": "lungana-mihai-florin",
-  "name": "Dr. Lungana Mihai Florin",
-  "grade": "Medic specialist medicină internă",
-  "role": "",
-  "photo": "",
-  "bio": "",
-  "cabinet": null,
-  "section": "medicina-interna"
- },
- {
   "slug": "patrascu-georgeta",
   "name": "Dr. Pătrașcu Georgeta",
-  "grade": "Medic primar neonatologie, medic specialist pediatrie, competență ecografie generală",
+  "grade": "Medic primar neonatologie, medic specialist pediatrie",
   "role": "Șef secție",
   "photo": "",
   "bio": "",
@@ -382,7 +372,7 @@
  {
   "slug": "cercasov-ana-maria",
   "name": "Dr. Cercasov Ana-Maria",
-  "grade": "Medic specialist neonatologie",
+  "grade": "Medic primar neonatologie",
   "role": "",
   "photo": "",
   "bio": "",
@@ -392,7 +382,7 @@
  {
   "slug": "nica-maria-cristina",
   "name": "Dr. Nica Maria Cristina",
-  "grade": "Medic specialist neonatologie",
+  "grade": "Medic primar neonatologie",
   "role": "",
   "photo": "",
   "bio": "",
@@ -612,7 +602,7 @@
  {
   "slug": "nae-cristina",
   "name": "Psiholog Nae Cristina",
-  "grade": "Psiholog clinician – licență și master în psihologie clinică",
+  "grade": "Psiholog clinician principal și psihoterapeut – master în psihologie clinică, formare terapeutică în terapii scurte, colaborative, orientate pe resurse și soluții",
   "role": "",
   "photo": "",
   "bio": "",
@@ -678,5 +668,25 @@
   "bio": "",
   "cabinet": "diabet",
   "section": null
+ },
+ {
+  "slug": "olan-bogdan-viorel",
+  "name": "Dr. Olan Bogdan Viorel",
+  "grade": "Medic specialist medicină internă, doctorand în medicină",
+  "role": "",
+  "photo": "",
+  "bio": "",
+  "cabinet": null,
+  "section": "medicina-interna"
+ },
+ {
+  "slug": "oprea-alexandra-elena",
+  "name": "Dr. Oprea Alexandra-Elena",
+  "grade": "Medic specialist neonatologie",
+  "role": "",
+  "photo": "",
+  "bio": "",
+  "cabinet": null,
+  "section": "neonatologie"
  }
 ]

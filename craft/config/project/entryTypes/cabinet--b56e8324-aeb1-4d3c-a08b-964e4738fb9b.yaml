@@ -2,7 +2,7 @@ allowLineBreaksInTitles: false
 color: null
 description: null
 fieldLayouts:
-  edffcf2e-3898-4039-aaad-4f1d06804212:
+  d30fe81b-68bb-4ba5-806a-e9948db0405c:
     cardThumbAlignment: end
     tabs:
       -
@@ -32,7 +32,7 @@ fieldLayouts:
             tip: null
             title: null
             type: craft\fieldlayoutelements\entries\EntryTitleField
-            uid: 565d4a8c-b170-4df7-af1b-c47d8b0447c1
+            uid: f05f21fb-1c27-4fe4-9175-45a1dbb972c4
             userCondition: null
             warning: null
             width: 100
@@ -49,7 +49,7 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 07ae7687-1b36-4c07-956e-5c5af1a0d385
+            uid: b0371f00-8d07-4709-82f1-4648204bf491
             userCondition: null
             warning: null
             width: 100
@@ -66,7 +66,24 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 7ba5f247-4706-4a6a-9065-484c795552dc
+            uid: 738c3ecb-b7b9-4e6d-b9fe-4a4bc66a0e22
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 6a2eb55a-9b1a-4b80-a3d2-e698196f9f4d # Localizare
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 1ed66937-0d49-45cc-9dec-2fd458a19e8f
             userCondition: null
             warning: null
             width: 100
@@ -83,7 +100,7 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 6c22681d-7525-4b98-a43d-71c932e29010
+            uid: 9fe1e5c5-9626-401b-a9d9-6634ecb8ce1b
             userCondition: null
             warning: null
             width: 100
@@ -100,7 +117,7 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 224cb7bd-29e6-467b-a514-eab10777ed5a
+            uid: 62d59e38-4a5f-408d-aa94-917154b848d9
             userCondition: null
             warning: null
             width: 100
@@ -109,7 +126,7 @@ fieldLayouts:
             editCondition: null
             elementCondition: null
             elementEditCondition: null
-            fieldUid: e50fb4ab-433f-4f82-80da-2afeb343ada3 # Blocuri de conținut
+            fieldUid: f9cd144f-e804-47fc-a345-3274705d4026 # Alt personal
             handle: null
             instructions: null
             label: null
@@ -117,7 +134,7 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 09b79c18-1500-4498-a9a0-a5234c3db4a9
+            uid: 559fa97e-eae6-44e2-a180-29b2c8a7e28c
             userCondition: null
             warning: null
             width: 100
@@ -134,7 +151,24 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 50aa930e-c12e-4610-8b29-16594921fe8a
+            uid: c4b924e3-1bd6-4b70-9f5d-1e2e6ef7a140
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: e50fb4ab-433f-4f82-80da-2afeb343ada3 # Blocuri de conținut
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: d239eb5f-85d5-476b-ba3c-d177d8dd589e
             userCondition: null
             warning: null
             width: 100
@@ -151,7 +185,7 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: e09ab1bf-eba3-4ab1-acce-3c57b18b72e2
+            uid: 917bb3c1-482f-4bad-9bf6-3dae399cfdef
             userCondition: null
             warning: null
             width: 100
@@ -168,12 +202,12 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 8e169a09-f5b9-4cac-92e4-65c893065398
+            uid: 6672e28a-71f3-4caa-8f3a-a8f79ad02540
             userCondition: null
             warning: null
             width: 100
         name: Conținut
-        uid: ba93043c-1478-4183-99c9-ae2cca455b6e
+        uid: 6ef0befa-90e1-4b81-9019-48620aa10dc0
         userCondition: null
       -
         elementCondition: null
@@ -183,7 +217,7 @@ fieldLayouts:
             editCondition: null
             elementCondition: null
             elementEditCondition: null
-            fieldUid: f1ba0221-a386-4433-b06e-1c64483e90da # Program
+            fieldUid: 74b3e757-8c74-4e71-b9b1-553053f4d11a # Programări
             handle: null
             instructions: null
             label: null
@@ -191,24 +225,7 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 6a0db28d-dc60-488c-809c-1e18d446d06d
-            userCondition: null
-            warning: null
-            width: 100
-          -
-            dateAdded: null
-            editCondition: null
-            elementCondition: null
-            elementEditCondition: null
-            fieldUid: 1f2d24f3-dd2c-42fb-a15b-d3f84a7263fd # Program medici
-            handle: null
-            instructions: null
-            label: null
-            oldFieldUid: null
-            required: false
-            tip: null
-            type: craft\fieldlayoutelements\CustomField
-            uid: 3b739c7b-f948-4566-8d18-47e6654e8d6c
+            uid: 2d39d142-99c0-4ec1-8bf9-def64ff8f482
             userCondition: null
             warning: null
             width: 100
@@ -225,12 +242,171 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 795f3f0c-51bb-4821-b624-de618653168e
+            uid: effeb097-7071-4b80-9e7f-7bcc14369ce0
             userCondition: null
             warning: null
             width: 100
-        name: 'Program și contact'
-        uid: d12bba99-d301-48da-88a8-bbda09adb4a6
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: f1ba0221-a386-4433-b06e-1c64483e90da # Program
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 82bb6b17-33f7-4f78-8e54-e9222b4cd39a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 1f2d24f3-dd2c-42fb-a15b-d3f84a7263fd # Program medici
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 2096a825-a9c8-4894-b2f9-49724f326836
+            userCondition: null
+            warning: null
+            width: 100
+        name: 'Programări și contact'
+        uid: 6630c05d-5f76-4176-bbc5-af051ff91b33
+        userCondition: null
+      -
+        elementCondition: null
+        elements:
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: c68f638b-7e29-4f0b-85f9-c2f8670b0a2e # Servicii în contract cu CASMB
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: a161f894-0437-494d-98d9-6363db5a3931
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 7089fec8-6576-4293-a6d0-d793bb5f85c4 # Documente necesare
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 6c90c882-c57b-48b9-a769-26f458f7784b
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 604d7997-ce71-4a39-8a26-add8e8886f10 # Fără documente necesare
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: c5c6d8da-c517-4416-9b8b-bb6ac8b95759
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 8baac500-802e-4a77-b94d-ab10c698b491 # Excepții / mențiuni la documente
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: ff9930ab-3c6f-42b2-9e48-c6da30041057
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: cb753ae8-6433-4364-9dd4-69c55aef5097 # Titlu documente eliberate
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: cde53271-82b0-4770-80a3-8a91dc8d594a
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: 34c2c148-dfd2-4a4d-893d-0ecc7f180ffc # Documente eliberate
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 8b65e399-a7c6-4151-a326-79dd71dcc765
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d8dd6967-3a44-4cf2-a2eb-61ab39263c46 # Bagajul pacientului
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: 51f97424-50b6-4c82-8831-751088077624
+            userCondition: null
+            warning: null
+            width: 100
+        name: Documente
+        uid: c958866e-989d-4898-9eaa-0686e37ebf89
         userCondition: null
       -
         elementCondition: null
@@ -248,7 +424,7 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 811c49db-0aac-4a2f-b65e-a547d59e6333
+            uid: 1620aab3-6037-48c4-bf09-e905223325b2
             userCondition: null
             warning: null
             width: 100
@@ -265,12 +441,12 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 866e6f7d-dbc0-41eb-8e4d-9ecdd9b4545a
+            uid: 01cdd526-b67b-4e59-b628-18f8f77dde46
             userCondition: null
             warning: null
             width: 100
         name: Legături
-        uid: ef770ae6-0757-4ace-92b2-5148cb5aab2d
+        uid: 87072b98-5840-4d45-82a0-698de4846409
         userCondition: null
       -
         elementCondition: null
@@ -288,12 +464,29 @@ fieldLayouts:
             required: false
             tip: null
             type: craft\fieldlayoutelements\CustomField
-            uid: 6155e018-fa8d-4d52-9488-b419852e4e36
+            uid: 71b16df0-adb0-4f97-8b2e-005624988536
+            userCondition: null
+            warning: null
+            width: 100
+          -
+            dateAdded: null
+            editCondition: null
+            elementCondition: null
+            elementEditCondition: null
+            fieldUid: d80bdc75-2b03-4234-b415-9ebcef0c3329 # Notă servicii cu plată
+            handle: null
+            instructions: null
+            label: null
+            oldFieldUid: null
+            required: false
+            tip: null
+            type: craft\fieldlayoutelements\CustomField
+            uid: eefe3b6c-bf7d-47bb-bd4f-7338ad974e69
             userCondition: null
             warning: null
             width: 100
         name: Tarife
-        uid: 8838b53a-869f-49a5-a851-8391ef94d1e5
+        uid: 3d569c52-adc5-4f2d-a03d-5f8b70f350e4
         userCondition: null
     thumbFieldKey: null
 handle: cabinet

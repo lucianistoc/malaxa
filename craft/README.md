@@ -74,8 +74,11 @@ first import, Craft is the source of truth for the content. Edit in the control 
 | **Setări site** (global set) | – | Name, logo, hero, stats, contacts, booking/feedback links, visiting hours, transport, social and useful links, brand colors, and the **Ultima actualizare** date shown on pages with schedules, prices and contacts | – |
 
 Hospital structures and outpatient cabinets share one template (`_units/entry.twig`), so both present the same
-information in the same order: description, medical team, services, equipment, schedule, appointments and contact,
-required documents, prices, gallery, see also.
+information in the order of the hospital's standard form (formularul tipizat): location and beds, appointments and
+contact (online, phone, hours), description, medical team (doctors, then other staff such as the head nurse), equipment,
+conditions treated and services (content blocks), services contracted with CASMB, paid services, required documents
+(with exceptions), documents issued at discharge, the patient's luggage, gallery, see also. Sections left empty are not
+shown. The "Documente" tab holds the document lists; an empty "Documente necesare" uses the general list.
 
 **Content blocks** (`contentBlocks`) are available on pages, hospital structures and cabinets. Every block has an
 optional **Ancoră** (anchor id) for direct links such as `conducere/#ca`:

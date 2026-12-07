@@ -242,7 +242,7 @@
     "Marți: 09:00 – 10:30 · Joi, Vineri: 09:00 – 11:00"
    ],
    [
-    "Dr. Drăghici Oana Monica",
+    "Dr. Drăghici Saghean Oana Monica",
     "Miercuri: 12:00 – 13:00 · Joi, Vineri: 11:00 – 13:00"
    ],
    [
@@ -562,6 +562,24 @@
   "summary": "Afecțiuni ale urechii, nasului și gâtului.",
   "sections": [
    {
+    "title": "Afecțiuni tratate",
+    "text": [
+     "La cabinetul ORL din ambulatoriul de specialitate se pot adresa pacienți cu următoarele diagnostice:"
+    ],
+    "items": [
+     "otită externă",
+     "otită medie supurată",
+     "otită medie nesupurată",
+     "sinuzită acută",
+     "faringită și amigdalită acută",
+     "sindrom vertiginos",
+     "hipoacuzie",
+     "rinofaringită acută",
+     "rinită",
+     "laringită"
+    ]
+   },
+   {
     "title": "Servicii medicale oferite",
     "items": [
      "laringoscopii indirecte",
@@ -572,6 +590,14 @@
      "rinoscopii posterioare",
      "examen clinic de specialitate",
      "spălături auriculare (o ureche sau ambele)"
+    ]
+   },
+   {
+    "title": "Cum se desfășoară consultul",
+    "items": [
+     "pacientul vine cu bilet de trimitere de la medicul de familie, de la un medic specialist sau după externarea dintr-un centru terțiar",
+     "pacientul este evaluat în cabinet de medicul specialist ORL",
+     "pacientul primește un plan de tratament și de reevaluare periodică, în funcție de diagnosticul stabilit"
     ]
    }
   ],
@@ -587,7 +613,29 @@
    "Interior: 3146"
   ],
   "price_group": "ORL",
-  "intro": []
+  "intro": [
+   "Obiectivul principal al cabinetului ORL este depistarea, diagnosticarea, tratarea și vindecarea afecțiunilor urechii, nasului și gâtului."
+  ],
+  "location": "Parter, corpul C, cabinetul 13",
+  "booking": [
+   "– fizic, la cabinetul ORL (o parte însemnată dintre pacienți sunt comuni cu serviciile de Diabet, nutriție și boli metabolice și de Medicină internă)",
+   "– online, pe site: luni – miercuri, 14:30 – 17:00",
+   "– telefonic: 021 255 54 05, tasta 3/8, în intervalul 15:00 – 15:30"
+  ],
+  "staff": [
+   [
+    "Asistentă medicală",
+    "As. Salomeia Doina"
+   ]
+  ],
+  "docs_out_title": "Documente eliberate după consult",
+  "docs_out": [
+   "Scrisoare medicală",
+   "Rețetă",
+   "Bilete de trimitere",
+   "Bilete pentru CT",
+   "Bilete pentru RMN"
+  ]
  },
  {
   "slug": "planificare-familiala",
@@ -624,15 +672,17 @@
    {
     "title": "Servicii cabinet psihologie clinică",
     "items": [
-     "testare psihologică",
+     "evaluare psihologică clinică, prin observație, metoda interviului și instrumente psihologice",
      "consiliere psihologică",
-     "investigarea și psihodiagnosticul tulburărilor psihice și al altor afecțiuni în care intervin mecanisme psihologice"
+     "psihoterapie",
+     "investigarea și psihodiagnosticul tulburărilor psihice și al altor afecțiuni în a căror etiopatogeneză intervin mecanisme psihologice"
     ]
    },
    {
     "title": "Solicită cu încredere ajutorul psihologului atunci când:",
     "items": [
-     "ai atacuri de panică",
+     "ai perioade de anxietate, teamă, tristețe sau depresie",
+     "suferi un atac de panică",
      "ai accese de furie, stări de suferință, de neîmplinire, de neîncredere, de lipsă de comunicare, de retragere socială, de autoizolare, de lipsă a speranței",
      "ai stări de emotivitate și de timiditate",
      "ai fobii și temeri existențiale",
@@ -651,6 +701,13 @@
      "Toate acestea le poți TRECE, dacă VREI! Psihologul te poate asculta, te poate înțelege și te poate ajuta!",
      "„Cunoaște-te pe tine însuți!” (Socrate)"
     ]
+   },
+   {
+    "title": "Cum se desfășoară consultul",
+    "items": [
+     "adresarea către consult se face doar cu scrisoare medicală eliberată de unul dintre medicii specialiști ORL, cardiologie, diabet și boli de nutriție sau recuperare, medicină fizică și balneologie din ambulatoriul spitalului",
+     "pacienții sunt evaluați și, în funcție de rezultat, beneficiază de consiliere psihologică"
+    ]
    }
   ],
   "hours": [
@@ -659,7 +716,16 @@
   "phone": [
    "Telefon: 021 255 54 05"
   ],
-  "intro": []
+  "intro": [],
+  "location": "Parter, corpul C, cabinetul 5",
+  "booking": [
+   "– fizic, la cabinetul de psihologie: se adresează atât pacienții tuturor secțiilor spitalului, cât și pacienții din ambulatoriu (specialitățile ORL, Diabet și nutriție, Recuperare, medicină fizică și balneologie)",
+   "– online, pe site: luni – miercuri, 14:30 – 17:00",
+   "– telefonic: 021 255 54 05, în intervalul 15:00 – 15:30"
+  ],
+  "docs_need": [
+   "Scrisoare medicală de la un medic specialist din ambulatoriul spitalului (ORL, cardiologie, diabet și boli de nutriție, recuperare, medicină fizică și balneologie)"
+  ]
  },
  {
   "slug": "radiologie",

@@ -1120,53 +1120,78 @@ HOSP_DOCS = ["Bilet de internare de la medicul de familie sau bilet de trimitere
 
 
 def unit_page(item, kind):
-    """One template for hospital structures and outpatient cabinets, with the same order of information:
-    descriere → echipa medicală → servicii → dotări → program → programări și contact → documente necesare → tarife → galerie → legături."""
+    """One template for hospital structures and outpatient cabinets, in the order of the hospital's standard form
+    (formularul tipizat): localizare → programări și contact → descriere → echipa medicală → dotări → afecțiuni și
+    servicii → servicii în contract cu CASMB → servicii cu plată → documente la internare → documente la externare →
+    bagajul pacientului → galerie → vezi și. Sections without content are left out."""
     is_h = kind == "hosp"
     items = HOSP if is_h else AMB
     url_of = hosp_url if is_h else cab_url
     team = section_doctors(item["slug"]) if is_h else cabinet_doctors(item["slug"])
     parts = []
-    # 1. Descriere
+    # 1. Localizare și paturi
+    pills = [(icon("pin"), item["location"])] if item.get("location") else []
     if item.get("beds"):
-        parts.append(f'<p class="pill">{icon("hospital")} {E(item["beds"])}</p>')
+        pills.append((icon("hospital"), item["beds"]))
+    if pills:
+        parts.append('<p class="pills">' + "".join(f'<span class="pill">{i} {E(t)}</span>' for i, t in pills) + "</p>")
+    # 2. Programări și contact (online, telefonic, interval orar), program
+    if item.get("booking") or item.get("phone") or item.get("hours") or item.get("schedule"):
+        parts.append("<h2>Programări și contact</h2>")
+        if item.get("booking"):
+            parts.append(lines_html(item["booking"]))
+        if item.get("phone"):
+            parts.append(ul(item["phone"], "list-plain"))
+        if item.get("hours"):
+            parts.append("<h3>Program</h3>" + updated() + "".join(f'<div class="info-box"><span class="ring">{icon("clock")}</span><div><strong>{E(x)}</strong></div></div>' for x in item["hours"]))
+        if item.get("schedule"):
+            parts.append('<h3>Program medici</h3><div class="table-wrap"><table><thead><tr><th>Medic</th><th>Program</th></tr></thead><tbody>'
+                         + "".join(f"<tr><td><strong>{E(m)}</strong></td><td>{E(p)}</td></tr>" for m, p in item["schedule"]) + "</tbody></table></div>")
+    # 3. Descriere
     parts.append(f'<h2>Descriere</h2>{lines_html(item.get("intro") or [item["summary"]])}')
-    # 2. Echipa medicală
-    if team:
-        parts.append(f'<h2>Echipa medicală</h2><div class="grid g3 team-grid">{"".join(doctor_card(d) for d in team)}</div>')
-    # 3. Servicii medicale (and other content sections)
+    # 4. Echipa medicală (doctors, then other staff such as the head nurse)
+    if team or item.get("staff"):
+        staff = ""
+        if item.get("staff"):
+            staff = '<div class="table-wrap"><table><tbody>' + "".join(f"<tr><td><strong>{E(r)}</strong></td><td>{E(n)}</td></tr>" for r, n in item["staff"]) + "</tbody></table></div>"
+        cards = f'<div class="grid g3 team-grid">{"".join(doctor_card(d) for d in team)}</div>' if team else ""
+        parts.append(f"<h2>Echipa medicală</h2>{cards}{staff}")
+    # 5. Dotări
+    if item.get("equipment"):
+        parts.append(f'<h2>Dotări</h2>{ul(item["equipment"], "list-check cols" if len(item["equipment"]) > 5 and max(len(x) for x in item["equipment"]) < 90 else "list-check")}')
+    # 6. Afecțiuni tratate, servicii medicale și alte informații
     for sec in item.get("sections", []):
-        h = f"<h3>{E(sec['title'])}</h3>" if sec.get("title") else ""
+        h = f"<h2>{E(sec['title'])}</h2>" if sec.get("title") else ""
         if sec.get("accordion"):
             parts.append(h + accordion([(x["q"], ul(x["a"])) for x in sec["accordion"]], open_first=False))
         else:
-            parts.append(h + paras(sec.get("text", [])) + (ul(sec["items"], "list-check" + (" cols" if len(sec["items"]) > 8 else "")) if sec.get("items") else ""))
-    # 4. Dotări
-    if item.get("equipment"):
-        parts.append(f'<h2>Dotări</h2>{ul(item["equipment"], "list-check cols" if len(item["equipment"]) > 5 else "list-check")}')
-    # 5. Program
-    if item.get("hours"):
-        parts.append("<h2>Program</h2>" + updated() + "".join(f'<div class="info-box"><span class="ring">{icon("clock")}</span><div><strong>{E(x)}</strong></div></div>' for x in item["hours"]))
-    if item.get("schedule"):
-        parts.append('<h3>Program medici</h3><div class="table-wrap"><table><thead><tr><th>Medic</th><th>Program</th></tr></thead><tbody>'
-                     + "".join(f"<tr><td><strong>{E(m)}</strong></td><td>{E(p)}</td></tr>" for m, p in item["schedule"]) + "</tbody></table></div>")
-    # 6. Programări și contact
-    if item.get("phone"):
-        parts.append(f'<h2>Programări și contact</h2>{ul(item["phone"], "list-plain")}')
-    # 7. Documente necesare (patient-facing structures)
-    if is_h and item["category"] == "clinic" and item["slug"] != "camera-de-garda":
-        parts.append(f'<h2>Documente necesare la internare</h2>{ul(HOSP_DOCS)}<p><a class="read-more" href="{R}tipuri-de-prezentare/">Tipuri de prezentare: condiții și excepții →</a></p>')
-    elif not is_h:
-        parts.append(f'<h2>Documente necesare</h2>{ul(AMB_DOCS)}<p><a class="read-more" href="{R}tipuri-de-prezentare/#ambulatoriu">Condiții și excepții →</a></p>')
-    # 8. Tarife
+            parts.append(h + paras(sec.get("text", [])) + (ul(sec["items"], "list-check" + (" cols" if len(sec["items"]) > 8 and max(len(x) for x in sec["items"]) < 70 else "")) if sec.get("items") else ""))
+    # 7. Servicii medicale în contract cu CASMB
+    if item.get("casmb"):
+        parts.append(f'<h2>Servicii medicale în contract cu CASMB</h2>{lines_html(item["casmb"])}')
+    # 8. Servicii medicale cu plată
     pg = next((p for p in L["prices"] if p["group"] == item.get("price_group")), None)
     if pg:
         rows = "".join(f'<tr><td>{E(x)}</td><td class="price">{E(y)}</td></tr>' for x, y in pg["items"])
-        parts.append(f'<h2>Tarife</h2><p class="muted">Pentru pacienții neasigurați, fără bilet de trimitere sau fără programare. <a href="{R}servicii-medicale-cu-plata/"><u>Plata serviciilor medicale</u></a></p><details class="price-toggle"><summary>Vezi tarifele ({len(pg["items"])} servicii)</summary><div class="table-wrap"><table><thead><tr><th>Serviciu</th><th style="text-align:right">Tarif</th></tr></thead><tbody>{rows}</tbody></table></div></details>')
-    # 9. Galerie foto
+        note = E(item.get("paid_note") or "Pentru pacienții neasigurați, fără bilet de trimitere sau fără programare.")
+        parts.append(f'<h2>Servicii medicale cu plată</h2><p class="muted">{note} <a href="{R}servicii-medicale-cu-plata/"><u>Plata serviciilor medicale</u></a></p><details class="price-toggle"><summary>Vezi tarifele ({len(pg["items"])} servicii)</summary><div class="table-wrap"><table><thead><tr><th>Serviciu</th><th style="text-align:right">Tarif</th></tr></thead><tbody>{rows}</tbody></table></div></details>')
+    # 9. Documente necesare (la internare / la consult); a unit's own list replaces the general one
+    if is_h:
+        docs_in = item.get("docs_in", HOSP_DOCS if item["category"] == "clinic" and item["slug"] != "camera-de-garda" else [])
+        if docs_in:
+            parts.append(f'<h2>Documente necesare la internare</h2>{ul(docs_in)}{lines_html(item.get("docs_in_note", []))}<p><a class="read-more" href="{R}tipuri-de-prezentare/">Tipuri de prezentare: condiții și excepții →</a></p>')
+    else:
+        parts.append(f'<h2>Documente necesare</h2>{ul(item.get("docs_need") or AMB_DOCS)}<p><a class="read-more" href="{R}tipuri-de-prezentare/#ambulatoriu">Condiții și excepții →</a></p>')
+    # 10. Documente eliberate la externare (sau după consult)
+    if item.get("docs_out"):
+        parts.append(f'<h2>{E(item.get("docs_out_title") or "Documente eliberate la externare")}</h2>{ul(item["docs_out"])}')
+    # 11. Bagajul pacientului
+    if item.get("luggage"):
+        parts.append(f'<h2>Bagajul pacientului</h2>{lines_html(item["luggage"])}')
+    # 12. Galerie foto
     if item.get("gallery"):
         parts.append(f"<h2>Galerie foto</h2>{gallery(item['gallery'])}")
-    # 10. Legături: the matching cabinet / section
+    # 13. Vezi și: the matching cabinet / section, then other links
     links = []
     if is_h and item.get("cabinet") in AMB_BY:
         c = AMB_BY[item["cabinet"]]
@@ -1174,7 +1199,7 @@ def unit_page(item, kind):
     if not is_h and item.get("structure") in HOSP_BY:
         h = HOSP_BY[item["structure"]]
         links.append((f"Spital: {h['name']}", hosp_url(h)))
-    links += [(t, u) for t, u in item.get("links", [])]
+    links += [(t, u) for t, u in item.get("links", []) if (t, u) not in links]
     if links:
         parts.append('<h2>Vezi și</h2><div class="doc-list">' + "".join(a_doc(t, u) for t, u in links) + "</div>")
 

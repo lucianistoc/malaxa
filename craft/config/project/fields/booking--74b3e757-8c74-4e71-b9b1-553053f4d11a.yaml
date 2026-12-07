@@ -1,0 +1,16 @@
+columnSuffix: null
+handle: booking
+instructions: 'Online, telefonic, fizic, cu intervalul orar. Un rând = un paragraf; rândurile care încep cu „– ” devin listă.'
+name: Programări
+searchable: false
+settings:
+  byteLimit: null
+  charLimit: null
+  code: false
+  initialRows: 3
+  multiline: true
+  placeholder: null
+  uiMode: normal
+translationKeyFormat: null
+translationMethod: none
+type: craft\fields\PlainText
