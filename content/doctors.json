@@ -136,17 +136,17 @@
   "role": "Șef secție",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "diabet",
   "section": "diabet"
  },
  {
   "slug": "rusu-emilia",
   "name": "Dr. Rusu Emilia",
-  "grade": "Medic primar diabet, nutriție și boli metabolice, șef de lucrări UMF „Carol Davila”",
+  "grade": "Medic primar diabet, nutriție și boli metabolice, conferențiar universitar UMF „Carol Davila”",
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "diabet",
   "section": "diabet"
  },
  {
@@ -200,29 +200,9 @@
   "section": "diabet"
  },
  {
-  "slug": "sava-isabella-laurentia",
-  "name": "Dr. Sava Isabella Laurenția",
-  "grade": "Medic primar diabet, nutriție și boli metabolice",
-  "role": "",
-  "photo": "",
-  "bio": "",
-  "cabinet": "diabet",
-  "section": "diabet"
- },
- {
-  "slug": "dinca-cornelia",
-  "name": "Dr. Dincă Cornelia",
-  "grade": "Medic specialist pediatru, diabet, nutriție și boli metabolice",
-  "role": "",
-  "photo": "",
-  "bio": "",
-  "cabinet": null,
-  "section": "diabet"
- },
- {
   "slug": "meroiu-andreea",
   "name": "Dr. Meroiu Andreea",
-  "grade": "Medic specialist diabet, nutriție și boli metabolice",
+  "grade": "Medic primar diabet, nutriție și boli metabolice",
   "role": "",
   "photo": "",
   "bio": "",
@@ -232,11 +212,11 @@
  {
   "slug": "nica-andra-elena",
   "name": "Dr. Nica Andra Elena",
-  "grade": "Medic specialist diabet, nutriție și boli metabolice",
+  "grade": "Medic primar diabet, nutriție și boli metabolice, doctor în științe medicale",
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": null,
+  "cabinet": "diabet",
   "section": "diabet"
  },
  {
@@ -620,16 +600,6 @@
   "section": null
  },
  {
-  "slug": "dinca-ruxandra",
-  "name": "Dr. Dincă Ruxandra",
-  "grade": "",
-  "role": "",
-  "photo": "",
-  "bio": "",
-  "cabinet": "diabet",
-  "section": null
- },
- {
   "slug": "olan-bogdan-viorel",
   "name": "Dr. Olan Bogdan Viorel",
   "grade": "Medic specialist medicină internă, doctorand în medicină",
@@ -688,5 +658,25 @@
   "bio": "",
   "cabinet": null,
   "section": "ati"
+ },
+ {
+  "slug": "dinca-ruxandra-cornelia",
+  "photo": "",
+  "bio": "",
+  "name": "Dr. Dincă Ruxandra Cornelia",
+  "grade": "Medic specialist pediatrie și diabet, nutriție și boli metabolice",
+  "role": "",
+  "section": "diabet",
+  "cabinet": "diabet"
+ },
+ {
+  "slug": "andrita-andreea",
+  "photo": "",
+  "bio": "",
+  "name": "Dr. Andrița Andreea",
+  "grade": "Medic specialist diabet, nutriție și boli metabolice",
+  "role": "",
+  "section": "diabet",
+  "cabinet": "diabet"
  }
 ]

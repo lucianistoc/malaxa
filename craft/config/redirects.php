@@ -51,4 +51,8 @@ return [
     'team/popescu-cristian' => 'team',
     'team/popescu-maria' => 'team',
     'team/munteanu-andreea' => 'team',
+    'team/sava-isabella-laurentia' => 'team',
+    // Merged: Dr. Dincă Ruxandra and Dr. Dincă Cornelia are one doctor
+    'team/dinca-cornelia' => 'team/dinca-ruxandra-cornelia',
+    'team/dinca-ruxandra' => 'team/dinca-ruxandra-cornelia',
 ];
