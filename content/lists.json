@@ -87,7 +87,7 @@
    "group": "Diabet zaharat, nutriție și boli metabolice",
    "items": [
     [
-     "Consultație inițială medic primar",
+     "Consultație inițială, medic primar",
      "150 lei"
     ],
     [
@@ -99,7 +99,7 @@
      "75 lei"
     ],
     [
-     "Consultație de control medic specialist",
+     "Consultație de control, medic specialist",
      "60 lei"
     ],
     [
@@ -111,11 +111,11 @@
      "100 lei"
     ],
     [
-     "Determinare prin test rapid – glicozurie / cetonurie",
+     "Test rapid glicozurie / cetonurie",
      "6 lei"
     ],
     [
-     "Determinare prin test rapid – glicemie (glucometru)",
+     "Test rapid glicemie (glucometru)",
      "10 lei"
     ],
     [
@@ -127,7 +127,11 @@
      "10 lei"
     ],
     [
-     "Perfuzie intravenoasa (fară prețul substanței",
+     "Tratament injectabil intravenos (fără prețul substanței)",
+     "15 lei"
+    ],
+    [
+     "Perfuzie intravenoasă (fără prețul substanței)",
      "50 lei"
     ],
     [

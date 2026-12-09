@@ -726,7 +726,9 @@ DOCS.sort(key=lambda d: sort_key(d["name"]))
 # Doctors no longer on the sections' lists (hospital forms, Dec 2026): their old profile pages forward to the doctors list.
 # Outpatient cabinets that are not operational (client, Dec 2026); they return when doctors are hired.
 REMOVED_CABINETS = ["boli-infectioase", "dermatovenerologie", "nefrologie", "neurologie-psihiatrie", "oncologie", "pneumologie", "urologie"]
-REMOVED_DOCTORS = ["lungana-mihai-florin", "runcanu-nicolae", "popescu-cristian", "popescu-maria", "munteanu-andreea"]
+REMOVED_DOCTORS = ["lungana-mihai-florin", "runcanu-nicolae", "popescu-cristian", "popescu-maria", "munteanu-andreea", "sava-isabella-laurentia"]
+# Merged profiles: Dr. Dincă Ruxandra and Dr. Dincă Cornelia are one doctor (Diabet form, Dec 2026).
+MERGED_DOCTORS = [("dinca-cornelia", "dinca-ruxandra-cornelia"), ("dinca-ruxandra", "dinca-ruxandra-cornelia")]
 
 
 # ==== helpers =================================================================
@@ -1357,7 +1359,8 @@ def build():
     for old, new in ([("specialitati-medicale/", "spital/"), ("internare-si-externare/", "tipuri-de-prezentare/"), ("echipa-de-management/", "conducere/"),
                      ("ambulatoriu/psihologie/", "service/psihologie/"), ("service/stomatologie/", "ambulatoriu/stomatologie/"), ("service/orl/", "ambulatoriu/orl/")]
                      + [(f"ambulatoriu/{slug}/", "ambulatoriu/") for slug in REMOVED_CABINETS]
-                     + [(f"team/{slug}/", "team/") for slug in REMOVED_DOCTORS]):
+                     + [(f"team/{slug}/", "team/") for slug in REMOVED_DOCTORS]
+                     + [(f"team/{old}/", f"team/{new}/") for old, new in MERGED_DOCTORS]):
         redirect(old, new)
 
     (OUT / "search-index.json").write_text(json.dumps(SEARCH_INDEX, ensure_ascii=False), encoding="utf-8")

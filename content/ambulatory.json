@@ -236,58 +236,79 @@
  },
  {
   "slug": "diabet",
-  "name": "Cabinet Diabet Zaharat, Nutriție și Boli Metabolice",
+  "name": "Cabinete Diabet Zaharat, Nutriție și Boli Metabolice",
   "icon": "drop",
-  "summary": "Consultații zilnice, Programul Național de Diabet.",
+  "summary": "Consultații pentru diabet, obezitate și boli metabolice, în 6 cabinete din ambulatoriul integrat.",
   "intro": [
-   "Centrul de diabet, nutriție și boli metabolice oferă consultații în cabinetele de specialitate din ambulatoriu, cu program zilnic. La nivelul spitalului se derulează Programul Național de Sănătate – Diabet."
+   "Echipa secției lucrează în colaborare, pentru un tratament modern și personalizat, iar educația terapeutică este parte din îngrijire: pacientul înțelege boala, își învață automonitorizarea și știe ce să facă la hipoglicemie sau la glicemii mari."
   ],
-  "hours": [
-   "Cabinetele 30, 31, 37 și 38 – program zilnic"
+  "hours": [],
+  "phone": [],
+  "schedule": [],
+  "structure": "diabet",
+  "price_group": "Diabet zaharat, nutriție și boli metabolice",
+  "location": "Parter – aripile B și C",
+  "booking": [
+   "Programări online: www.spitalmalaxa.ro/4-diabet.php",
+   "Programări telefonice: 021 255 54 05 – tasta 2 (Ambulatoriu diabet), urmată de tasta 2, 3, 4, 5, 6 sau 7 (cabinete), în intervalul 12:30 – 14:00."
   ],
-  "phone": [
-   "Telefon: 021 255 54 05",
-   "Interior 3117 – cab. 37",
-   "Interior 3158 – cab. 38",
-   "Interior 1030 – cab. 30",
-   "Interior 3127 – cab. 31"
-  ],
-  "schedule": [
+  "staff": [
    [
-    "Cab. 37 – Dr. Dincă Ruxandra",
-    "Luni, Marți: 07:00 – 12:00 · Miercuri – Vineri: 14:00 – 19:00"
-   ],
-   [
-    "Cab. 37 – Dr. Meroiu Andreea",
-    "Luni, Marți, Joi, Vineri: 07:00 – 12:00 · Miercuri: 14:00 – 19:00"
-   ],
-   [
-    "Cab. 37 – Dr. Coravu Diana",
-    "Luni, Marți: 14:00 – 19:00 · Miercuri – Vineri: 07:00 – 12:00"
-   ],
-   [
-    "Cab. 30 – Dr. Radu Cristina",
-    "Luni – Vineri: 12:00 – 14:00"
-   ],
-   [
-    "Cab. 30 – Dr. Tache Mirela",
-    "Luni – Vineri: 12:00 – 14:00"
-   ],
-   [
-    "Cab. 38 – Dr. Neacșu Oana",
-    "Luni – Vineri: 12:00 – 14:00"
-   ],
-   [
-    "Cab. 38 – Dr. Sava Isabella",
-    "Luni – Vineri: 08:00 – 10:00"
-   ],
-   [
-    "Cab. 31 – Dr. Adamescu Eduard",
-    "Luni – Vineri: 07:00 – 12:00"
+    "Asistente medicale",
+    "As. Stancu Florentina, As. Oprea Mihaela, As. Petriță Camelia, As. Gheorghe Adriana, As. Grozav Petrunica, As. Răzleț Adriana"
    ]
   ],
-  "structure": "diabet",
-  "price_group": "Diabet zaharat, nutriție și boli metabolice"
+  "sections": [
+   {
+    "title": "Cabinetele de diabet",
+    "items": [
+     "Cabinetul 4 – Dr. Tache Mirela Elena, Dr. Radu Ana Cristina",
+     "Cabinetul 6 – Dr. Adamescu Petrișor Eduard",
+     "Cabinetul 7 – Dr. Dincă Ruxandra Cornelia, Dr. Vâlceanu (Coravu) Diana Elena",
+     "Cabinetul 8 – Dr. Meroiu Andreea, Dr. Andrița Andreea",
+     "Cabinetul 9 – Dr. Dobjanschi Carmen Gabriela, șef secție",
+     "Cabinetul 10 – Conf. univ. dr. Rusu Emilia, Dr. Nica Andra Elena, Dr. Neacșu Oana Maria"
+    ]
+   },
+   {
+    "title": "Afecțiuni tratate",
+    "items": [
+     "diabet zaharat tip 1",
+     "diabet zaharat tip 2",
+     "diabet gestațional",
+     "diabet zaharat secundar",
+     "obezitate / sindrom metabolic / dislipidemii",
+     "complicațiile cronice ale diabetului zaharat"
+    ]
+   },
+   {
+    "title": "Ce este util să aduceți la prima consultație",
+    "items": [
+     "actul de identitate și cardul de sănătate",
+     "biletul de trimitere",
+     "analizele recente (glicemie, HbA1c, profil lipidic, funcție renală și hepatică) și rezultatele examinărilor anterioare, inclusiv scrisori medicale și bilete de externare",
+     "lista medicamentelor și a dozelor pe care le luați, inclusiv insulina",
+     "jurnalul de automonitorizare a glicemiei sau datele din glucometru ori din senzorul de monitorizare continuă, dacă îl folosiți",
+     "o descriere a alimentației obișnuite și a activității fizice, pentru un plan nutrițional realist"
+    ]
+   }
+  ],
+  "casmb": [
+   "– consultații inițiale",
+   "– consultații de control"
+  ],
+  "docs_need": [
+   "Bilet de trimitere de la medicul de familie / medicul specialist în contract cu casa de asigurări",
+   "Cardul de sănătate",
+   "Dovada calității de asigurat",
+   "CI / BI / pașaport, original și xerocopie"
+  ],
+  "docs_out_title": "Documente eliberate după consult",
+  "docs_out": [
+   "Prescripții medicale",
+   "Scrisoare medicală",
+   "La cerere, cu plată: referat medical"
+  ]
  },
  {
   "slug": "ecografie",

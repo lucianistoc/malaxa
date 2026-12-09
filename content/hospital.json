@@ -350,22 +350,22 @@
   "name": "Secția Clinică Diabet Zaharat, Nutriție și Boli Metabolice",
   "category": "clinic",
   "icon": "drop",
-  "summary": "Centru de diabet cu 45 de paturi, spitalizare de zi și cabinete zilnice în ambulatoriu.",
-  "beds": "45 paturi",
+  "summary": "Secție clinică cu 45 de paturi pentru diabet, obezitate și boli metabolice; Programul național de diabet zaharat.",
+  "beds": "45 paturi; 11 medici",
   "intro": [
-   "Patologia metabolică a înregistrat în ultimii ani un trend ascendent, având în prezent o pondere importantă și în țara noastră, prin numărul de cazuri de diabet, obezitate și dislipidemii. Diabetul zaharat este asociat cu un număr mare de complicații cronice invalidante și cu creșterea riscului de mortalitate.",
-   "Managementul nutriției, tratamentul modern al diabetului zaharat, monitorizarea multidisciplinară și educația terapeutică a pacienților fac din echipa de specialiști în diabet, nutriție și boli metabolice a Spitalului Clinic „Nicolae Malaxa” unul dintre cele mai performante colective. Preocupările se extind în domeniul activității didactice și de cercetare, cu studii clinice în derulare.",
-   "Centrul de diabet, nutriție și boli metabolice al Spitalului Clinic „Nicolae Malaxa” oferă servicii medicale în cabinete de specialitate din ambulatoriu, cu program zilnic, în spitalizare de zi și în spitalizare continuă, în secția de profil cu 45 de paturi. La nivelul spitalului se derulează Programul Național de Sănătate – Diabet zaharat (componenta curativă), care asigură cele mai moderne metode de tratament."
+   "Secția de Diabet, Nutriție și Boli Metabolice a evoluat, odată cu modernizarea Spitalului Clinic „Nicolae Malaxa”, într-un centru clinic și universitar de profil.",
+   "Spitalul a fost înființat în 1963 ca Policlinica / Spitalul „23 August”, pentru a deservi platforma industrială „23 August”, și a fost redenumit în 1991 Spitalul Clinic „Nicolae Malaxa”; Secția de Diabet, Nutriție și Boli Metabolice a luat ființă odată cu reorganizarea structurii, în 1991.",
+   "Spitalul face parte din rețeaua unităților aflate în coordonarea Administrației Spitalelor și Serviciilor Medicale București (ASSMB).",
+   "Abordarea modernă a pacientului cu diabet zaharat, obezitate sau sindrom metabolic impune o evaluare dincolo de parametrii antropometrici clasici (greutate, indice de masă corporală). În secție, pacienții beneficiază de investigații paraclinice neinvazive, complementare, esențiale pentru stadializarea riscului cardiometabolic și personalizarea conduitei terapeutice."
   ],
   "equipment": [
-   "1 EKG portabil",
-   "1 ECO Dopler",
-   "Aparat de determinare a glicemiei (glucometru)",
-   "Injectomate"
+   "Analiza compoziției corporale prin bioimpedanță electrică (BIA), cu analizor InBody 270: cuantificarea masei adipoase totale, a țesutului adipos visceral (corelat direct cu insulinorezistența și inflamația sistemică), a masei musculare scheletice (pentru screeningul sarcopeniei) și a distribuției apei totale în organism",
+   "Ecograf – ecografie abdominală: informații structurale asupra organelor parenchimatoase, pentru depistarea și monitorizarea bolii hepatice steatozice asociate disfuncției metabolice (MASLD) și evaluarea pancreasului, a colecistului și a aparatului reno-urinar",
+   "EKG",
+   "Măsurarea indicelui gleznă-braț (IGB)",
+   "Teste de sensibilitate (evaluarea neuropatiei diabetice)"
   ],
-  "hours": [
-   "Programare internări: Luni – Vineri, 09:00 – 15:00"
-  ],
+  "hours": [],
   "phone": [
    "Telefon: 021 255 54 05 – tasta 5 (Secții spital), urmată de tasta 4 (Diabet)"
   ],
@@ -373,7 +373,72 @@
    "uploads/images/galerie-foto/diabet/1.jpg"
   ],
   "price_group": "Diabet zaharat, nutriție și boli metabolice",
-  "cabinet": "diabet"
+  "cabinet": "diabet",
+  "location": "Etajul 2, corpul C; salonul de urgențe metabolice – etajul 1, corpul D",
+  "booking": [
+   "Programări online: www.spitalmalaxa.ro/4-diabet.php",
+   "Programări telefonice: 021 255 54 05, în intervalul 12:30 – 14:00. Programările pentru internare se fac după confirmarea cu medicul curant și după consultul de specialitate în ambulatoriu, în funcție de locurile disponibile."
+  ],
+  "staff": [],
+  "sections": [
+   {
+    "title": "Afecțiuni tratate",
+    "items": [
+     "diabet zaharat tip 1",
+     "diabet zaharat tip 2",
+     "diabet gestațional",
+     "diabet zaharat secundar",
+     "obezitate / sindrom metabolic / dislipidemii",
+     "urgențe metabolice",
+     "complicațiile cronice ale diabetului zaharat"
+    ]
+   },
+   {
+    "title": "Activitatea secției",
+    "text": [
+     "Activitatea medicală zilnică se desfășoară prin internări în regim continuu, internări de zi și consultații intraspitalicești sau în ambulatoriu, adresate pacienților adulți cu diabet zaharat.",
+     "În cadrul secției se derulează Programul național de diabet zaharat, care are ca obiective:"
+    ],
+    "items": [
+     "prevenția complicațiilor diabetului zaharat",
+     "asigurarea tratamentului medicamentos al pacienților cu diabet zaharat",
+     "automonitorizarea bolnavilor cu diabet zaharat insulinotratați (teste de automonitorizare glicemică și sisteme de monitorizare continuă a glicemiei)"
+    ]
+   },
+   {
+    "title": "",
+    "text": [
+     "Educația terapeutică face parte integrantă din managementul complex al pacienților cu diabet zaharat și este efectuată organizat, în secție, de asistente medicale educatoare, alături de echipa medicală extinsă."
+    ]
+   },
+   {
+    "title": "Activitate didactică",
+    "text": [
+     "Din anul 2017 sunt în formare medici rezidenți în specialitatea diabet zaharat, nutriție și boli metabolice, precum și medici rezidenți din alte specialități.",
+     "Secția este baza clinică a Disciplinei de Diabet, Nutriție și Boli Metabolice a UMF „Carol Davila” (Departamentul clinic 2), care funcționează în cadrul Institutului „N. C. Paulescu”, al Spitalului Clinic „Nicolae Malaxa” și al Spitalului Universitar de Urgență București (SUUB).",
+     "Cursurile pentru studenți se desfășoară în amfiteatrul Spitalului Malaxa, iar seminariile și stagiile clinice, în secția clinică."
+    ]
+   }
+  ],
+  "casmb": [
+   "– spitalizare continuă",
+   "– spitalizare de zi",
+   "– consultații în ambulatoriul integrat de specialitate"
+  ],
+  "docs_in": [
+   "Bilet de trimitere de la medicul de familie / medicul specialist în contract cu casa de asigurări (cu excepția cazurilor de urgență)",
+   "Cardul de sănătate",
+   "Dovada calității de asigurat",
+   "CI / BI / pașaport, original și xerocopie"
+  ],
+  "docs_out": [
+   "Bilet de externare",
+   "Scrisoare medicală",
+   "Decontul cheltuielilor de spitalizare",
+   "Prescripții medicale",
+   "Certificat de concediu medical pentru incapacitate temporară de muncă – când este solicitat",
+   "Referat medical – când este solicitat"
+  ]
  },
  {
   "slug": "alergologie",
