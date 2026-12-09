@@ -34,9 +34,17 @@ return [
     'specialitati-medicale' => 'spital',
     'internare-si-externare' => 'tipuri-de-prezentare',
     'echipa-de-management' => 'conducere',
-    'service/psihologie' => 'ambulatoriu/psihologie',
+    'ambulatoriu/psihologie' => 'service/psihologie',
     'service/stomatologie' => 'ambulatoriu/stomatologie',
     'service/orl' => 'ambulatoriu/orl',
+    // Outpatient cabinets that are not operational (Dec 2026)
+    'ambulatoriu/boli-infectioase' => 'ambulatoriu',
+    'ambulatoriu/dermatovenerologie' => 'ambulatoriu',
+    'ambulatoriu/nefrologie' => 'ambulatoriu',
+    'ambulatoriu/neurologie-psihiatrie' => 'ambulatoriu',
+    'ambulatoriu/oncologie' => 'ambulatoriu',
+    'ambulatoriu/pneumologie' => 'ambulatoriu',
+    'ambulatoriu/urologie' => 'ambulatoriu',
     // Doctors no longer on the sections' lists (hospital forms, Dec 2026)
     'team/lungana-mihai-florin' => 'team',
     'team/runcanu-nicolae' => 'team',

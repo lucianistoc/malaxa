@@ -87,7 +87,7 @@
    "– urgențele medicale ale bolii alergice diagnosticate și monitorizate, cu excepția urgențelor severe (anafilaxie, angioedem, bronhospasm sever, reacții de hipersensibilitate medicamentoasă imediate), care se adresează celui mai apropiat spital de urgență cu UPU",
    "– pacienții titulari ai cardului european de asigurări sociale de sănătate, în perioada de valabilitate a cardului",
    "În absența biletului de trimitere, dacă pacientul nu se încadrează în excepții, consultația se poate efectua, cu programare, contra cost, conform listei de tarife. În acest caz nu se pot elibera bilete de trimitere pentru investigații, bilete de internare sau prescripții compensate.",
-   "N.B. Documente medicale anterioare utile, de la internări sau consultații anterioare de alergologie sau de orice altă specialitate: bilete de externare, copii ale rezultatelor analizelor și investigațiilor, rețete, scrisori medicale, fișe de prezentare la UPU, fișe de anestezie sau orice alt document medical relevant, preferabil în ordine invers cronologică, de la cele mai recente la cele mai vechi."
+   "N.B. Documente medicale anterioare utile, de la internări sau consultații anterioare de alergologie sau de orice altă specialitate: bilete de externare, copii ale rezultatelor analizelor și investigațiilor, prescripții medicale, scrisori medicale, fișe de prezentare la UPU, fișe de anestezie sau orice alt document medical relevant, preferabil în ordine invers cronologică, de la cele mai recente la cele mai vechi."
   ],
   "docs_out_title": "Documente eliberate după consult",
   "docs_out": [
@@ -95,21 +95,8 @@
    "Prescripție medicală, după caz",
    "Bilet de trimitere pentru investigații paraclinice sau către alte specialități, după caz",
    "Bilet de internare, după caz",
-   "Certificat de concediu medical, după caz",
+   "Certificat de concediu medical pentru incapacitate temporară de muncă, după caz",
    "La cerere, cu plată: certificat medical – 70 lei (plata la casieria spitalului, în numerar sau cu cardul)"
-  ]
- },
- {
-  "slug": "boli-infectioase",
-  "name": "Cabinet Boli Infecțioase",
-  "icon": "virus",
-  "summary": "Consultații pentru afecțiuni infecțioase.",
-  "pending": true,
-  "intro": [
-   "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
   ]
  },
  {
@@ -162,7 +149,7 @@
      "primul pas este EKG-ul de repaus (derivații precordiale, ale membrelor, drepte și posterioare); EKG-ul se poate efectua și sub manevre de masaj de sinus carotidian, după administrarea terapiei antiaritmice specifice, în timpul și după manevra Valsalva; se determină indicele gleznă-braț",
      "se monitorizează funcțiile vitale: tensiunea arterială în clinostatism și ortostatism, testul de hipotensiune ortostatică, saturația de oxigen în clinostatism și ortostatism, alura ventriculară",
      "medicul de specialitate face anamneza și examinarea clinică, apoi întocmește planul pentru stabilirea diagnosticului și completarea investigațiilor",
-     "pacientul primește un plan de tratament și de reevaluare periodică, în funcție de diagnostic și de gravitatea afecțiunii, inclusiv rețete compensate (în regim normal sau cost-volum) și concedii medicale, după caz"
+     "pacientul primește un plan de tratament și de reevaluare periodică, în funcție de diagnostic și de gravitatea afecțiunii, inclusiv prescripții medicale compensate (în regim normal sau cost-volum) și certificate de concediu medical pentru incapacitate temporară de muncă, după caz"
     ]
    },
    {
@@ -181,9 +168,9 @@
   ],
   "docs_out_title": "Documente eliberate după consult",
   "docs_out": [
-   "Scrisoare medicală către medicul de familie, pentru continuarea rețetei compensate, cu perioada de valabilitate, data următoarei evaluări și consulturile conexe necesare (de exemplu, endocrinologic, diabetologic)",
-   "Rețete compensate, după caz",
-   "Concediu medical, după caz"
+   "Scrisoare medicală către medicul de familie, pentru continuarea prescripției medicale compensate, cu perioada de valabilitate, data următoarei evaluări și consulturile conexe necesare (de exemplu, endocrinologic, diabetologic)",
+   "Prescripții medicale compensate, după caz",
+   "Certificat de concediu medical pentru incapacitate temporară de muncă, după caz"
   ]
  },
  {
@@ -243,19 +230,6 @@
   "structure": "obstetrica-ginecologie",
   "pending": true,
   "price_group": "Obstetrică-Ginecologie",
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ]
- },
- {
-  "slug": "dermatovenerologie",
-  "name": "Cabinet Dermatovenerologie",
-  "icon": "skin",
-  "summary": "Consultații pentru afecțiunile pielii.",
-  "pending": true,
-  "intro": [
-   "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
-  ],
   "phone": [
    "Telefon: 021 255 54 05"
   ]
@@ -469,11 +443,11 @@
   "docs_out_title": "Documente eliberate după consult",
   "docs_out": [
    "Scrisoare medicală",
-   "Rețetă medicală",
+   "Prescripție medicală",
    "Bilet de trimitere pentru investigații paraclinice",
    "Bilet de trimitere către alte specialități",
    "Bilet de internare",
-   "Certificat de concediu medical, în condițiile legii",
+   "Certificat de concediu medical pentru incapacitate temporară de muncă, în condițiile legii",
    "Recomandări medicale pentru îngrijiri la domiciliu sau dispozitive medicale, după caz"
   ]
  },
@@ -666,37 +640,11 @@
   "paid_note": "Prețurile procedurilor (pe ședință) se aplică atunci când pacientul nu este asigurat sau nu are bilet de trimitere valabil."
  },
  {
-  "slug": "nefrologie",
-  "name": "Cabinet Nefrologie",
-  "icon": "drop",
-  "summary": "Consultații pentru afecțiunile rinichilor.",
-  "pending": true,
-  "intro": [
-   "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ]
- },
- {
   "slug": "neonatologie",
   "name": "Cabinet Neonatologie / Pediatrie",
   "icon": "hands",
   "summary": "Consultații pentru nou-născuți și copii.",
   "structure": "neonatologie",
-  "pending": true,
-  "intro": [
-   "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ]
- },
- {
-  "slug": "neurologie-psihiatrie",
-  "name": "Cabinet Neurologie / Psihiatrie",
-  "icon": "brain",
-  "summary": "Consultații de neurologie și psihiatrie.",
   "pending": true,
   "intro": [
    "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
@@ -774,8 +722,8 @@
   "docs_out_title": "Documente eliberate după consult",
   "docs_out": [
    "Scrisoare medicală",
-   "Certificat de concediu medical, unde este cazul",
-   "Rețetă electronică (compensată, unde este cazul)",
+   "Certificat de concediu medical pentru incapacitate temporară de muncă, unde este cazul",
+   "Prescripție medicală electronică (compensată, unde este cazul)",
    "Bilete de trimitere pentru investigații"
   ]
  },
@@ -805,19 +753,6 @@
   "structure": "oftalmologie",
   "price_group": "Oftalmologie",
   "intro": []
- },
- {
-  "slug": "oncologie",
-  "name": "Cabinet Oncologie Medicală",
-  "icon": "ribbon",
-  "summary": "Consultații de oncologie medicală.",
-  "pending": true,
-  "intro": [
-   "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ]
  },
  {
   "slug": "orl",
@@ -895,7 +830,7 @@
   "docs_out_title": "Documente eliberate după consult",
   "docs_out": [
    "Scrisoare medicală",
-   "Rețetă",
+   "Prescripție medicală",
    "Bilete de trimitere",
    "Bilete pentru CT",
    "Bilete pentru RMN"
@@ -912,83 +847,6 @@
   ],
   "phone": [
    "Telefon: 021 255 54 05"
-  ]
- },
- {
-  "slug": "pneumologie",
-  "name": "Cabinet Pneumologie",
-  "icon": "heartbeat",
-  "summary": "Consultații pentru afecțiunile respiratorii.",
-  "pending": true,
-  "intro": [
-   "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ]
- },
- {
-  "slug": "psihologie",
-  "name": "Cabinet Psihologie",
-  "icon": "mind",
-  "summary": "Evaluare psihologică clinică, testare și consiliere psihologică.",
-  "sections": [
-   {
-    "title": "Servicii cabinet psihologie clinică",
-    "items": [
-     "evaluare psihologică clinică, prin observație, metoda interviului și instrumente psihologice",
-     "consiliere psihologică",
-     "psihoterapie",
-     "investigarea și psihodiagnosticul tulburărilor psihice și al altor afecțiuni în a căror etiopatogeneză intervin mecanisme psihologice"
-    ]
-   },
-   {
-    "title": "Solicită cu încredere ajutorul psihologului atunci când:",
-    "items": [
-     "ai perioade de anxietate, teamă, tristețe sau depresie",
-     "suferi un atac de panică",
-     "ai accese de furie, stări de suferință, de neîmplinire, de neîncredere, de lipsă de comunicare, de retragere socială, de autoizolare, de lipsă a speranței",
-     "ai stări de emotivitate și de timiditate",
-     "ai fobii și temeri existențiale",
-     "ai tulburări psihosomatice",
-     "ai pierdut pe cineva drag",
-     "ți-ai pierdut locul de muncă",
-     "ești suprasolicitat și traversezi o perioadă stresantă",
-     "ai insomnii",
-     "traversezi o perioadă de stres posttraumatic",
-     "ești în dezacord cu tine și cu cei din jurul tău și nu găsești soluția la ceea ce te frământă"
-    ]
-   },
-   {
-    "title": "",
-    "text": [
-     "Toate acestea le poți TRECE, dacă VREI! Psihologul te poate asculta, te poate înțelege și te poate ajuta!",
-     "„Cunoaște-te pe tine însuți!” (Socrate)"
-    ]
-   },
-   {
-    "title": "Cum se desfășoară consultul",
-    "items": [
-     "adresarea către consult se face doar cu scrisoare medicală eliberată de unul dintre medicii specialiști ORL, cardiologie, diabet și boli de nutriție sau recuperare, medicină fizică și balneologie din ambulatoriul spitalului",
-     "pacienții sunt evaluați și, în funcție de rezultat, beneficiază de consiliere psihologică"
-    ]
-   }
-  ],
-  "hours": [
-   "Luni – Vineri: 15:00 – 22:00"
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ],
-  "intro": [],
-  "location": "Parter, corpul C, cabinetul 5",
-  "booking": [
-   "– fizic, la cabinetul de psihologie: se adresează atât pacienții tuturor secțiilor spitalului, cât și pacienții din ambulatoriu (specialitățile ORL, Diabet și nutriție, Recuperare, medicină fizică și balneologie)",
-   "– online, pe site: luni – miercuri, 14:30 – 17:00",
-   "– telefonic: 021 255 54 05, în intervalul 15:00 – 15:30"
-  ],
-  "docs_need": [
-   "Scrisoare medicală de la un medic specialist din ambulatoriul spitalului (ORL, cardiologie, diabet și boli de nutriție, recuperare, medicină fizică și balneologie)"
   ]
  },
  {
@@ -1066,19 +924,6 @@
    "Programări telefonice: 021 255 54 05, în intervalul:",
    "– luni și miercuri: 12:00 – 19:00",
    "– marți, joi și vineri: 07:00 – 14:00"
-  ]
- },
- {
-  "slug": "urologie",
-  "name": "Cabinet Urologie",
-  "icon": "drop",
-  "summary": "Consultații de urologie.",
-  "pending": true,
-  "intro": [
-   "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
-  ],
-  "phone": [
-   "Telefon: 021 255 54 05"
   ]
  }
 ]

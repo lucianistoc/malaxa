@@ -151,6 +151,14 @@ class ImportController extends Controller
             }
             $this->upsert($section, $type, $s['slug'], $s['name'], $fields);
         }
+        // Units no longer in the data (e.g. cabinets that are not operational, or moved to the other section) are removed.
+        $keep = array_column($items, 'slug');
+        foreach (Entry::find()->section($section)->status(null)->all() as $e) {
+            if (!in_array($e->slug, $keep, true)) {
+                Craft::$app->getElements()->deleteElement($e, true);
+                $this->stdout("  removed $section/{$e->slug}\n");
+            }
+        }
     }
 
     /** "Vezi și": each section points to its cabinet and each cabinet to its section. */

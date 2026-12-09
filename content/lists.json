@@ -14,7 +14,7 @@
   },
   {
    "q": "Ce documente primesc la externare?",
-   "a": "Biletul de externare, scrisoarea medicală pentru medicul de familie, rețeta pentru tratament (în funcție de diagnostic), concediul medical (dacă este cazul) și decontul de cheltuieli ocazionate de spitalizare."
+   "a": "Biletul de externare, scrisoarea medicală pentru medicul de familie, prescripția medicală pentru tratament (în funcție de diagnostic), certificatul de concediu medical pentru incapacitate temporară de muncă (dacă este cazul) și decontul de cheltuieli ocazionate de spitalizare."
   },
   {
    "q": "Care este programul de vizită?",
@@ -27,10 +27,6 @@
   {
    "q": "Spitalul are gardă non-stop?",
    "a": "Da. Spitalul asigură asistență medicală 24/24 h, 7/7 zile, cu linii de gardă pentru obstetrică-ginecologie, neonatologie, diabet, medicină internă, chirurgie generală, ATI și laborator. Urgențele de tip anafilaxie, angioedem sau bronhospasm sever trebuie adresate celui mai apropiat spital de urgență cu UPU."
-  },
-  {
-   "q": "Cât costă internarea însoțitorului unui copil?",
-   "a": "Aparținătorii copiilor internați, cu vârsta mai mare de 3 ani, plătesc spitalizarea – 15 lei/zi (cu excepția celor cu certificat de handicap, conform legii)."
   },
   {
    "q": "Ce trebuie să am la mine pe durata internării?",
@@ -2660,8 +2656,8 @@
   "discharge_docs": [
    "biletul de externare",
    "scrisoarea medicală pentru medicul de familie",
-   "rețeta pentru tratament, în funcție de diagnostic",
-   "concediul medical, dacă este cazul",
+   "prescripția medicală pentru tratament, în funcție de diagnostic",
+   "certificatul de concediu medical pentru incapacitate temporară de muncă, dacă este cazul",
    "decontul de cheltuieli ocazionate de spitalizarea acestuia"
   ],
   "discharge_text": [
@@ -2742,7 +2738,6 @@
   ],
   "obligations": [
    "Să respecte regulile referitoare la obligațiile ce ii revin pe perioada internării.",
-   "Aparținătorii copiilor internați cu vârsta de peste 3 ani plătesc spitalizarea – 15 lei/zi (cu excepția celor cu certificat de handicap, conform legii).",
    "La INTERNARE:",
    "după completarea documentelor medicale, pacientul este îndrumat către salon",
    "să aibă asupra lor: pijama, halat, papuci de interior, obiecte și produse de igienă personală",
@@ -3085,7 +3080,9 @@
       "– chirurgie generală",
       "– ATI",
       "– laborator de analize medicale",
-      "Spitalul nu are unitate de primiri urgențe (UPU). Urgențele majore (de exemplu: anafilaxie, angioedem, bronhospasm sever, traumatisme grave, suspiciune de infarct sau accident vascular cerebral) se adresează celui mai apropiat spital de urgență cu UPU sau prin apel la 112."
+      "Spitalul nu are unitate de primiri urgențe (UPU). Urgențele majore (de exemplu: anafilaxie, angioedem, bronhospasm sever, traumatisme grave, suspiciune de infarct sau accident vascular cerebral) se adresează celui mai apropiat spital de urgență cu UPU sau prin apel la 112.",
+      "În urma consultului de specialitate, medicul de gardă hotărăște dacă este necesară internarea continuă.",
+      "Prin camera de gardă nu se fac internări în Secția Neonatologie și în Compartimentul ATI. Spitalul nu internează copii: pentru nou-născuți și copii, internarea se face în spitalele de pediatrie."
      ]
     ],
     [
@@ -3135,13 +3132,15 @@
     [
      "Specificații",
      [
-      "Spitalizarea de zi este o alternativă la internarea continuă pentru investigațiile și tratamentele care se pot efectua în aceeași zi, fără ca pacientul să rămână internat peste noapte. Spitalul are 10 paturi de spitalizare de zi."
+      "Spitalizarea de zi este forma de internare prin care se asigură asistența medicală de specialitate, curativă și de recuperare, precum și examinări, investigații și acte terapeutice realizate sub supraveghere medicală. Cuprinde îngrijiri de tip acut și de tip cronic. Spitalul are 10 paturi de spitalizare de zi.",
+      "În unele cazuri, rare, serviciile necesare pentru diagnosticarea, tratarea sau monitorizarea pacientului pot avea caracter plurispecializat și/sau multidisciplinar, pot fi invazive sau pot fi urmate de reacții adverse ori de risc de urgență, impunând o supraveghere medicală care nu poate fi asigurată în ambulatoriu. În aceste situații, fișa de spitalizare de zi (FSZ) se transformă în foaie de observație clinică generală (FOCG), adică în internare continuă.",
+      "Numărul maxim de servicii / cazuri de spitalizare de zi care pot fi decontate se stabilește conform normelor, în concordanță cu programul de lucru declarat pentru spitalizarea de zi în contractul cu casa de asigurări de sănătate, cu durata unei vizite și cu numărul de paturi de spitalizare de zi din contract."
      ]
     ],
     [
      "Timp de internare",
      [
-      "O internare de zi durează minimum 2 ore și maximum 12 ore.",
+      "Spitalizarea de zi durează maximum 12 ore / vizită / zi, dar nu mai puțin de 2 ore / vizită / zi, cu excepția serviciilor reglementate în norme.",
       "Pentru fiecare internare se întocmește fișa de spitalizare de zi (FSZ)."
      ]
     ],
@@ -3155,23 +3154,46 @@
     [
      "Condiții",
      [
-      "Serviciile sunt decontate de CASMB pentru pacienții asigurați, pe baza biletului de trimitere."
+      "Serviciile de internare continuă programată și de spitalizare de zi se acordă asiguraților pe baza biletului de internare (recomandarea de internare emisă de medicul de familie, de medicii de specialitate din ambulatoriu, de medicii din unitățile de asistență medico-socială, din centrele de dializă, din dispensarele TBC, din laboratoarele și centrele de sănătate mintală și staționarele de zi de psihiatrie, precum și de medicii de medicina muncii, aflați în relație contractuală cu casele de asigurări de sănătate), pe baza scrisorii medicale la externare cu indicație de revenire pentru internare sau pe baza scrisorii medicale de la medicii din ambulatoriul integrat al spitalului."
      ]
     ],
     [
      "Documente",
      [
-      "– bilet de trimitere de la medicul de familie sau de la medicul specialist",
-      "– cardul de sănătate",
-      "– dovada calității de asigurat",
-      "– act de identitate (CI / BI / pașaport / certificat de naștere), original și copie"
+      "Persoane asigurate:",
+      "– buletin / carte de identitate",
+      "– bilet de trimitere de la medicul de familie, cu recomandare de internare",
+      "– bilet de internare de la medicul specialist, cu recomandare de internare / scrisoare medicală la externare, cu indicație de revenire pentru internare / scrisoare medicală de la medicii din ambulatoriul integrat al spitalului",
+      "– adeverință de salariat – pentru angajați, când este necesară eliberarea certificatului de concediu medical",
+      "– decizia de acordare a indemnizației de șomaj (pentru șomerii indemnizați) sau adeverința de înregistrare ca șomer / persoană în căutarea unui loc de muncă (pentru șomerii neindemnizați)",
+      "– cupon de pensie – pentru pensionari",
+      "– adeverință de elev / student",
+      "– adeverință de la primărie – pentru persoanele cu ajutor social",
+      "– cardul național de sănătate / cardul european",
+      "Persoane neasigurate:",
+      "– buletin / carte de identitate",
+      "– certificat de atestare fiscală"
      ]
     ],
     [
      "Excepții",
      [
-      "– pacienții neasigurați pot beneficia de servicii contra cost, conform listei de tarife",
-      "[[Alte excepții – vor fi completate în formularul tipizat transmis de spital.]]"
+      "Nu este nevoie de bilet de internare pentru:",
+      "– urgențe medico-chirurgicale",
+      "– chimioterapie",
+      "– radioterapie",
+      "– monitorizarea și administrarea tratamentului pentru afecțiunile care necesită medicamente corespunzătoare DCI-urilor prevăzute în legislație",
+      "– monitorizarea bolnavilor cu HIV/SIDA",
+      "– evaluarea dinamică a răspunsului viroimunologic",
+      "– monitorizarea și tratamentul bolnavilor cu talasemie",
+      "– monitorizarea bolnavilor oncologici",
+      "– administrarea tratamentului pentru profilaxia rabiei",
+      "– monitorizarea sifilisului genital primar și a sifilisului secundar al pielii și mucoaselor",
+      "– cazurile cu recomandare de internare ca urmare a unei scrisori medicale de la medicii din ambulatoriul integrat al spitalului, aflați în relație contractuală cu casele de asigurări de sănătate",
+      "– pacienții care au scrisoare medicală la externare cu indicație de revenire pentru internare",
+      "– pacienții cu hemofilie din Programul național de hemofilie",
+      "– serviciile medicale standardizate acordate în regim de spitalizare de zi care se contractează și în ambulatoriul de specialitate clinic",
+      "Pacienții neasigurați pot beneficia de servicii contra cost, conform listei de tarife."
      ]
     ]
    ]
@@ -3184,16 +3206,20 @@
     [
      "Specificații",
      [
-      "În Spitalul Clinic „Nicolae Malaxa” se poate interna, pe bază de programare, orice pacient care nu reprezintă o urgență medico-chirurgicală."
+      "Spitalizarea continuă cuprinde îngrijiri de tip acut și de tip cronic. Internarea continuă se face atât pentru pacienții programați, cât și pentru cei neprogramați:",
+      "– programat, prin activitatea de internare a secțiilor: pacientul se prezintă la biroul de internări, conform programării anterioare; pacienții care au bilet de internare sunt programați în funcție de afecțiune, de gravitatea semnelor și simptomelor și de disponibilitatea serviciilor spitalului",
+      "– neprogramat, în regim de urgență, prin camera de gardă: după consultul de specialitate, medicul de gardă hotărăște dacă internarea continuă este necesară",
+      "– neprogramat, prin transformarea spitalizării de zi (FSZ) în internare continuă (FOCG), când pacientul are nevoie de supraveghere medicală care nu poate fi asigurată în ambulatoriu",
+      "Spitalul nu internează copii."
      ]
     ],
     [
      "Timp de internare",
      [
-      "Internarea continuă durează minimum 12 ore.",
+      "Spitalizarea continuă are o durată de minimum 12 ore.",
       "Pentru fiecare internare se întocmește foaia de observație clinică generală (FOCG).",
       "Durata internării este stabilită de medicul curant, în funcție de diagnostic și de evoluția pacientului (de exemplu, în secția de chirurgie generală durata medie de spitalizare este de 5 zile).",
-      "Internările se fac dimineața, pe bază de programare, în intervalul stabilit de fiecare secție."
+      "Internările programate se fac dimineața; celelalte internări (prin camera de gardă sau prin transformarea FSZ în FOCG) se fac oricând."
      ]
     ],
     [
@@ -3201,12 +3227,14 @@
      [
       "– telefonic, de către pacient sau aparținător, în intervalul orar stabilit de fiecare secție",
       "– de către medicul curant, după consultul de specialitate în ambulatoriu, în funcție de locurile disponibile",
-      "– din camera de gardă, pentru urgențe"
+      "– prin camera de gardă, în regim de urgență",
+      "– prin transformarea spitalizării de zi în internare continuă"
      ]
     ],
     [
      "Condiții",
      [
+      "Serviciile de internare continuă programată și de spitalizare de zi se acordă asiguraților pe baza biletului de internare (recomandarea de internare emisă de medicul de familie, de medicii de specialitate din ambulatoriu, de medicii din unitățile de asistență medico-socială, din centrele de dializă, din dispensarele TBC, din laboratoarele și centrele de sănătate mintală și staționarele de zi de psihiatrie, precum și de medicii de medicina muncii, aflați în relație contractuală cu casele de asigurări de sănătate), pe baza scrisorii medicale la externare cu indicație de revenire pentru internare sau pe baza scrisorii medicale de la medicii din ambulatoriul integrat al spitalului.",
       "Prioritatea la internare este dată de starea clinică a pacientului.",
       "Dacă nu sunt locuri disponibile, pacientul poate cere înscrierea în registrul de programări."
      ]
@@ -3214,18 +3242,37 @@
     [
      "Documente",
      [
-      "– bilet de internare de la medicul de familie sau bilet de trimitere de la medicul din ambulatoriu / scrisoare medicală",
-      "– cardul de sănătate",
-      "– dovada calității de asigurat",
-      "– act de identitate (CI / BI / pașaport / certificat de naștere), original și copie"
+      "Persoane asigurate:",
+      "– buletin / carte de identitate",
+      "– bilet de trimitere de la medicul de familie, cu recomandare de internare",
+      "– bilet de internare de la medicul specialist, cu recomandare de internare / scrisoare medicală la externare, cu indicație de revenire pentru internare / scrisoare medicală de la medicii din ambulatoriul integrat al spitalului",
+      "– adeverință de salariat – pentru angajați, când este necesară eliberarea certificatului de concediu medical",
+      "– decizia de acordare a indemnizației de șomaj (pentru șomerii indemnizați) sau adeverința de înregistrare ca șomer / persoană în căutarea unui loc de muncă (pentru șomerii neindemnizați)",
+      "– cupon de pensie – pentru pensionari",
+      "– adeverință de elev / student",
+      "– adeverință de la primărie – pentru persoanele cu ajutor social",
+      "– cardul național de sănătate / cardul european",
+      "Persoane neasigurate:",
+      "– buletin / carte de identitate",
+      "– certificat de atestare fiscală"
      ]
     ],
     [
      "Excepții",
      [
-      "– urgențele medico-chirurgicale se internează fără programare și fără bilet de internare",
-      "– pacientul neasigurat (sau care nu poate dovedi calitatea de asigurat) semnează la internare un angajament de plată: se obligă să prezinte în timp util dovada calității de asigurat sau să achite cheltuielile de spitalizare",
-      "– aparținătorii copiilor internați cu vârsta de peste 3 ani plătesc spitalizarea – 15 lei/zi (cu excepția celor cu certificat de handicap, conform legii)"
+      "Nu este nevoie de bilet de internare pentru:",
+      "– naștere",
+      "– urgențe medico-chirurgicale",
+      "– boli cu potențial endemoepidemic, care necesită izolare și tratament",
+      "– bolnavii aflați sub incidența Codului penal, în cazurile dispuse prin ordonanță a procurorului pe timpul judecării sau urmăririi penale, care necesită izolare ori internare obligatorie, tratamentul persoanelor private de libertate pentru care instanța a dispus executarea pedepsei într-un penitenciar-spital, precum și tratamentul pacienților din penitenciare ale căror afecțiuni necesită monitorizare și reevaluare în penitenciarele-spital",
+      "– bolnavii care necesită asistență medicală spitalicească de lungă durată (ani)",
+      "– cazurile cu recomandare de internare ca urmare a unei scrisori medicale de la medicii din ambulatoriul integrat al spitalului, aflați în relație contractuală cu casele de asigurări de sănătate",
+      "– transferul intraspitalicesc, când se schimbă tipul de îngrijire",
+      "– transferul interspitalicesc",
+      "– pacienții care au scrisoare medicală la externare cu indicație de revenire pentru internare",
+      "– pacienții cu hemofilie din Programul național de hemofilie",
+      "– pacienții cu diagnostic oncologic confirmat din Programul național de oncologie",
+      "Pacientul neasigurat (sau care nu poate dovedi calitatea de asigurat) semnează la internare un angajament de plată: se obligă să prezinte în timp util dovada calității de asigurat sau să achite cheltuielile de spitalizare."
      ]
     ],
     [
@@ -3233,8 +3280,9 @@
      [
       "– biletul de externare",
       "– scrisoarea medicală pentru medicul de familie",
-      "– rețeta pentru tratament, în funcție de diagnostic",
-      "– concediul medical, dacă este cazul",
+      "– prescripția medicală pentru tratament, în funcție de diagnostic",
+      "– certificatul de concediu medical pentru incapacitate temporară de muncă, dacă este cazul",
+      "– referate medicale, recomandări medicale, certificate medicale, după caz",
       "– decontul cheltuielilor de spitalizare"
      ]
     ],
@@ -3310,7 +3358,6 @@
   ],
   "decision": "Tarifele sunt aprobate prin Decizia nr. 188/06.11.2024 – Lista serviciilor medicale cu plată și tariful acestora.",
   "other": [
-   "– aparținătorii copiilor internați cu vârsta de peste 3 ani: 15 lei/zi (cu excepția celor cu certificat de handicap, conform legii)",
    "– pacienții neasigurați internați semnează un angajament de plată și achită cheltuielile de spitalizare dacă nu prezintă dovada calității de asigurat"
   ],
   "how": [

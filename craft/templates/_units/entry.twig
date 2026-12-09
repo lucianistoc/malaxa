@@ -91,7 +91,7 @@
       <p><a class="read-more" href="{{ presentation }}#ambulatoriu">Condiții și excepții →</a></p>
     {% elseif not entry.noDocsIn and (entry.docsIn|length or (entry.unitCategory.value == 'clinic' and entry.slug != 'camera-de-garda')) %}
       <h2>Documente necesare la internare</h2>
-      {{ ui.list(entry.docsIn|length ? entry.docsIn : ['Bilet de internare de la medicul de familie sau bilet de trimitere de la medicul din ambulatoriu / scrisoare medicală', 'Cardul de sănătate', 'Dovada calității de asigurat', 'Act de identitate (CI / BI / pașaport / certificat de naștere), original și copie']) }}
+      {{ ui.list(entry.docsIn|length ? entry.docsIn : ['Persoane asigurate:', 'buletin / carte de identitate', 'bilet de trimitere de la medicul de familie, cu recomandare de internare', 'bilet de internare de la medicul specialist, cu recomandare de internare / scrisoare medicală la externare, cu indicație de revenire pentru internare / scrisoare medicală de la medicii din ambulatoriul integrat al spitalului', 'adeverință de salariat – pentru angajați, când este necesară eliberarea certificatului de concediu medical', 'decizia de acordare a indemnizației de șomaj (pentru șomerii indemnizați) sau adeverința de înregistrare ca șomer / persoană în căutarea unui loc de muncă (pentru șomerii neindemnizați)', 'cupon de pensie – pentru pensionari', 'adeverință de elev / student', 'adeverință de la primărie – pentru persoanele cu ajutor social', 'cardul național de sănătate / cardul european', 'Persoane neasigurate:', 'buletin / carte de identitate', 'certificat de atestare fiscală']) }}
       {{ entry.docsInNote|lines }}
       <p><a class="read-more" href="{{ presentation }}">Tipuri de prezentare: condiții și excepții →</a></p>
     {% endif %}

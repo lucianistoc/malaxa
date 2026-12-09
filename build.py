@@ -724,6 +724,8 @@ def sort_key(name):
 
 DOCS.sort(key=lambda d: sort_key(d["name"]))
 # Doctors no longer on the sections' lists (hospital forms, Dec 2026): their old profile pages forward to the doctors list.
+# Outpatient cabinets that are not operational (client, Dec 2026); they return when doctors are hired.
+REMOVED_CABINETS = ["boli-infectioase", "dermatovenerologie", "nefrologie", "neurologie-psihiatrie", "oncologie", "pneumologie", "urologie"]
 REMOVED_DOCTORS = ["lungana-mihai-florin", "runcanu-nicolae", "popescu-cristian", "popescu-maria", "munteanu-andreea"]
 
 
@@ -1119,8 +1121,12 @@ def ambulatoriu():
 
 AMB_DOCS = ["Bilet de trimitere de la medicul de familie sau de la un medic specialist aflat în contract cu casa de asigurări", "Cardul de sănătate",
             "Dovada calității de asigurat", "Act de identitate (CI / BI / pașaport), original și copie"]
-HOSP_DOCS = ["Bilet de internare de la medicul de familie sau bilet de trimitere de la medicul din ambulatoriu / scrisoare medicală",
-             "Cardul de sănătate", "Dovada calității de asigurat", "Act de identitate (CI / BI / pașaport / certificat de naștere), original și copie"]
+HOSP_DOCS = ["Persoane asigurate:", "buletin / carte de identitate", "bilet de trimitere de la medicul de familie, cu recomandare de internare",
+             "bilet de internare de la medicul specialist, cu recomandare de internare / scrisoare medicală la externare, cu indicație de revenire pentru internare / scrisoare medicală de la medicii din ambulatoriul integrat al spitalului",
+             "adeverință de salariat – pentru angajați, când este necesară eliberarea certificatului de concediu medical",
+             "decizia de acordare a indemnizației de șomaj (pentru șomerii indemnizați) sau adeverința de înregistrare ca șomer / persoană în căutarea unui loc de muncă (pentru șomerii neindemnizați)",
+             "cupon de pensie – pentru pensionari", "adeverință de elev / student", "adeverință de la primărie – pentru persoanele cu ajutor social",
+             "cardul național de sănătate / cardul european", "Persoane neasigurate:", "buletin / carte de identitate", "certificat de atestare fiscală"]
 
 
 def unit_page(item, kind):
@@ -1349,7 +1355,8 @@ def build():
     search_page(); not_found()
     # Old addresses keep working
     for old, new in ([("specialitati-medicale/", "spital/"), ("internare-si-externare/", "tipuri-de-prezentare/"), ("echipa-de-management/", "conducere/"),
-                     ("service/psihologie/", "ambulatoriu/psihologie/"), ("service/stomatologie/", "ambulatoriu/stomatologie/"), ("service/orl/", "ambulatoriu/orl/")]
+                     ("ambulatoriu/psihologie/", "service/psihologie/"), ("service/stomatologie/", "ambulatoriu/stomatologie/"), ("service/orl/", "ambulatoriu/orl/")]
+                     + [(f"ambulatoriu/{slug}/", "ambulatoriu/") for slug in REMOVED_CABINETS]
                      + [(f"team/{slug}/", "team/") for slug in REMOVED_DOCTORS]):
         redirect(old, new)
 
