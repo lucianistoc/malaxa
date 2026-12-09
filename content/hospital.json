@@ -98,10 +98,11 @@
   "docs_out": [
    "Bilet de externare",
    "Scrisoare medicală",
-   "Rețetă medicală, după caz",
-   "Concediu medical, dacă este cazul",
+   "Prescripție medicală, după caz",
+   "Certificat de concediu medical pentru incapacitate temporară de muncă, dacă este cazul",
    "Recomandări privind tratamentul și conduita ulterioară",
-   "Decontul cheltuielilor de spitalizare"
+   "Decontul cheltuielilor de spitalizare",
+   "Referate medicale, recomandări medicale, certificate medicale, după caz"
   ],
   "luggage": [
    "– pijama și halat",
@@ -333,9 +334,10 @@
   "docs_out": [
    "Biletul de externare",
    "Scrisoarea medicală pentru medicul de familie",
-   "Rețeta pentru tratament, în funcție de diagnostic",
-   "Concediul medical, dacă este cazul",
-   "Decontul cheltuielilor de spitalizare"
+   "Prescripția medicală pentru tratament, în funcție de diagnostic",
+   "Certificatul de concediu medical pentru incapacitate temporară de muncă, dacă este cazul",
+   "Decontul cheltuielilor de spitalizare",
+   "Referate medicale, recomandări medicale, certificate medicale, după caz"
   ],
   "luggage": [
    "– pijama / cămașă de noapte",
@@ -489,12 +491,13 @@
    "Talonul de pensie, pentru pensionari; adeverința de salariat, cu mențiunea zilelor de concediu medical din ultimele 12 luni, pentru eliberarea certificatului de concediu medical"
   ],
   "docs_in_note": [
-   "N.B. Documente medicale anterioare utile, de la internări sau consultații anterioare de alergologie sau de orice altă specialitate: bilete de externare, copii ale rezultatelor analizelor și investigațiilor, rețete, scrisori medicale, fișe de prezentare la UPU, fișe de anestezie sau orice alt document medical relevant, preferabil în ordine invers cronologică, de la cele mai recente la cele mai vechi."
+   "N.B. Documente medicale anterioare utile, de la internări sau consultații anterioare de alergologie sau de orice altă specialitate: bilete de externare, copii ale rezultatelor analizelor și investigațiilor, prescripții medicale, scrisori medicale, fișe de prezentare la UPU, fișe de anestezie sau orice alt document medical relevant, preferabil în ordine invers cronologică, de la cele mai recente la cele mai vechi."
   ],
   "docs_out": [
    "Scrisoare medicală și bilet de ieșire din spital (bilet de externare), cu evaluarea stării de sănătate la externare, diagnosticul, investigațiile efectuate (inclusiv rezultatele testelor alergologice) și indicațiile de tratament și supraveghere: măsuri profilactice, farmacoterapie (cu recomandări pentru dispozitive medicale, după caz) și imunoterapie, după caz; decontul serviciilor medicale",
    "Prescripție medicală pentru tratamentul recomandat, după caz",
-   "Certificat de concediu medical, după caz, sau adeverință medicală pentru unitatea de învățământ, la cerere"
+   "Certificat de concediu medical pentru incapacitate temporară de muncă, după caz, sau adeverință medicală pentru unitatea de învățământ, la cerere",
+   "Referate medicale, recomandări medicale, certificate medicale, după caz"
   ],
   "luggage": [
    "Se recomandă ca pacientul să aibă asupra sa:",
@@ -662,8 +665,9 @@
    "Bilet de externare",
    "Scrisoare medicală",
    "Decontul cheltuielilor de spitalizare",
-   "Certificat de concediu medical, unde este cazul",
-   "Rețetă electronică (compensată, unde este cazul)"
+   "Certificat de concediu medical pentru incapacitate temporară de muncă, unde este cazul",
+   "Prescripție medicală electronică (compensată, unde este cazul)",
+   "Referate medicale, recomandări medicale, certificate medicale, după caz"
   ],
   "luggage": [
    "Spitalul asigură cămașa pentru mamă și tot ce are nevoie nou-născutul pe durata internării. Nu este necesar să cumpărați niciun medicament sau material sanitar pe durata internării.",
@@ -869,7 +873,8 @@
    "Bilet de externare",
    "Scrisoare medicală",
    "Decontul cheltuielilor de spitalizare",
-   "Carnetul de vaccinări"
+   "Carnetul de vaccinări",
+   "Referate medicale, recomandări medicale, certificate medicale, după caz"
   ],
   "luggage": [
    "Spitalul asigură tot ce are nevoie nou-născutul pe durata internării. Nu este necesar să cumpărați niciun medicament sau material sanitar.",
@@ -1304,5 +1309,69 @@
     ]
    }
   ]
+ },
+ {
+  "slug": "psihologie",
+  "name": "Cabinetul de Psihologie",
+  "icon": "mind",
+  "summary": "Evaluare psihologică clinică, consiliere și psihoterapie, ca specialitate conexă a structurilor clinice ale spitalului.",
+  "sections": [
+   {
+    "title": "Servicii cabinet psihologie clinică",
+    "items": [
+     "evaluare psihologică clinică, prin observație, metoda interviului și instrumente psihologice",
+     "consiliere psihologică",
+     "psihoterapie",
+     "investigarea și psihodiagnosticul tulburărilor psihice și al altor afecțiuni în a căror etiopatogeneză intervin mecanisme psihologice"
+    ]
+   },
+   {
+    "title": "Solicită cu încredere ajutorul psihologului atunci când:",
+    "items": [
+     "ai perioade de anxietate, teamă, tristețe sau depresie",
+     "suferi un atac de panică",
+     "ai accese de furie, stări de suferință, de neîmplinire, de neîncredere, de lipsă de comunicare, de retragere socială, de autoizolare, de lipsă a speranței",
+     "ai stări de emotivitate și de timiditate",
+     "ai fobii și temeri existențiale",
+     "ai tulburări psihosomatice",
+     "ai pierdut pe cineva drag",
+     "ți-ai pierdut locul de muncă",
+     "ești suprasolicitat și traversezi o perioadă stresantă",
+     "ai insomnii",
+     "traversezi o perioadă de stres posttraumatic",
+     "ești în dezacord cu tine și cu cei din jurul tău și nu găsești soluția la ceea ce te frământă"
+    ]
+   },
+   {
+    "title": "",
+    "text": [
+     "Toate acestea le poți TRECE, dacă VREI! Psihologul te poate asculta, te poate înțelege și te poate ajuta!",
+     "„Cunoaște-te pe tine însuți!” (Socrate)"
+    ]
+   },
+   {
+    "title": "Cum se desfășoară consultul",
+    "items": [
+     "adresarea către consult se face doar cu scrisoare medicală eliberată de unul dintre medicii specialiști ORL, cardiologie, diabet și boli de nutriție sau recuperare, medicină fizică și balneologie din ambulatoriul spitalului",
+     "pacienții sunt evaluați și, în funcție de rezultat, beneficiază de consiliere psihologică"
+    ]
+   }
+  ],
+  "hours": [
+   "Luni – Vineri: 15:00 – 22:00"
+  ],
+  "phone": [
+   "Telefon: 021 255 54 05"
+  ],
+  "intro": [
+   "Psihologia nu funcționează ca specialitate de ambulatoriu, ci ca specialitate conexă a structurilor clinice ale spitalului: cabinetul se adresează pacienților internați în secțiile spitalului și pacienților trimiși de medicii specialiști din ambulatoriu."
+  ],
+  "location": "Parter, corpul C, cabinetul 5",
+  "booking": [
+   "– fizic, la cabinetul de psihologie: se adresează atât pacienții tuturor secțiilor spitalului, cât și pacienții din ambulatoriu (specialitățile ORL, Diabet și nutriție, Recuperare, medicină fizică și balneologie)",
+   "– online, pe site: luni – miercuri, 14:30 – 17:00",
+   "– telefonic: 021 255 54 05, în intervalul 15:00 – 15:30"
+  ],
+  "category": "other"
  }
 ]

@@ -66,7 +66,7 @@
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": "alergologie",
+  "cabinet": null,
   "section": "alergologie"
  },
  {
@@ -76,7 +76,7 @@
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": "alergologie",
+  "cabinet": null,
   "section": "alergologie"
  },
  {
@@ -566,8 +566,8 @@
   "role": "",
   "photo": "",
   "bio": "",
-  "cabinet": "psihologie",
-  "section": null
+  "cabinet": null,
+  "section": "psihologie"
  },
  {
   "slug": "meila-ana-magdalena",
