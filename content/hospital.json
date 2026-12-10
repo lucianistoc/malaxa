@@ -846,7 +846,7 @@
   ],
   "location": "Etajul 1 (terapie intensivă); etajul 2, blocul operator (supraveghere postanestezică)",
   "hours": [
-   "Program de vizită: luni – duminică, 15:00 – 16:00 și 19:00 – 20:00"
+   "Program de vizită: luni – duminică, 10:00 – 12:00 și 15:00 – 19:00"
   ],
   "docs_in": []
  },
@@ -1544,17 +1544,13 @@
   "hours": [
    "Luni – Vineri: 15:00 – 22:00"
   ],
-  "phone": [
-   "Telefon: 021 255 54 05"
-  ],
+  "phone": [],
   "intro": [
    "Psihologia nu funcționează ca specialitate de ambulatoriu, ci ca specialitate conexă a structurilor clinice ale spitalului: cabinetul se adresează pacienților internați în secțiile spitalului și pacienților trimiși de medicii specialiști din ambulatoriu."
   ],
-  "location": "Parter, corpul C, cabinetul 5",
+  "location": "Parter, corpul C, cabinetul 5 – după-amiaza (dimineața, în același cabinet, consultă Cabinetul de Medicină internă)",
   "booking": [
-   "– fizic, la cabinetul de psihologie: se adresează atât pacienții tuturor secțiilor spitalului, cât și pacienții din ambulatoriu (specialitățile ORL, Diabet și nutriție, Recuperare, medicină fizică și balneologie)",
-   "– online, pe site: luni – miercuri, 14:30 – 17:00",
-   "– telefonic: 021 255 54 05, în intervalul 15:00 – 15:30"
+   "Cabinetul de psihologie activează doar ca serviciu conex al structurilor clinice ale spitalului, deci nu are programări. Pacienții sunt îndrumați de medicii secțiilor și ai ambulatoriului."
   ],
   "category": "other"
  }
