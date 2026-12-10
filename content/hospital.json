@@ -1408,12 +1408,18 @@
  },
  {
   "slug": "farmacie",
-  "name": "Farmacia spitalului",
+  "name": "Farmacia cu circuit închis",
   "category": "paraclinic",
   "icon": "pill",
-  "summary": "Asigură medicamentele și materialele sanitare pentru pacienții internați.",
+  "summary": "Aprovizionarea continuă și sigură a secțiilor cu medicamente, soluții perfuzabile și materiale sanitare; verificarea dozelor și a interacțiunilor.",
   "intro": [
-   "Farmacia spitalului asigură aprovizionarea secțiilor și compartimentelor cu medicamentele și materialele sanitare necesare tratamentului pacienților internați. Datele privind consumul de medicamente sunt publicate în secțiunea de interes public."
+   "Atunci când ne gândim la un spital, primele imagini care ne vin în minte sunt saloanele pline, sălile de operație luminate puternic sau medicii și asistenții care aleargă pe holuri pentru a salva vieți. Există însă un loc mai puțin vizibil pentru pacienți, dar absolut esențial pentru funcționarea întregului sistem medical: farmacia de spital, adevărata inimă logistică și terapeutică a oricărei unități sanitare.",
+   "Farmacia cu circuit închis a Spitalului Clinic „Nicolae Malaxa” reprezintă un punct de sprijin esențial, o responsabilitate uriașă și o atenție distributivă impecabilă pentru actul medical zilnic. O singură secundă de neatenție poate avea consecințe grave, motiv pentru care rigoarea, calmul și profesionalismul sunt reguli de aur. Chiar dacă pacienții ajung cel mai des în contact cu medicii și asistenții din secții, în spatele ușilor farmaciei se desfășoară o muncă discretă, dar vitală, fără de care tratamentele nu ar putea fi administrate la timp.",
+   "Farmacia unui spital clinic are un rol aparte față de o farmacie de cartier. Aici, accentul cade pe o aprovizionare continuă, sigură și riguroasă a secțiilor și compartimentelor – de la Neonatologie, puntea delicată dintre viața intrauterină și lumea exterioară, până la urgențe și terapie intensivă.",
+   "Rolul farmacistului de spital depășește cu mult simpla eliberare a medicamentelor pe baza condicilor venite de pe secții. El este un partener de nădejde al medicului curant: farmaciștii verifică dozele, previn eventualele interacțiuni periculoase dintre medicamente și adaptează schemele de tratament în funcție de nevoile fiecărui pacient internat.",
+   "Farmaciștii colaborează îndeaproape cu echipele medicale, pentru ca fiecare medicament, soluție perfuzabilă sau material sanitar să fie disponibil exact acolo unde este nevoie, cu respectarea normelor stricte de depozitare, valabilitate și trasabilitate.",
+   "Dincolo de rigoarea și precizia cerute de domeniu, atmosfera dintr-o astfel de farmacie este definită de atenție la detalii și responsabilitate. Fiecare condică de medicamente, fiecare verificare de doze sau interacțiuni și fiecare solicitare urgentă venită din secții înseamnă, în fond, grija față de omul aflat pe patul de spital.",
+   "Astfel, farmacia Spitalului Clinic „Nicolae Malaxa” este dovada vie că actul medical este o muncă în echipă, o componentă de bază a funcționării spitalului: un spațiu al ordinii, al cunoașterii farmaceutice și al colaborării, care susține în tăcere drumul pacienților spre însănătoșire."
   ],
   "links": [
    [
@@ -1421,7 +1427,41 @@
     "interes-public/#doc-farmacie"
    ]
   ],
-  "gallery": []
+  "gallery": [],
+  "location": "Corpul C, parter",
+  "hours": [
+   "Luni – Vineri: 07:30 – 15:30"
+  ],
+  "phone": [
+   "Telefon: 021 255 54 05 – interior 3119",
+   "Email: farmacie@spitalmalaxa.ro"
+  ],
+  "staff": [
+   [
+    "Farmacist-șef, farmacist clinician primar",
+    "Ghiulea Alexandra-Cristiana"
+   ],
+   [
+    "Farmacist",
+    "Albu Iuliana"
+   ],
+   [
+    "Asistenți principali de farmacie",
+    "Mitu Zinca, Ghisea Nela-Daniela, Nistea Nina"
+   ]
+  ],
+  "sections": [
+   {
+    "title": "Spații și încăperi",
+    "items": [
+     "Oficina – recepție: pregătirea și eliberarea condicilor de prescripții medicale",
+     "Laborator – receptură: prepararea formulelor magistrale și oficinale",
+     "Depozite: zone dedicate depozitării medicamentelor și dispozitivelor medicale",
+     "Biroul farmacistului-șef: activitatea administrativă",
+     "Anexa sanitară"
+    ]
+   }
+  ]
  },
  {
   "slug": "sterilizare",

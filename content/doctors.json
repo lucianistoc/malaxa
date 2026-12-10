@@ -698,5 +698,15 @@
   "bio": "",
   "cabinet": null,
   "section": "laborator"
+ },
+ {
+  "slug": "camburov-mihaela-loredana",
+  "name": "Dr. Camburov Mihaela Loredana",
+  "grade": "Medic primar medicină de familie, competență în planificare familială",
+  "role": "",
+  "photo": "",
+  "bio": "",
+  "cabinet": "planificare-familiala",
+  "section": null
  }
 ]
