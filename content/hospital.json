@@ -1003,98 +1003,198 @@
   "name": "Laboratorul de Analize Medicale",
   "category": "paraclinic",
   "icon": "flask",
-  "summary": "Laborator acreditat RENAR (ISO 15189) – hematologie, biochimie, imunologie, parazitologie.",
+  "summary": "Laborator acreditat RENAR (SR EN ISO 15189:2023): biochimie, hematologie, imunologie, microbiologie.",
   "intro": [
-   "Analizele medicale au o pondere însemnată în stabilirea diagnosticului; echipa de profesioniști și aparatura laboratorului vă stau la dispoziție cu o gamă extinsă de analize medicale.",
-   "Laboratorul este acreditat RENAR, conform ISO 15189:2013, pentru: hematologie, chimie clinică, imunologie și parazitologie."
+   "Laboratorul funcționează într-un spațiu recent renovat, cu dotări moderne, cu spații separate pentru recoltarea, prelucrarea și analiza probelor biologice.",
+   "Laboratorul este acreditat RENAR (certificat de acreditare nr. LM 1057), conform SR EN ISO 15189:2023, pentru hematologie, chimie clinică, imunologie și parazitologie. Acreditarea a fost reînnoită la 22.01.2026 și este valabilă până la 21.01.2030.",
+   "Laboratorul efectuează analize:",
+   "– pentru pacienții internați în secțiile spitalului – gratuit",
+   "– cu bilet de trimitere de la medicul de familie sau de la medicul specialist",
+   "– la cerere – cu plată"
   ],
   "sections": [
    {
-    "title": "Hematologie",
-    "items": [
-     "Hemoleucogramă completă, cu formulă leucocitară",
-     "Determinarea factorului Rh (D)",
-     "Determinarea grupei sanguine",
-     "Examen citologic – frotiu sanguin",
-     "VSH"
+    "title": "Investigații efectuate",
+    "accordion": [
+     {
+      "q": "Biochimie",
+      "a": [
+       "Acid uric seric",
+       "Amilază serică",
+       "Echilibru acido-bazic (Na, K, Cl, rezervă alcalină)*",
+       "Ionogramă",
+       "Bilirubină directă",
+       "Bilirubină indirectă",
+       "Bilirubină totală",
+       "Calciu ionic seric",
+       "Calciu total seric",
+       "CK – creatinkinază totală*",
+       "CK-MB*",
+       "Clor seric*",
+       "Colesterol seric",
+       "HDL-colesterol",
+       "LDL-colesterol",
+       "VLDL-colesterol*",
+       "Creatinină serică",
+       "Electroforeza proteinelor serice",
+       "Fier (sideremie)",
+       "Fosfatază alcalină",
+       "Gama-glutamiltranspeptidază (GGT)",
+       "Glucoză serică (glicemie)",
+       "Hemoglobină glicozilată",
+       "Test de toleranță la glucoză",
+       "Lactatdehidrogenază (LDH)",
+       "Lipide totale*",
+       "Magneziu seric",
+       "Microalbuminurie*",
+       "Potasiu seric*",
+       "Sodiu seric*",
+       "Proteine serice totale",
+       "Aspartataminotransferază (TGO/AST)",
+       "Alaninaminotransferază (TGP/ALT)",
+       "Trigliceride serice",
+       "Uree serică",
+       "Troponină (test rapid)*",
+       "D-dimeri*",
+       "Procalcitonină*",
+       "Lipază*",
+       "25-hidroxi-vitamina D*",
+       "Antistreptolizină O (ASLO)",
+       "Proteina C reactivă (CRP)",
+       "Factor reumatoid (FR)",
+       "Examen complet de urină (sumar + sediment)"
+      ]
+     },
+     {
+      "q": "Hematologie",
+      "a": [
+       "Hemoleucogramă completă",
+       "Examen citologic – frotiu sanguin",
+       "VSH",
+       "Timp de protrombină (timp Quick, activitate de protrombină, INR)",
+       "APTT",
+       "Fibrinogen",
+       "Determinarea grupei sanguine AB0",
+       "Determinarea factorului Rh"
+      ]
+     },
+     {
+      "q": "Imunologie",
+      "a": [
+       "IgG",
+       "IgM",
+       "IgA",
+       "IgE",
+       "Antistreptolizină O (ASLO)",
+       "Proteina C reactivă (CRP)",
+       "Factor reumatoid (FR)",
+       "Complement C3",
+       "Complement C4",
+       "Complement C1*",
+       "Crioglobuline*",
+       "Anticorpi anti-ADNdc (LES)*",
+       "VDRL sau RPR",
+       "Confirmare TPHA",
+       "Alfafetoproteină (AFP) (test rapid)*",
+       "Antigen carcinoembrionar (CEA) (test rapid)*",
+       "Antigen specific prostatic (PSA)*",
+       "Free PSA*",
+       "Antigen HBs",
+       "Anticorpi anti-HCV",
+       "Anticorpi anti-HIV (1+2)",
+       "Anticorpi anti-Helicobacter pylori*",
+       "Anticorpi anti-TPO*",
+       "TSH*",
+       "FT4*",
+       "Estradiol*",
+       "Progesteron*",
+       "Prolactină*",
+       "FSH*",
+       "LH*",
+       "NT-proBNP*",
+       "Cortizol*",
+       "Parathormon*",
+       "Acid folic*",
+       "Vitamina B12*",
+       "Test multiplex IgE specifice serice (multialergene și componente moleculare), de tip Allergy Explorer (ALEX)*",
+       "IgE specifice – alergene inhalatorii (line blot)*",
+       "IgE specifice – alergene alimentare (line blot)*",
+       "Autoanticorpi în bolile autoimune – profil ANA3 (line blot)*"
+      ]
+     },
+     {
+      "q": "Microbiologie și parazitologie",
+      "a": [
+       "Examen bacteriologic – exsudat faringian: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen fungic – exsudat faringian: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen bacteriologic – exsudat nazal: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen fungic – exsudat nazal: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen bacteriologic – spută: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen fungic – spută: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen bacteriologic – secreție otică: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen fungic – secreție otică: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen bacteriologic – secreție conjunctivală: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen fungic – secreție conjunctivală: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen bacteriologic – secreție purulentă: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen fungic – secreție purulentă: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen bacteriologic – lichid de puncție: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen fungic – lichid de puncție: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen bacteriologic – secreție vaginală: examen microscopic nativ și colorat, cultură și identificare*",
+       "Examen fungic – secreție vaginală: examen microscopic nativ și colorat, cultură și identificare*",
+       "Urocultură*",
+       "Antibiogramă*",
+       "Antifungigramă*",
+       "Examen coproparazitologic",
+       "Clostridioides difficile GDH, toxina A/B*",
+       "Coprocultură*",
+       "Antigen Helicobacter pylori*"
+      ]
+     }
     ]
    },
    {
-    "title": "Coagulare",
-    "items": [
-     "Fibrinogen",
-     "Timp de protrombină",
-     "INR",
-     "APTT"
-    ]
-   },
-   {
-    "title": "Biochimie",
-    "items": [
-     "Acid uric",
-     "Amilază",
-     "Albumină urinară",
-     "Bilirubină directă",
-     "Bilirubină totală",
-     "Calciu seric total",
-     "Calciu seric ionic",
-     "CK-MB",
-     "CK",
-     "Colesterol total",
-     "HDL-colesterol",
-     "LDL-colesterol",
-     "Creatinină",
-     "Creatinină urinară",
-     "Fier seric (sideremie)",
-     "Fosfatază alcalină",
-     "GGT",
-     "LDH",
-     "Magneziu",
-     "Proteine totale",
-     "Transaminaze (TGO / TGP)",
-     "Uree",
-     "Examen sumar de urină și sediment"
-    ]
-   },
-   {
-    "title": "Imunologie",
-    "items": [
-     "Anticorpi anti-TPO",
-     "TSH",
-     "FT4",
-     "Prolactină",
-     "Progesteron",
-     "FSH",
-     "LH",
-     "PSA",
-     "Free PSA",
-     "PCR cantitativ",
-     "ASLO cantitativ",
-     "Factor reumatoid cantitativ"
+    "title": "",
+    "text": [
+     "Analizele marcate cu * nu sunt acreditate RENAR."
     ]
    }
   ],
   "equipment": [
-   "Analizor de hematologie HMX Beckman Coulter",
-   "Analizor de hematologie Mythic 22",
-   "Analizor de imunologie Immulite 1000",
-   "Analizor de imunologie BN ProSpec",
-   "Analizor HbA1c D-10",
-   "Analizor de electroforeză Hydrasys (Hyrys)",
-   "Analizor EasyStat",
-   "Analizor EasyLyte",
-   "Analizoare de biochimie ILab 600 (2)",
-   "Analizor de coagulare ACL 3000",
-   "Analizor de urină iRICELL"
+   "Biochimie:",
+   "analizor automat de biochimie ILab 600",
+   "analizor automat de biochimie Beckman Coulter DxC 700 AU",
+   "analizor automat pentru hemoglobina glicozilată Bio-Rad D-10",
+   "analizor automat de electroforeză pe membrană de acetat de celuloză MINILITE Plus",
+   "analizoare semiautomate pentru ionogramă EasyLyte Plus și EXIAS",
+   "analizor automat pentru sumar și sediment urinar URIT 1280 / 1600",
+   "centrifugă",
+   "Hematologie:",
+   "analizoare automate de hematologie 5 diff: ADVIA, Mindray BC-5380, Mythic 70",
+   "două analizoare automate de coagulare ACL Elite Plus",
+   "echipament pentru măsurarea VSH",
+   "microscop Leica DM750",
+   "centrifugă",
+   "Laboratorul de Imunologie Clinică al Clinicii universitare de alergologie:",
+   "analizor automat de proteine specifice prin nefelometrie Atellica NEPH 630 (proteine specifice, imunoglobuline, fracțiuni ale complementului)",
+   "sisteme de imunoanaliză colorimetrică multiparametrică în fază solidă, de tip line blot (IgE specifice la aeroalergene și alergene alimentare, autoanticorpi de screening din bolile autoimune)",
+   "analizor automat de imunologie prin metoda ELFA miniVIDAS",
+   "analizor automat de imunologie prin chemiluminiscență IMMULITE 2000 XPi (biomarkeri hormonali și de autoimunitate)",
+   "centrifugă performantă cu răcire, pentru pregătirea serurilor pentru testarea autoreactivității la pacienții cu urticarie cronică sau recurentă",
+   "sisteme rapide de imunodiagnostic pentru biomarkeri infecțioși, de autoimunitate și tumorali",
+   "ALEX³ – sistem MADx de imunoanaliză enzimatică bazat pe nanotehnologie, pentru măsurarea IgE specifice față de 300 de alergeni, în sistem multiplex",
+   "Microbiologie:",
+   "analizoare automate de bacteriologie VITEK, BacT/ALERT 3D și MALDI Biotyper Sirius",
+   "hotă biologică Telstar Bioptima",
+   "microscop Nikon Eclipse Si",
+   "două termostate Memmert"
   ],
   "hours": [
-   "Punct de recoltare: Luni – Vineri, 07:30 – 13:00",
-   "Eliberare analize: Luni – Vineri, 13:30 – 15:00",
-   "Program laborator: Luni – Vineri, 08:00 – 15:00, cu linie de gardă"
+   "Laborator: Luni – Vineri, 08:00 – 15:00",
+   "Punct de recoltare: Luni – Vineri, 07:00 – 14:00",
+   "Eliberarea rezultatelor: Luni – Vineri, 12:00 – 14:00",
+   "Consilierea pacienților: Luni – Vineri, 13:00 – 14:00"
   ],
-  "phone": [
-   "Telefon: 021 255 54 05 – tasta 6 (Laborator analize), urmată de tasta 1 (Punct de recoltare)"
-  ],
+  "phone": [],
   "gallery": [
    "uploads/images/galerie-foto/laborator/1.jpg",
    "uploads/images/galerie-foto/laborator/2.jpg",
@@ -1103,7 +1203,26 @@
    "uploads/images/galerie-foto/laborator/5.jpg"
   ],
   "price_group": "Laborator de analize medicale",
-  "cabinet": "laborator"
+  "cabinet": "laborator",
+  "location": "Laborator: etajul 2, corpul C; punct de recoltare: parter, corpul A",
+  "booking": [
+   "Programări telefonice la punctul de recoltare: 021 255 54 05 – tasta 6, apoi tasta 1."
+  ],
+  "staff": [],
+  "links": [
+   [
+    "Certificat de acreditare RENAR nr. LM 1057",
+    "uploads/docs/acreditari/Certificat acreditare RENAR LM 1057 - 2026.pdf"
+   ],
+   [
+    "Anexa nr. 1 la certificatul de acreditare RENAR",
+    "uploads/docs/acreditari/Anexa 1 la certificatul RENAR LM 1057.pdf"
+   ],
+   [
+    "Acreditări / Certificări",
+    "acreditari/"
+   ]
+  ]
  },
  {
   "slug": "radiologie",

@@ -343,19 +343,32 @@
   "slug": "laborator",
   "name": "Recoltare analize medicale",
   "icon": "flask",
-  "summary": "Punct de recoltare – analize de hematologie, biochimie, imunologie.",
+  "summary": "Punctul de recoltare al laboratorului acreditat RENAR: luni – vineri, 07:00 – 14:00.",
   "intro": [
-   "Analizele se recoltează la punctul de recoltare al Laboratorului de analize medicale, acreditat RENAR conform ISO 15189. Pentru analizele decontate de CASMB este necesar biletul de trimitere; analizele cu plată se efectuează cu programare telefonică."
+   "Analizele se recoltează la punctul de recoltare al Laboratorului de analize medicale. Laboratorul este acreditat RENAR (certificat de acreditare nr. LM 1057), conform SR EN ISO 15189:2023, pentru hematologie, chimie clinică, imunologie și parazitologie. Acreditarea a fost reînnoită la 22.01.2026 și este valabilă până la 21.01.2030.",
+   "Laboratorul efectuează analize:",
+   "– pentru pacienții internați în secțiile spitalului – gratuit",
+   "– cu bilet de trimitere de la medicul de familie sau de la medicul specialist",
+   "– la cerere – cu plată"
   ],
   "hours": [
-   "Recoltare: Luni – Vineri, 07:30 – 13:00",
-   "Eliberare rezultate: Luni – Vineri, 13:30 – 15:00"
+   "Recoltare: Luni – Vineri, 07:00 – 14:00",
+   "Eliberarea rezultatelor: Luni – Vineri, 12:00 – 14:00",
+   "Consilierea pacienților: Luni – Vineri, 13:00 – 14:00"
   ],
-  "phone": [
-   "Telefon: 021 255 54 05 – tasta 6 (Laborator analize), urmată de tasta 1 (Punct de recoltare)"
-  ],
+  "phone": [],
   "structure": "laborator",
-  "price_group": "Laborator de analize medicale"
+  "price_group": "Laborator de analize medicale",
+  "location": "Parter, corpul A",
+  "booking": [
+   "Programări telefonice: 021 255 54 05 – tasta 6, apoi tasta 1."
+  ],
+  "links": [
+   [
+    "Certificat de acreditare RENAR nr. LM 1057",
+    "uploads/docs/acreditari/Certificat acreditare RENAR LM 1057 - 2026.pdf"
+   ]
+  ]
  },
  {
   "slug": "medicina-interna",

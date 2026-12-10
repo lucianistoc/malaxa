@@ -222,7 +222,7 @@
  {
   "slug": "preda-mariana",
   "name": "Dr. Preda Mariana",
-  "grade": "Asistent universitar, biolog principal; șef al Laboratorului de Alergologie și Imunologie Clinică",
+  "grade": "Asistent universitar, doctor, biolog principal",
   "role": "Șef laborator",
   "photo": "",
   "bio": "",
@@ -678,5 +678,25 @@
   "role": "",
   "section": "diabet",
   "cabinet": "diabet"
+ },
+ {
+  "slug": "negru-iuliana",
+  "name": "Dr. Negru Iuliana",
+  "grade": "Medic primar medicină de laborator",
+  "role": "",
+  "photo": "",
+  "bio": "",
+  "cabinet": null,
+  "section": "laborator"
+ },
+ {
+  "slug": "stochita-anisoara",
+  "name": "Biol. Stochiță Anișoara",
+  "grade": "Biolog principal; responsabil cu managementul calității (RMC)",
+  "role": "",
+  "photo": "",
+  "bio": "",
+  "cabinet": null,
+  "section": "laborator"
  }
 ]
