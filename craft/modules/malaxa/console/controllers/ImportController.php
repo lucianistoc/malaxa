@@ -237,7 +237,7 @@ class ImportController extends Controller
             'body' => '<p>Înființat în 1963 ca policlinică a platformei industriale „23 August”, spitalul poartă din 1991 numele industriașului Nicolae Malaxa. Astăzi are 263 de paturi pentru spitalizare continuă și 10 pentru spitalizare de zi, secții clinice universitare, cabinete de specialitate în ambulatoriu și camera de gardă non-stop.</p>',
             'image' => $this->assetIds([$this->cfg['hero_image'] ?? null]),
             'cardItems' => $this->rows([
-                ['Spital acreditat', 'Acreditat ANMCS, certificat ISO 9001, laborator acreditat RENAR (ISO 15189).', 'award', ''],
+                ['Spital acreditat', 'Acreditat ANMCS, certificat ISO 9001, laborator acreditat RENAR (SR EN ISO 15189:2023).', 'award', ''],
                 ['Clinici universitare', 'Secții clinice în colaborare cu UMF „Carol Davila”, cu activitate de cercetare și studii clinice.', 'people', ''],
                 ['Gardă non-stop', 'Linii de gardă 24/24 h pentru obstetrică-ginecologie, neonatologie, diabet, medicină internă, chirurgie generală, ATI și laborator.', 'ambulance', ''],
                 ['Aparatură modernă', 'Computer tomograf multislice, mamograf digital, laparoscopie, facoemulsificare și bază de recuperare completă.', 'cpu', ''],
@@ -291,7 +291,7 @@ class ImportController extends Controller
             ]],
             ['acreditari', 'Acreditări / Certificări', 'page', 'despre-noi', '', '', [
                 $this->bDocs('Acreditări și certificări', array_map(fn($a) => [$a['title'], $a['url']], $L['accreditations'])),
-                $this->bText('', $this->html(['Laboratorul de analize medicale este acreditat RENAR conform ISO 15189:2013 pentru hematologie, chimie clinică, imunologie și parazitologie.'])),
+                $this->bText('', $this->html(['Laboratorul de analize medicale este acreditat RENAR (certificat nr. LM 1057) conform SR EN ISO 15189:2023 pentru hematologie, chimie clinică, imunologie și parazitologie.'])),
             ]],
             ['indicatori-de-calitate', 'Indicatori și statistici', 'page', 'despre-noi', '', '', [
                 $this->bTable('Indicatori de activitate', ['Indicator', '2015', '2016'], $L['statistics']),
@@ -315,7 +315,7 @@ class ImportController extends Controller
                 $this->bCards('', [
                     ['Centrul de Diabet, Nutriție și Boli Metabolice', 'Secție clinică cu 45 de paturi, spitalizare de zi și cabinete de ambulatoriu cu program zilnic; derulează Programul Național de Sănătate – Diabet.', 'drop', 'service/diabet/'],
                     ['Clinica universitară de Alergologie și Imunologie', 'Clinică universitară a UMF „Carol Davila”, cu laborator de imunologie clinică și testare alergologică in vivo și in vitro.', 'flask', 'service/alergologie/'],
-                    ['Laboratorul de analize medicale acreditat RENAR', 'Acreditat conform ISO 15189:2013 pentru hematologie, chimie clinică, imunologie și parazitologie.', 'microscope', 'service/laborator/'],
+                    ['Laboratorul de analize medicale acreditat RENAR', 'Acreditat RENAR (certificat nr. LM 1057) conform SR EN ISO 15189:2023 pentru hematologie, chimie clinică, imunologie și parazitologie.', 'microscope', 'service/laborator/'],
                     ['Secția Clinică Obstetrică-Ginecologie', '50 de paturi, 2 săli de naștere, laparoscopie STORZ și nucleu de cercetare cu studii clinice în desfășurare.', 'female', 'service/obstetrica-ginecologie/'],
                 ]),
             ], true],

@@ -442,7 +442,7 @@ def accreditations():
     img = f'<img src="{R}{CFG["accreditation_image"]}" alt="{E(CFG["accreditation_badge"])}" style="max-width:220px;margin:0 auto 30px">' if CFG.get("accreditation_image") else ""
     body = page_hero("Acreditări / Certificări", ABOUT_CRUMB + [("Acreditări / Certificări", None)]) + f"""
 <section class="section tiles-bg"><div class="container">{img}<div class="grid g3">{cards}</div>
-<p class="center mt-40 muted">Laboratorul de analize medicale este acreditat RENAR conform ISO 15189:2013 pentru hematologie, chimie clinică, imunologie și parazitologie.</p></div></section>"""
+<p class="center mt-40 muted">Laboratorul de analize medicale este acreditat RENAR (certificat nr. LM 1057) conform SR EN ISO 15189:2023 pentru hematologie, chimie clinică, imunologie și parazitologie.</p></div></section>"""
     layout("acreditari/", "Acreditări / Certificări", body, current="despre-noi/")
 
 
@@ -995,7 +995,7 @@ def home():
   <div class="container">
     <div class="section-head"><span class="eyebrow">De ce să ne alegi?</span><h2>Pentru că în centrul a tot ceea ce facem ești tu, pacientul nostru.</h2></div>
     <div class="grid g2">
-      <div class="feature"><div class="card-icon">{icon('award')}</div><div><h3>Spital acreditat</h3><p>Acreditat ANMCS, certificat ISO 9001, laborator acreditat RENAR (ISO 15189).</p></div></div>
+      <div class="feature"><div class="card-icon">{icon('award')}</div><div><h3>Spital acreditat</h3><p>Acreditat ANMCS, certificat ISO 9001, laborator acreditat RENAR (SR EN ISO 15189:2023).</p></div></div>
       <div class="feature"><div class="card-icon">{icon('people')}</div><div><h3>Clinici universitare</h3><p>Secții clinice în colaborare cu UMF „Carol Davila”, cu activitate de cercetare și studii clinice.</p></div></div>
       <div class="feature"><div class="card-icon">{icon('ambulance')}</div><div><h3>Gardă non-stop</h3><p>Linii de gardă 24/24 h pentru obstetrică-ginecologie, neonatologie, diabet, medicină internă, chirurgie generală, ATI și laborator.</p></div></div>
       <div class="feature"><div class="card-icon">{icon('cpu')}</div><div><h3>Aparatură modernă</h3><p>Computer tomograf multislice, mamograf digital, laparoscopie, facoemulsificare și bază de recuperare completă.</p></div></div>
@@ -1089,7 +1089,7 @@ def management():
 def centers():
     cs = [("Centrul de Diabet, Nutriție și Boli Metabolice", "Secție clinică cu 45 de paturi, spitalizare de zi și cabinete de ambulatoriu cu program zilnic; derulează Programul Național de Sănătate – Diabet.", "service/diabet/", "drop"),
           ("Clinica universitară de Alergologie și Imunologie", "Clinică universitară a UMF „Carol Davila”, cu laborator de imunologie clinică și testare alergologică in vivo și in vitro.", "service/alergologie/", "flask"),
-          ("Laboratorul de analize medicale acreditat RENAR", "Acreditat conform ISO 15189:2013 pentru hematologie, chimie clinică, imunologie și parazitologie.", "service/laborator/", "microscope"),
+          ("Laboratorul de analize medicale acreditat RENAR", "Acreditat RENAR (certificat nr. LM 1057) conform SR EN ISO 15189:2023 pentru hematologie, chimie clinică, imunologie și parazitologie.", "service/laborator/", "microscope"),
           ("Secția Clinică Obstetrică-Ginecologie", "50 de paturi, 2 săli de naștere, laparoscopie STORZ și nucleu de cercetare cu studii clinice în desfășurare.", "service/obstetrica-ginecologie/", "female")]
     items = "".join(f'<a class="card" href="{R}{u}"><div class="card-icon">{icon(i)}</div><h3>{E(t)}</h3><p>{E(d)}</p><span class="read-more">Detalii →</span></a>' for t, d, u, i in cs)
     body = page_hero("Centre de excelență", [("Spital", "spital/"), ("Centre de excelență", None)]) + f'<section class="section"><div class="container"><div class="grid g2">{items}</div></div></section>'
