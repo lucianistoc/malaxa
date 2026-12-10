@@ -874,13 +874,33 @@
   "slug": "planificare-familiala",
   "name": "Cabinet Planificare Familială",
   "icon": "hands",
-  "summary": "Consiliere și metode de planificare familială.",
-  "pending": true,
+  "summary": "Consiliere și metode pentru sănătatea reproducerii și contracepție; servicii gratuite, fără bilet de trimitere.",
   "intro": [
-   "Informațiile despre program și medici pentru acest cabinet sunt în curs de actualizare. Pentru programări, sunați la centrala spitalului."
+   "Cabinetul de Planificare Familială al Spitalului Clinic „Nicolae Malaxa” este situat la parter, la intrarea secundară, fiind ușor accesibil tuturor categoriilor de pacienți. Activitatea se desfășoară în strânsă colaborare cu medicii Secției de Obstetrică-Ginecologie și, atunci când este cazul, cu psihologul spitalului.",
+   "Cabinetul oferă servicii gratuite, fără bilet de trimitere, tuturor pacienților, asigurați sau neasigurați (biletul de trimitere este necesar doar pentru consultațiile din Secția de Obstetrică-Ginecologie).",
+   "Asigurăm o abordare confidențială și personalizată, sprijinind pacienții în luarea unor decizii informate și responsabile privind viața reproductivă. Planificarea familială este un drept fundamental al fiecărei persoane și joacă un rol crucial în sănătatea sexuală, reproductivă și chiar generală a populației."
   ],
-  "phone": [
-   "Telefon: 021 255 54 05"
+  "phone": [],
+  "location": "Parter, intrarea secundară",
+  "booking": [
+   "Programări online, pe site-ul spitalului: luni – vineri, 09:00 – 14:00."
+  ],
+  "sections": [
+   {
+    "title": "Servicii medicale oferite",
+    "items": [
+     "consiliere, investigații și metode pentru sănătatea reproducerii",
+     "contracepție",
+     "pregătirea pentru o sarcină și planificarea optimă a conceperii unui copil, atunci când cuplul este pregătit",
+     "consiliere privind sarcinile nedorite și consiliere post-abortum",
+     "informații despre bolile cu transmitere sexuală (BTS): metode de prevenție, investigații și tratament",
+     "informații despre vaccinarea HPV",
+     "evaluarea nevoilor și preferințelor individuale ale pacientului sau ale cuplului"
+    ]
+   }
+  ],
+  "docs_need": [
+   "Nu este necesar bilet de trimitere: serviciile cabinetului sunt gratuite pentru toți pacienții, asigurați sau neasigurați"
   ]
  },
  {
