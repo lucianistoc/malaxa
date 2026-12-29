@@ -114,7 +114,7 @@
    "– fizic, la cabinetul de cardiologie (o parte însemnată dintre pacienți sunt comuni cu serviciul de Diabet și boli de nutriție, pentru un tratament complex, într-un centru integrat)",
    "– online, pe site: joi, 08:00 – 10:00",
    "– telefonic: 021 255 54 05, tasta 3/8, în intervalul 14:00 – 14:30",
-   "Având în vedere numărul mare de pacienți și ocuparea rapidă a programului, în acest cabinet nu se efectuează consultații sau investigații cu plată. În cadrul programului se efectuează și consulturile interclinice din spital, în funcție de urgența cardiologică a fiecărui caz."
+   "În cadrul programului se efectuează și consulturile interclinice din spital, în funcție de urgența cardiologică a fiecărui caz."
   ],
   "staff": [
    [
@@ -171,6 +171,17 @@
    "Scrisoare medicală către medicul de familie, pentru continuarea prescripției medicale compensate, cu perioada de valabilitate, data următoarei evaluări și consulturile conexe necesare (de exemplu, endocrinologic, diabetologic)",
    "Prescripții medicale compensate, după caz",
    "Certificat de concediu medical pentru incapacitate temporară de muncă, după caz"
+  ],
+  "price_group": "Cardiologie",
+  "casmb": [
+   "Toate consultațiile și investigațiile efectuate în cabinet sunt decontate de Casa de Asigurări de Sănătate a Municipiului București (CASMB), pe baza biletului de trimitere și a programării prealabile."
+  ],
+  "paid_note": "În absența biletului de trimitere (dacă pacientul nu se încadrează în excepțiile legale), în lipsa calității de asigurat sau la solicitarea serviciilor la cerere, fără programare (în limita locurilor disponibile), consultațiile și investigațiile se efectuează contra cost, conform listei de tarife aprobate de spital.",
+  "docs_need": [
+   "Bilet de trimitere de la medicul de familie, de la un medic specialist aflat în contract cu CASMB sau bilet de trimitere post-externare dintr-un centru terțiar de cardiologie / chirurgie cardiovasculară",
+   "Cardul național de sănătate (sau adeverința de înlocuire a cardului, eliberată de casa de asigurări)",
+   "Dovada calității de asigurat, după caz",
+   "Act de identitate (CI / BI / pașaport), în original și copie"
   ]
  },
  {
@@ -379,47 +390,33 @@
    {
     "title": "",
     "text": [
-     "În funcție de indicația medicului, pacienții pot beneficia de investigații paraclinice efectuate în spital, precum EKG, radiologie, tomografie computerizată (CT) și analize medicale."
+     "În funcție de indicația medicului internist, pacienții beneficiază de circuitul integrat al spitalului pentru investigațiile necesare stabilirii diagnosticului: analize de laborator, electrocardiografie (EKG), ecografie generală, radiologie convențională și tomografie computerizată (CT)."
     ]
    },
    {
     "title": "Afecțiuni tratate",
     "text": [
-     "Pacienții se pot adresa cabinetului pentru evaluarea și monitorizarea următoarelor afecțiuni și simptome:"
+     "Pacienții se pot adresa cabinetului pentru diagnostic, evaluare periodică și ajustarea tratamentului în următoarele patologii:"
     ],
     "items": [
-     "hipertensiune arterială",
-     "insuficiență cardiacă",
-     "boli pulmonare cronice",
-     "tulburări digestive și gastrite",
-     "steatoză hepatică",
-     "boli metabolice",
-     "anemie",
-     "alte afecțiuni cronice care necesită evaluare medicală sau ajustarea tratamentului"
+     "afecțiuni cardiovasculare: hipertensiune arterială, insuficiență cardiacă, cardiopatie ischemică",
+     "afecțiuni respiratorii: boli pulmonare cronice, infecții respiratorii",
+     "afecțiuni digestive și hepato-biliare: tulburări digestive, gastrite, boală de reflux gastroesofagian, steatoză hepatică",
+     "afecțiuni metabolice și hematologice: dislipidemii, diabet și alte boli metabolice, anemii",
+     "patologii cronice asociate: evaluarea complexă a pacienților cu multiple afecțiuni cronice, care necesită corelarea schemelor de tratament"
     ]
    },
    {
     "title": "Servicii medicale oferite",
     "items": [
-     "consultații pentru afecțiuni acute și cronice",
-     "evaluarea situațiilor de urgență medicală prin consultație, anamneză, examen clinic și tratament, în limita competenței și a dotării cabinetului",
-     "anamneză și examen clinic",
-     "recomandarea și interpretarea analizelor și explorărilor paraclinice, pentru stabilirea diagnosticului",
-     "prescrierea tratamentului igieno-dietetic și medicamentos",
-     "stabilirea conduitei terapeutice și profilactice",
-     "urmărirea evoluției pacienților aflați sub tratament și dispensarizarea acestora",
-     "recomandări pentru îngrijiri medicale la domiciliu, după caz",
-     "recomandări pentru dispozitive medicale, după caz",
-     "eliberarea biletelor de internare",
-     "eliberarea biletelor de trimitere către alte specialități",
-     "eliberarea biletelor de trimitere pentru investigații paraclinice, după caz",
-     "eliberarea certificatelor de concediu medical, în condițiile legii"
-    ]
-   },
-   {
-    "title": "",
-    "text": [
-     "Pentru stabilirea diagnosticului și evaluarea completă, medicul poate recomanda internarea în spital, unde pacienții pot beneficia de investigații și evaluare medicală completă, precum și de inițierea sau ajustarea tratamentului."
+     "anamneză detaliată și examen clinic obiectiv complet",
+     "evaluarea situațiilor de urgență medicală prin consultație, examen clinic și stabilizare inițială, în limita competenței și a dotării cabinetului",
+     "recomandarea și interpretarea analizelor de laborator și a explorărilor paraclinice (imagistice, funcționale), pentru stabilirea diagnosticului de certitudine",
+     "stabilirea conduitei terapeutice și profilactice: tratament medicamentos și regim igieno-dietetic",
+     "urmărirea evoluției clinice a pacienților aflați sub tratament și dispensarizarea bolnavilor cronici",
+     "evaluarea necesității internării: când sunt necesare investigații complexe sau supraveghere medicală continuă, medicul recomandă internarea în Secția Clinică Medicală a spitalului",
+     "recomandări pentru îngrijiri medicale la domiciliu sau pentru dispozitive medicale, după caz",
+     "eliberarea documentelor medicale legale: bilete de trimitere, bilete de internare, prescripții compensate, certificate de concediu medical"
     ]
    }
   ],
@@ -446,22 +443,24 @@
   "structure": "medicina-interna",
   "price_group": "Medicină internă",
   "intro": [
-   "Cabinetul de Medicină Internă face parte din ambulatoriul integrat al Spitalului Clinic „Nicolae Malaxa”. Activitatea medicală este asigurată de 4 medici."
+   "Cabinetul de Medicină Internă din ambulatoriul integrat oferă asistență medicală de specialitate pentru diagnosticarea, tratarea și monitorizarea afecțiunilor acute și cronice ale organelor interne, cu un rol esențial în evaluarea integrată a pacientului cu patologii multiple. Activitatea este asigurată de 4 medici (3 medici primari și 1 medic specialist).",
+   "Cabinetul funcționează exclusiv cu programare și nu asigură linie de gardă. Urgențele medico-chirurgicale majore, care necesită intervenție imediată, trebuie adresate celui mai apropiat spital de urgență cu UPU."
   ],
   "location": "Corpul C, parter, cabinetul 5 – dimineața (după-amiaza, în același cabinet, funcționează Cabinetul de Psihologie)",
   "booking": [
-   "Programări online: prin platforma HIPOCRATE – Programări Online.",
-   "Cabinetul nu are un număr de telefon dedicat programărilor. Programările se fac direct la cabinet sau online, prin platforma de programări a spitalului."
+   "Programări online: prin platforma spitalului HIPOCRATE – Programări Online (programari.axamedis.ro/malaxa).",
+   "Programări la fața locului: direct la cabinet.",
+   "Cabinetul nu are un număr de telefon dedicat programărilor."
   ],
   "equipment": [
    "Tensiometru pentru măsurarea tensiunii arteriale",
-   "Aparatură pentru măsurarea pulsului",
+   "Pulsoximetru, pentru măsurarea pulsului și a saturației de oxigen",
    "Termometru pentru măsurarea temperaturii corporale"
   ],
   "casmb": [
-   "Consultații și servicii medicale acordate conform contractului încheiat cu Casa de Asigurări de Sănătate a Municipiului București (CASMB)."
+   "Consultațiile și serviciile medicale din ambulatoriu se acordă gratuit pacienților asigurați, conform Contractului-cadru încheiat cu Casa de Asigurări de Sănătate a Municipiului București (CASMB), pe baza biletului de trimitere."
   ],
-  "paid_note": "Serviciile medicale cu plată se acordă conform listei de tarife aprobate de spital.",
+  "paid_note": "În absența biletului de trimitere (dacă pacientul nu se încadrează în excepțiile legale), în lipsa calității de asigurat sau la solicitarea serviciilor la cerere, fără programare (în limita locurilor disponibile), consultațiile și investigațiile se efectuează contra cost, conform listei de tarife aprobate de spital.",
   "docs_need": [
    "Bilet de trimitere de la medicul de familie sau de la medicul specialist aflat în contract cu casa de asigurări de sănătate",
    "Cardul național de sănătate",
@@ -786,7 +785,12 @@
   ],
   "structure": "oftalmologie",
   "price_group": "Oftalmologie",
-  "intro": []
+  "intro": [],
+  "location": "Parter, cu intrarea prin ambulatoriu – Oftalmologia este prima pe stânga după intrare (fișierul este pe dreapta)",
+  "booking": [
+   "Programări online: https://programari.axamedis.ro/malaxa/",
+   "Programări telefonice: 021 570 96 72 (număr general pentru programări) sau 021 255 54 05 (centrală / compartiment), în intervalul 12:00 – 15:00."
+  ]
  },
  {
   "slug": "orl",
@@ -876,9 +880,9 @@
   "icon": "hands",
   "summary": "Consiliere și metode pentru sănătatea reproducerii și contracepție; servicii gratuite, fără bilet de trimitere.",
   "intro": [
-   "Cabinetul de Planificare Familială al Spitalului Clinic „Nicolae Malaxa” este situat la parter, la intrarea secundară, fiind ușor accesibil tuturor categoriilor de pacienți. Activitatea se desfășoară în strânsă colaborare cu medicii Secției de Obstetrică-Ginecologie și, atunci când este cazul, cu psihologul spitalului.",
-   "Cabinetul oferă servicii gratuite, fără bilet de trimitere, tuturor pacienților, asigurați sau neasigurați (biletul de trimitere este necesar doar pentru consultațiile din Secția de Obstetrică-Ginecologie).",
-   "Asigurăm o abordare confidențială și personalizată, sprijinind pacienții în luarea unor decizii informate și responsabile privind viața reproductivă. Planificarea familială este un drept fundamental al fiecărei persoane și joacă un rol crucial în sănătatea sexuală, reproductivă și chiar generală a populației."
+   "Cabinetul de Planificare Familială al Spitalului Clinic „Nicolae Malaxa” este situat la parter (intrarea secundară), ușor accesibil tuturor categoriilor de pacienți. Activitatea este coordonată de Dr. Camburov Mihaela Loredana, medic primar medicină de familie cu competență în planificare familială, în strânsă colaborare cu medicii Secției Clinice de Obstetrică-Ginecologie și cu psihologul spitalului, ori de câte ori situația clinică sau emoțională o impune.",
+   "Cabinetul oferă servicii gratuite, fără bilet de trimitere, tuturor pacienților, asigurați sau neasigurați (biletul de trimitere este necesar doar pentru consultațiile de specialitate din Secția de Obstetrică-Ginecologie).",
+   "Asigurăm o abordare strict confidențială și personalizată, evaluând nevoile și preferințele fiecărui pacient sau cuplu, pentru a-l sprijini în luarea unor decizii informate și responsabile privind viața reproductivă. Planificarea familială este un drept fundamental al fiecărei persoane și are un rol esențial în sănătatea sexuală, reproductivă și generală a populației."
   ],
   "phone": [],
   "location": "Parter, intrarea secundară",
@@ -887,15 +891,55 @@
   ],
   "sections": [
    {
-    "title": "Servicii medicale oferite",
+    "title": "Consiliere și prescriere contraceptivă",
     "items": [
-     "consiliere, investigații și metode pentru sănătatea reproducerii",
-     "contracepție",
-     "pregătirea pentru o sarcină și planificarea optimă a conceperii unui copil, atunci când cuplul este pregătit",
-     "consiliere privind sarcinile nedorite și consiliere post-abortum",
-     "informații despre bolile cu transmitere sexuală (BTS): metode de prevenție, investigații și tratament",
-     "informații despre vaccinarea HPV",
-     "evaluarea nevoilor și preferințelor individuale ale pacientului sau ale cuplului"
+     "evaluare medicală pre-contraceptivă: anamneză detaliată, identificarea factorilor de risc și evaluarea eligibilității pentru diverse metode de contracepție, conform criteriilor medicale ale OMS",
+     "consiliere personalizată privind metodele contraceptive (mecanism de acțiune, eficiență, avantaje, efecte secundare): contraceptive hormonale, metode de lungă durată (dispozitive intrauterine), metode de barieră, metode naturale și contracepție de urgență",
+     "monitorizare și ajustare: dispensarizarea pacientelor care folosesc o metodă contraceptivă, evaluarea toleranței și schimbarea schemei în cazul reacțiilor adverse"
+    ]
+   },
+   {
+    "title": "Consiliere preconcepțională și sănătatea cuplului",
+    "items": [
+     "planificarea responsabilă a sarcinii: consilierea cuplurilor care își doresc un copil pentru alegerea momentului optim al concepției",
+     "bilanț medical preconcepțional: recomandarea analizelor uzuale și specifice înainte de sarcină (hemoleucogramă, grup sanguin și Rh, glicemie, profil TORCH, serologie hepatite B / C, HIV, sifilis), a suplimentării cu acid folic și a ajustării stilului de viață",
+     "evaluarea inițială a infertilității și îndrumarea către investigații de specialitate în Secția de Obstetrică-Ginecologie"
+    ]
+   },
+   {
+    "title": "Consiliere în situații de criză și suport post-abortum",
+    "items": [
+     "consiliere privind sarcinile nedorite: informare obiectivă și empatică asupra opțiunilor, fără judecată și cu respectarea deplină a autonomiei decizionale",
+     "îngrijire și consiliere post-abortum: monitorizarea stării de sănătate după o întrerupere de sarcină (spontană sau la cerere), suport emoțional împreună cu psihologul spitalului și inițierea unei metode contraceptive sigure"
+    ]
+   },
+   {
+    "title": "Prevenția, diagnosticul și managementul bolilor cu transmitere sexuală (BTS)",
+    "items": [
+     "educație și profilaxie: informare despre riscurile, modurile de transmitere și importanța protecției duble (contracepție și protecție împotriva BTS)",
+     "investigații și tratament: recomandarea și interpretarea testelor specifice (examen bacteriologic și micologic din secreții genitale, testare Chlamydia trachomatis, Mycoplasma, Ureaplasma, Trichomonas, serologii), tratament și consiliere privind tratarea concomitentă a partenerului"
+    ]
+   },
+   {
+    "title": "Prevenție oncologică și vaccinare anti-HPV",
+    "items": [
+     "informare și consiliere privind vaccinarea HPV: rolul virusului Papiloma Uman în apariția cancerului de col uterin, schemele de vaccinare și accesul la vaccin, inclusiv eligibilitatea pentru vaccinare gratuită sau compensată",
+     "screening pentru cancerul de col uterin și mamar: îndrumarea către testarea Babeș-Papanicolau și testarea HPV, examenul clinic al sânilor și instruirea pentru autoexaminarea lunară"
+    ]
+   },
+   {
+    "title": "Educație pentru sănătate pentru adolescenți și tineri",
+    "items": [
+     "un spațiu sigur și confidențial, cu răspunsuri avizate medical despre modificările pubertare, igiena intimă, debutul vieții sexuale, prevenirea sarcinilor la vârste fragede și a infecțiilor cu transmitere sexuală"
+    ]
+   },
+   {
+    "title": "Cadru legislativ",
+    "items": [
+     "Legea nr. 95/2006 privind reforma în domeniul sănătății (republicată, cu modificările și completările ulterioare)",
+     "Programul Național de Sănătate a Femeii și Copilului – Subprogramul de sănătate a reproducerii, în care cabinetele de planificare familială sunt structurile de bază pentru prevenția sarcinilor nedorite, educația pentru sănătatea reproducerii și consilierea preconcepțională",
+     "Programul Național de Vaccinare – prevenția infecției cu HPV",
+     "Legea nr. 46/2003 privind drepturile pacientului și Regulamentul GDPR: acces nediscriminatoriu, inclusiv pentru persoanele neasigurate, și confidențialitatea actului medical"
     ]
    }
   ],
