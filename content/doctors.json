@@ -521,8 +521,8 @@
  },
  {
   "slug": "gavanescu-adrian",
-  "name": "Dr. Găvănescu Adrian",
-  "grade": "Medic specialist oftalmolog",
+  "name": "Dr. Găvănescu Adrian Cosmin",
+  "grade": "Medic primar oftalmolog",
   "role": "",
   "photo": "",
   "bio": "",
@@ -571,9 +571,9 @@
  },
  {
   "slug": "socol-zsuzsana",
-  "name": "Dr. Socol Zsuzsana",
+  "name": "Dr. Socol Zsuzsana-Zita",
   "grade": "Medic primar anatomie patologică",
-  "role": "",
+  "role": "Medic coordonator",
   "photo": "",
   "bio": "",
   "cabinet": null,
@@ -581,8 +581,8 @@
  },
  {
   "slug": "sahlean-danut-ion",
-  "name": "Dr. Sahlean Dănuț Ion",
-  "grade": "Medic specialist anatomie patologică",
+  "name": "Dr. Sahlean Dănuț-Ioan",
+  "grade": "Medic primar anatomie patologică",
   "role": "",
   "photo": "",
   "bio": "",

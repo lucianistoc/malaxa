@@ -616,37 +616,53 @@
   "category": "clinic",
   "icon": "eye",
   "summary": "Compartiment cu 5 paturi, bloc operator, chirurgia cataractei și a glaucomului.",
-  "beds": "În cadrul Secției Chirurgie Generală",
+  "beds": "5 paturi, în structura Secției Chirurgie Generală; 3 medici",
   "intro": [
-   "Compartimentul de oftalmologie are două cabinete de consultații, bloc operator și două rezerve pentru pacienți. În ultimii doi ani, laboratorul de oftalmologie-imagistică a înregistrat un progres semnificativ, atât prin amenajarea și modernizarea spațiilor, cu asigurarea circuitelor funcționale, cât și prin dotarea cu aparatură de ultimă generație.",
-   "Compartimentul dispune de 5 paturi și de condiții de cazare la standarde europene; pacienții sunt tratați cu maximă seriozitate și beneficiază de asistență medicală modernă."
+   "Compartimentul de Oftalmologie oferă evaluare diagnostică și tratament pentru afecțiuni oculare, inclusiv intervenții chirurgicale. Activitatea se desfășoară în două cabinete de consultații, un bloc operator și două rezerve pentru pacienți. Compartimentul dispune de cinci paturi, pentru îngrijirea pacienților care necesită spitalizare."
   ],
   "sections": [
    {
+    "title": "Afecțiuni tratate",
+    "items": [
+     "cataractă și alte afecțiuni ale segmentului anterior",
+     "glaucom",
+     "retinopatie diabetică și alte afecțiuni retiniene pentru care este indicată terapia laser sau intravitreană",
+     "patologii vasculare retiniene și glaucom neovascular",
+     "afecțiuni palpebrale: entropion, ectropion, șalazion, ptoză palpebrală"
+    ]
+   },
+   {
     "title": "Servicii medicale oferite",
     "items": [
-     "Consult oftalmologic complet",
-     "Câmp vizual",
-     "Laserterapie pentru retinopatia diabetică și alte afecțiuni retiniene",
-     "Biometrie, ecografie, pahimetrie",
-     "Intervenții chirurgicale",
-     "Intervenții pe polul anterior",
-     "Operații de cataractă prin facoemulsificare, cu implant de cristalin",
-     "Operații de glaucom",
-     "Operații de pleoape: entropion, ectropion, șalazion, ptoză palpebrală, blefarorafii",
-     "Injecții intravitreene pentru retinopatia diabetică, glaucomul neovascular și accidentele vasculare retiniene"
+     "consultații și evaluare oftalmologică completă",
+     "biometrie, ecografie oculară, pahimetrie și examinarea câmpului vizual",
+     "fotocoagulare laser pentru afecțiuni retiniene",
+     "chirurgia cataractei prin facoemulsificare, cu implant de cristalin artificial",
+     "intervenții chirurgicale pentru glaucom și pol anterior",
+     "intervenții palpebrale: entropion, ectropion, șalazion, ptoză palpebrală, blefarorafie",
+     "injecții intravitreene în afecțiuni retiniene selectate"
+    ]
+   },
+   {
+    "title": "Recomandări pentru pacient",
+    "items": [
+     "la externare, pacientul primește recomandările postoperatorii și indicațiile privind controlul ulterior, stabilite de medicul curant",
+     "pentru intervențiile chirurgicale, informațiile privind pregătirea preoperatorie și recuperarea se comunică individual"
     ]
    }
   ],
   "equipment": [
-   "autokeratorefractometru",
-   "tonometru noncontact",
-   "ecograf",
-   "biometru",
-   "câmp vizual",
-   "două biomicroscoape",
-   "aparat de facoemulsificare Infiniti",
-   "microscop operator Zeiss"
+   "Autokeratorefractometru și tonometru noncontact",
+   "Biomicroscoape pentru examinarea segmentului anterior și posterior",
+   "Perimetru pentru examinarea câmpului vizual",
+   "Ecograf ocular, biometru și echipament pentru pahimetrie",
+   "Aparat de facoemulsificare Infiniti și microscop operator Zeiss",
+   "Tomograf în coerență optică (OCT) TOPCON DRI OCT Triton Plus",
+   "Laser oftalmologic Nd:YAG ZEISS VISULAS YAG III",
+   "Tonometru non-contact cu funcție de pahimetrie TOPCON CT-1P",
+   "Biometru optic ocular TOPCON ALADDIN",
+   "Autorefractokeratometru UNICOS URK-900F",
+   "Ecograf oftalmologic KAIXIN"
   ],
   "hours": [
    "Program: Luni – Vineri, 07:00 – 19:00"
@@ -663,7 +679,39 @@
    "uploads/images/galerie-foto/oftalmologie/5.jpg"
   ],
   "price_group": "Oftalmologie",
-  "cabinet": "oftalmologie"
+  "cabinet": "oftalmologie",
+  "location": "Cabinetele de consultații: parter, cu intrarea prin ambulatoriu – Oftalmologia este prima pe stânga după intrare (fișierul este pe dreapta); pacienții așteaptă pe scaunele de pe hol. Sala de chirurgie oftalmologică: etajul 2, în blocul operator.",
+  "booking": [
+   "Programări online: https://programari.axamedis.ro/malaxa/",
+   "Programări telefonice: 021 570 96 72 (număr general pentru programări) sau 021 255 54 05 (centrală / compartiment), în intervalul 12:00 – 15:00."
+  ],
+  "casmb": [
+   "– [[spitalizare de zi, pentru cazurile oftalmologice care îndeplinesc criteriile legale și sunt incluse în serviciile contractate]]",
+   "– [[spitalizare continuă, când diagnosticul și conduita terapeutică impun internarea]]",
+   "– [[intervenții chirurgicale oftalmologice (chirurgia cataractei cu implant de cristalin, intervenții pentru glaucom sau pentru patologia palpebrală), pentru cazurile și procedurile incluse în contractul spitalului]]",
+   "– [[în ambulatoriu: consultații de specialitate, examinare la biomicroscop, gonioscopie, oftalmoscopie, biometrie, perimetrie computerizată, refractometrie, tonometrie, pahimetrie, OCT și proceduri laser, în condițiile pachetului CNAS]]",
+   "Lista procedurilor efectuate în compartiment nu este identică cu lista procedurilor decontate de CASMB. Eventualele opțiuni suplimentare, dispozitive sau materiale se tratează separat, conform reglementărilor aplicabile."
+  ],
+  "docs_in": [
+   "Bilet de internare de la medicul de familie sau bilet de trimitere / scrisoare medicală de la medicul specialist, după situație",
+   "Cardul național de sănătate, unde este aplicabil",
+   "Dovada calității de asigurat, după caz",
+   "Act de identitate (CI / BI / pașaport; pentru minori, certificatul de naștere), în original și copie"
+  ],
+  "docs_in_note": [
+   "Pentru internările programate, pacientul se prezintă la data stabilită. Când nu sunt locuri disponibile, pacientul este înscris într-un registru de programări."
+  ],
+  "docs_out": [
+   "Bilet de externare",
+   "Scrisoare medicală către medicul de familie / medicul curant",
+   "Prescripție medicală și indicații terapeutice, când este cazul",
+   "Certificat de concediu medical, dacă este cazul"
+  ],
+  "luggage": [
+   "Pijama, halat, papuci de interior și produse pentru igiena personală",
+   "Medicamentele folosite pentru bolile cronice, pentru a fi declarate echipei medicale",
+   "Actele medicale relevante și lista tratamentelor curente"
+  ]
  },
  {
   "slug": "obstetrica-ginecologie",
@@ -1385,10 +1433,13 @@
   "icon": "microscope",
   "summary": "Diagnostic histopatologic pentru piesele operatorii și biopsiile din spital.",
   "intro": [
-   "Serviciul de anatomie patologică pune diagnosticul histopatologic pentru piesele operatorii rezultate din secția de chirurgie și oftalmologie, cât și pentru chiuretajele biopsice rezultate din secția de obstetrică-ginecologie."
+   "Serviciul de Anatomie Patologică este coordonat de Dr. Zsuzsana-Zita Socol, medic primar, și are trei compartimente: histopatologie, citologie și prosectură.",
+   "Cazuistica este diversă și cuprinde domeniile patologiei umane care necesită diagnostic histopatologic pentru tratament: patologie ginecologică, patologia glandei mamare, patologie digestivă, dermatopatologie, dermato-oncopatologie, citologie din lichide biologice (peritoneal, pleural, ascită), citologie cervico-vaginală și examinări necroptice."
   ],
   "hours": [
-   "Luni – Vineri: 08:00 – 14:00"
+   "Luni – Vineri: 08:00 – 14:00",
+   "Sâmbătă, duminică și sărbători legale: închis",
+   "Eliberarea blocurilor de parafină pentru testări imunohistochimice suplimentare și/sau pentru a doua opinie: 09:00 – 12:00"
   ],
   "phone": [
    "Telefon: 021 255 54 05 – tasta 5 (Secții spital), urmată de tasta 8 (Anatomie patologică)"
@@ -1404,7 +1455,43 @@
     ]
    }
   ],
-  "gallery": []
+  "gallery": [],
+  "location": "Parter, corpul A",
+  "equipment": [
+   "Procesator de țesuturi automat cu vacuum AMOS AVTP2500",
+   "Sistem automat de colorare a secțiunilor Leica ST5020",
+   "Stație de includere în parafină AMOS TEC-2800",
+   "Microtom semi-automat rotativ AMOS AEM 460",
+   "Microtom manual rotativ Micro Tec",
+   "Banc de lucru cu hotă de laborator cu flux laminar pentru histologie Zenon Diagnostic",
+   "Hotă de laborator cu flux laminar Zenon Diagnostic",
+   "Microscop optic binocular Leica DM750",
+   "Microscop optic binocular Nikon Eclipse Ci",
+   "Microscop biologic",
+   "Baie de apă cu placă electrică",
+   "Centrifugă",
+   "Pompă de îmbălsămare Lavabis GZ006210",
+   "Cameră frigorifică verticală pentru cadavre"
+  ],
+  "casmb": [
+   "Examen citologic cervico-vaginal Babeș-Papanicolau"
+  ],
+  "paid_note": "Plata se face la casieria spitalului.",
+  "docs_out_title": "Eliberarea rezultatelor",
+  "docs_out": [
+   "Buletinele histopatologice și citologice se eliberează doar pacientului, pe baza unui act de identitate, sau unei persoane delegate de acesta printr-o cerere completată în prealabil",
+   "Raportul de necropsie se eliberează după completarea și depunerea unei cereri la registratura spitalului"
+  ],
+  "staff": [
+   [
+    "Asistenți principali de laborator",
+    "As. Stanciu Gabriel-Olimpiu, As. Rotariu Cristinela-Lavinia"
+   ],
+   [
+    "Asistent principal de laborator cu competențe de autopsier",
+    "As. Voinea Violeta-Liliana"
+   ]
+  ]
  },
  {
   "slug": "farmacie",
